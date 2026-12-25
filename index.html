@@ -2,10 +2,23 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
+  <!--hj:theme--><script>(function(k,d){var t;try{t=localStorage.getItem('hj-theme')||localStorage.getItem(k)}catch(e){}
+if(!t)t=d||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+document.documentElement.dataset.theme=t})('em-theme','')</script>
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="color-scheme" content="light dark">
   <title>0–6 岁数学启蒙家长手册 · 在生活和游戏里把数感种下去</title>
   <meta name="description" content="0–6 岁怎么给宝宝做数学启蒙：按年龄的陪玩地图、日常生活里的家庭数学、玩具绘本工具箱与常见误区注意事项。不刷题、不鸡娃，科学又温柔。">
+  <!--hj:meta-->
+  <link rel="canonical" href="https://jinhan261.github.io/EarlyMathReport/">
+  <meta property="og:type" content="article"><meta property="og:site_name" content="HJ Library">
+  <meta property="og:title" content="0–6 岁数学启蒙家长手册 · 在生活和游戏里把数感种下去"><meta property="og:description" content="0–6 岁怎么给宝宝做数学启蒙：按年龄的陪玩地图、日常生活里的家庭数学、玩具绘本工具箱与常见误区注意事项。不刷题、不鸡娃，科学又温柔。">
+  <meta property="og:url" content="https://jinhan261.github.io/EarlyMathReport/">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1d2124" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧮</text></svg>">
+  <!--/hj:meta-->
   <style>
     :root{
       --bg:#fbfaf7;--panel:#f4efe6;--panel2:#ffffff;--ink:#2b2f33;--muted:#5b6168;
@@ -78,16 +91,57 @@
     @media(max-width:920px){.sidebar{transform:translateX(-100%);transition:.25s}.sidebar.open{transform:none}.menu{display:block}main{margin-left:0}.reading{padding:0 22px 80px}.cover{margin:0 -22px;padding:13vh 22px 7vh;min-height:90vh}.chapter-header{grid-template-columns:1fr;gap:8px}.chapter-number{font-size:68px}.thesis-grid{grid-template-columns:1fr}}
     @media print{.sidebar,.menu,.progress{display:none}main{margin:0}.reading{max-width:none}.cover{min-height:88vh;break-after:page}.chapter{break-before:page}.atlas-figure{break-inside:avoid}body{background:#fff;color:#111}.chapter-body p{color:#333}}
   </style>
+  <style id="hj-patch">
+    /* shared */
+    body{text-autospace:normal}
+    :focus-visible{outline:2px solid var(--hj-focus,currentColor)!important;outline-offset:2px}
+    @media (max-width:1100px){html{scroll-padding-top:68px}}
+    code{overflow-wrap:anywhere}pre code{overflow-wrap:normal}
+    .hj-scroll{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent)}
+    .hj-scroll.hj-end{-webkit-mask-image:none;mask-image:none}
+    .hj-scrim{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:39}.hj-scrim[hidden]{display:none}
+    .hj-fab{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));z-index:45;width:44px;height:44px;border-radius:50%;border:1px solid currentColor;background:Canvas;color:inherit;font:16px/1 system-ui;opacity:0;pointer-events:none;transition:opacity .2s;cursor:pointer}
+    .hj-fab.on{opacity:.85;pointer-events:auto}
+    .hj-resume{position:fixed;left:50%;bottom:max(18px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:46;max-width:86vw;padding:10px 16px;border-radius:999px;border:1px solid currentColor;background:Canvas;color:inherit;font:14px/1.3 system-ui;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}
+    .hj-home{display:inline-block;font-size:12px;letter-spacing:.04em;opacity:.75;text-decoration:none;color:inherit}
+    .hj-home:hover{opacity:1;text-decoration:underline}
+    /* site: EarlyMathReport */
+    :root{--hj-focus:var(--sage);color-scheme:light;--sage:#5d7754;--warm:#9c5f3a;--faint:#6a7077;--max:800px}
+    [data-theme="dark"]{color-scheme:dark;--sage:#7c9473;--warm:#c08560;--faint:#7c8388}
+    .hj-fab,.hj-resume{background:var(--panel2);color:var(--ink);border-color:var(--line);box-shadow:0 6px 20px rgba(0,0,0,.12)}
+    .brand .hj-home{margin-bottom:10px;color:var(--muted)}.footer .hj-home{margin-top:14px;font-size:13px;color:var(--sage);opacity:1}
+    .brand span{font-size:12px;letter-spacing:.08em;display:block}
+    .toc-group,.cover .kicker,.eyebrow,.chapter-kicker,.figure-kicker,.group-eyebrow,.sources-title{font-size:12px}
+    .toc{overscroll-behavior:contain}
+    .search input{-webkit-appearance:none;appearance:none;font:inherit;font-size:13px}
+    .hj-nf{font-size:12px;color:var(--warm);padding:6px 14px 0}.hj-nf:empty{display:none}
+    .hj-skip{position:fixed;z-index:200;left:12px;top:-60px;padding:8px 14px;border-radius:8px;background:var(--panel2);color:var(--ink);border:1px solid var(--line)}
+    .hj-skip:focus{top:12px}
+    .cover h1{text-wrap:balance;font-size:clamp(32px,6.6vw,70px)}
+    .chapter-body blockquote p,.do-tip p,.warn-tip p,.chapter-body li>p{white-space:pre-line}
+    details.sources>summary{cursor:pointer;margin:0;padding:13px 0;list-style-position:inside}
+    details.sources[open]>summary{padding-bottom:6px}
+    @media (min-width:921px){main{overflow-x:clip}
+      .cover{width:calc(100vw - 296px);margin-left:calc((100% - (100vw - 296px))/2);margin-right:0;padding-left:max(46px,calc((100vw - 296px - var(--max))/2 + 46px))}}
+    @media (max-width:920px){.brand{padding-top:56px}
+      .cover{background-position:center bottom;background-image:linear-gradient(180deg,rgba(251,250,247,.95) 0%,rgba(251,250,247,.9) 50%,rgba(251,250,247,.12) 76%,rgba(251,250,247,.2) 100%),var(--cover)}
+      [data-theme="dark"] .cover{background-image:linear-gradient(180deg,rgba(29,33,36,.93) 0%,rgba(29,33,36,.86) 50%,rgba(29,33,36,.2) 76%,rgba(29,33,36,.55) 100%),var(--cover)}}
+    @media print{.hj-fab,.hj-scrim,.hj-resume,.hj-home,.hj-skip{display:none!important}
+      :root,[data-theme]{--bg:#fff;--panel:#fff;--panel2:#f4f4f4;--ink:#111;--muted:#333;--faint:#555;--line:#ccc;--sage:#4d6645;--warm:#8a4f2c;color-scheme:light}
+      h2,h3{break-after:avoid}.do-tip,.warn-tip,blockquote{break-inside:avoid}
+      .cover,[data-theme] .cover{min-height:auto;background:none;width:auto;margin:0;padding:40px 0}}
+  </style>
 </head>
 <body>
+  <a class="hj-skip" href="#prologue">跳到正文</a>
   <div class="progress" id="progress"></div>
-  <button class="menu" id="menu">目录</button>
+  <button class="menu" id="menu" aria-controls="sidebar" aria-expanded="false">目录</button>
   <aside class="sidebar" id="sidebar">
-    <div class="brand"><b>0–6 岁数学启蒙</b><span>MATH FOR AGES 0–6 · 给家长的陪玩手册</span>
-      <div class="controls"><button id="theme">明暗</button><button id="top">回顶部</button></div>
+    <div class="brand"><a class="hj-home" href="https://jinhan261.github.io/hj-library/">← HJ Library</a><b>0–6 岁数学启蒙</b><span>MATH FOR AGES 0–6 · 给家长的陪玩手册</span>
+      <div class="controls"><button id="theme" aria-label="切换明暗主题">明暗</button><button id="top">回顶部</button></div>
     </div>
-    <div class="search"><input id="search" placeholder="页内查找，回车继续"></div>
-    <nav class="toc"><div class="toc-group">先想清楚</div><a class="toc-link level-1" href="#chapter-title-01">01 · 数学启蒙是什么</a><a class="toc-link level-2" href="#c01-1">一、最大的那个误会：数学启蒙 ≠ 早点教算术</a><a class="toc-link level-2" href="#c01-5">二、生活即数学：启蒙发生在厨房和楼梯口，不在书桌上</a><a class="toc-link level-2" href="#c01-8">三、为什么 0–6 岁的数学体验重要？（说真话，不夸大）</a><a class="toc-link level-2" href="#c01-12">四、早期数学的“地图”：八个领域，贯穿全书</a><a class="toc-link level-2" href="#c01-22">五、心态先行：家长的“数学焦虑”会传染，先松弛下来</a><a class="toc-link level-2" href="#c01-26">六、怎么用这本书：一张给你的“使用说明”</a><a class="toc-link level-2" href="#c01-31">七、把这一章收进口袋：几句话，记住就好</a><a class="toc-link level-1" href="#chapter-title-02">02 · 孩子怎么学数学</a><a class="toc-link level-2" href="#c02-1">一、数感不是从零开始：天生的一点点，后天的一大半</a><a class="toc-link level-2" href="#c02-5">二、从摸得到到想得出：具体—半具体—抽象的学习阶梯</a><a class="toc-link level-2" href="#c02-9">三、皮亚杰给我们的几个“原来如此”：孩子的脑子和我们不一样</a><a class="toc-link level-2" href="#c02-13">四、“数数”这件事，藏着三个台阶：背得溜不等于真会数</a><a class="toc-link level-2" href="#c02-18">五、一眼看出“几个”：被低估的“看数”能力</a><a class="toc-link level-2" href="#c02-22">六、数学是“聊”出来的：日常语言里藏着的数学课</a><a class="toc-link level-2" href="#c02-26">七、玩，才是正经事：自由游戏与“地基中的地基”</a><a class="toc-link level-2" href="#c02-31">八、关于“敏感期”：别被“错过就完了”吓住</a><div class="toc-group">按年龄陪玩</div><a class="toc-link level-1" href="#chapter-title-03">03 · 0–12 个月</a><a class="toc-link level-2" href="#c03-1">一、把话说在最前面：这一年，宝宝的「功课」根本不是数学</a><a class="toc-link level-2" href="#c03-5">二、地基其实已经在打了：什么是「前数学（pre-math）」体验</a><a class="toc-link level-2" href="#c03-11">三、安全感和回应，才是这一年最高级的「启蒙」</a><a class="toc-link level-2" href="#c03-15">四、关于屏幕：这一年，最该守住的一条线</a><a class="toc-link level-2" href="#c03-18">五、「别人家娃会数数了」：唱数 ≠ 懂数，不必焦虑</a><a class="toc-link level-2" href="#c03-23">六、这一年的「真待办清单」与放过自己的话</a><a class="toc-link level-1" href="#chapter-title-04">04 · 1–2 岁</a><a class="toc-link level-2" href="#c04-1">一、先看懂这个阶段的孩子：他正在用身体做数学实验</a><a class="toc-link level-2" href="#c04-5">二、数与量的萌芽：在“还要”“没了”“都掉了”里长出数感</a><a class="toc-link level-2" href="#c04-10">三、形状与空间：套杯、拼板和“上面下面里面外面”</a><a class="toc-link level-2" href="#c04-14">四、分类的萌芽：把“一样的”放一起</a><a class="toc-link level-2" href="#c04-18">五、重复和平行游戏：别打断他，那是他在学习</a><a class="toc-link level-2" href="#c04-22">六、把“数学的话”自然地加进每一天</a><a class="toc-link level-2" href="#c04-26">七、写给容易焦虑的你：放轻松，你已经做得很好了</a><a class="toc-link level-1" href="#chapter-title-05">05 · 2–3 岁</a><a class="toc-link level-2" href="#c05-1">一、先分清楚：会“唱数”，离会“数数”还有一段可爱的路</a><a class="toc-link level-2" href="#c05-4">二、最关键的那一步：“一一对应”——一个对一个</a><a class="toc-link level-2" href="#c05-7">三、那个神奇的瞬间：“数完最后一个，就是一共”</a><a class="toc-link level-2" href="#c05-10">四、不用数也知道：“一眼看出几个”的本事（一眼识数）</a><a class="toc-link level-2" href="#c05-13">五、“谁的多？”——先学会“比”，不急着比数字</a><a class="toc-link level-2" href="#c05-16">六、归归类、排排队、找形状：数学不只是数字</a><a class="toc-link level-2" href="#c05-21">七、趁着语言大爆发，把“数学词汇”喂进去</a><a class="toc-link level-2" href="#c05-25">写在这一章的最后</a><a class="toc-link level-1" href="#chapter-title-06">06 · 3–4 岁</a><a class="toc-link level-2" href="#c06-1">一、稳定点数：从“会背”到“真会数”</a><a class="toc-link level-2" href="#c06-4">二、把“数字符号”接上“数量”：认数字 vs 懂数量</a><a class="toc-link level-2" href="#c06-7">三、写数字：可以开始，但千万别较劲</a><a class="toc-link level-2" href="#c06-11">四、早期加减的“感觉”：用生活和实物，不上算式</a><a class="toc-link level-2" href="#c06-14">五、模式与规律：藏在游戏里的“代数启蒙”</a><a class="toc-link level-2" href="#c06-17">六、测量启蒙：比一比，不上尺子</a><a class="toc-link level-2" href="#c06-20">七、空间与方位：在搭、拼、找里长出“空间脑”</a><a class="toc-link level-2" href="#c06-23">八、把这一年轻轻收个尾：你只需要做那个从容的人</a><a class="toc-link level-1" href="#chapter-title-07">07 · 4–5 岁</a><a class="toc-link level-2" href="#c07-1">一、把数字“拆开又拼起来”：合成与分解才是加减法真正的地基</a><a class="toc-link level-2" href="#c07-4">二、最早的加减法：用故事和实物，让“多了”“少了”变得有画面</a><a class="toc-link level-2" href="#c07-7">三、“大概有多少”：估算和数感，比精确更早、更重要</a><a class="toc-link level-2" href="#c07-9">四、模式进阶：找规律、修规律、自己造规律</a><a class="toc-link level-2" href="#c07-12">五、几何与空间：形状、对称、拼搭与“找路”</a><a class="toc-link level-2" href="#c07-17">六、会“量”东西：从“用回形针量桌子”开始理解测量</a><a class="toc-link level-2" href="#c07-20">七、时间、顺序与钱：把数学连进真实生活</a><a class="toc-link level-2" href="#c07-23">八、把这一年放轻松：给家长的总收尾</a><a class="toc-link level-1" href="#chapter-title-08">08 · 5–6 岁</a><a class="toc-link level-2" href="#c08-1">一、20 以内的加减：从“掰手指”到“心里有谱”</a><a class="toc-link level-2" href="#c08-5">二、数位的萌芽：原来“十几”是“一个十和几个一”</a><a class="toc-link level-2" href="#c08-9">三、数线、顺序与序数：数字住在哪里、排第几</a><a class="toc-link level-2" href="#c08-14">四、测量与连续量：从“比一比”到“看刻度”</a><a class="toc-link level-2" href="#c08-18">五、数据萌芽：分类、计数，再变成一张会说话的图</a><a class="toc-link level-2" href="#c08-22">六、“你是怎么想的？”——比答案更重要的事</a><a class="toc-link level-2" href="#c08-26">七、要不要提前学？幼小衔接，怎么做才对</a><a class="toc-link level-2" href="#c08-31">八、怎么判断孩子“准备好上学的数学”了</a><a class="toc-link level-2" href="#c08-35">写在这一章的最后</a><div class="toc-group">落地工具</div><a class="toc-link level-1" href="#chapter-title-09">09 · 把数学藏进生活</a><a class="toc-link level-2" href="#c09-1">一、厨房和饭桌：一天里最好的“数学教室”</a><a class="toc-link level-2" href="#c09-4">二、穿衣与整理：分类、配对、顺序，全藏在乱糟糟里</a><a class="toc-link level-2" href="#c09-7">三、出门和路上：把零碎时间变成数学小旅行</a><a class="toc-link level-2" href="#c09-10">四、买东西：超市是最大的“应用题现场”</a><a class="toc-link level-2" href="#c09-13">五、时间和作息：让孩子摸到“看不见的数学”</a><a class="toc-link level-2" href="#c09-16">六、户外和大自然：天地之间，全是免费的数学教具</a><a class="toc-link level-2" href="#c09-19">七、一边做家务一边聊：你的“数学语言”清单（math talk）</a><a class="toc-link level-2" href="#c09-21">八、游戏与亲子时光：玩着玩着，数学就长出来了</a><a class="toc-link level-2" href="#c09-24">写在这一章的最后：你已经在做了</a><a class="toc-link level-1" href="#chapter-title-10">10 · 工具箱：玩具与绘本</a><a class="toc-link level-2" href="#c10-1">一、为什么“开放式玩具”才是数学启蒙的主力</a><a class="toc-link level-2" href="#c10-4">二、积木、套杯与“大件主力”：最值得投入的几样</a><a class="toc-link level-2" href="#c10-9">三、磁力片、拼图、天平、量杯：进阶但依然平价的好物</a><a class="toc-link level-2" href="#c10-15">四、扑克、骰子、多米诺、棋类：一桌子人的数学游戏</a><a class="toc-link level-2" href="#c10-20">五、各教育流派的教具，以及“在家自制”的平价方案</a><a class="toc-link level-2" href="#c10-24">六、数学绘本：怎么选，更要会“聊”</a><a class="toc-link level-2" href="#c10-28">七、屏幕、App 与早教课：它们的“正确位置”和红线</a><a class="toc-link level-2" href="#c10-32">八、按年龄的极简采购 / 借阅清单</a><div class="toc-group">避坑与心态</div><a class="toc-link level-1" href="#chapter-title-11">11 · 最该避开的坑</a><a class="toc-link level-2" href="#c11-1">一、最常见的几个误区，一个个拆给你看</a><a class="toc-link level-2" href="#c11-6">二、再来几个，关于“把数学做坏了”的坑</a><a class="toc-link level-2" href="#c11-10">三、屏幕、网课，以及“算得快”的迷思</a><a class="toc-link level-2" href="#c11-13">四、最隐蔽的坑：我们自己的“数学焦虑”会传染</a><a class="toc-link level-2" href="#c11-16">五、别让性别刻板印象，悄悄给孩子设限</a><a class="toc-link level-2" href="#c11-18">六、“教得太多、太早”的信号：孩子在用行为喊“停”</a><a class="toc-link level-2" href="#c11-21">七、个体差异、红旗信号，与“何时该找专业人士”</a><a class="toc-link level-2" href="#c11-25">八、家长自检：我是不是用力过猛了？</a><a class="toc-link level-1" href="#chapter-title-12">12 · 别人家怎么做 + 总清单</a><a class="toc-link level-2" href="#c12-1">一、先把“流派焦虑”放下：你不是在选门派，是在偷招式</a><a class="toc-link level-2" href="#c12-2">二、逛一圈“别人家”：五种有名做法，去神秘化</a><a class="toc-link level-2" href="#c12-9">三、东方与西方：两套思路，各有长短</a><a class="toc-link level-2" href="#c12-13">四、其实我们国家早就说清楚了：《3–6 岁儿童学习与发展指南》</a><a class="toc-link level-2" href="#c12-17">五、一张能贴在冰箱上的清单：每个阶段，做到这几件就够了</a><a class="toc-link level-2" href="#c12-24">六、最后想跟你说的话：孩子对数学的第一印象，写在你的脸上</a></nav>
+    <div class="search"><input id="search" type="search" aria-label="页内查找" placeholder="页内查找，回车继续"></div>
+    <nav class="toc" aria-label="目录"><div class="toc-group">先想清楚</div><a class="toc-link level-1" href="#chapter-title-01">01 · 数学启蒙是什么</a><a class="toc-link level-2" href="#c01-1">一、最大的那个误会：数学启蒙 ≠ 早点教算术</a><a class="toc-link level-2" href="#c01-5">二、生活即数学：启蒙发生在厨房和楼梯口，不在书桌上</a><a class="toc-link level-2" href="#c01-8">三、为什么 0–6 岁的数学体验重要？（说真话，不夸大）</a><a class="toc-link level-2" href="#c01-12">四、早期数学的“地图”：八个领域，贯穿全书</a><a class="toc-link level-2" href="#c01-22">五、心态先行：家长的“数学焦虑”会传染，先松弛下来</a><a class="toc-link level-2" href="#c01-26">六、怎么用这本书：一张给你的“使用说明”</a><a class="toc-link level-2" href="#c01-31">七、把这一章收进口袋：几句话，记住就好</a><a class="toc-link level-1" href="#chapter-title-02">02 · 孩子怎么学数学</a><a class="toc-link level-2" href="#c02-1">一、数感不是从零开始：天生的一点点，后天的一大半</a><a class="toc-link level-2" href="#c02-5">二、从摸得到到想得出：具体—半具体—抽象的学习阶梯</a><a class="toc-link level-2" href="#c02-9">三、皮亚杰给我们的几个“原来如此”：孩子的脑子和我们不一样</a><a class="toc-link level-2" href="#c02-13">四、“数数”这件事，藏着三个台阶：背得溜不等于真会数</a><a class="toc-link level-2" href="#c02-18">五、一眼看出“几个”：被低估的“看数”能力</a><a class="toc-link level-2" href="#c02-22">六、数学是“聊”出来的：日常语言里藏着的数学课</a><a class="toc-link level-2" href="#c02-26">七、玩，才是正经事：自由游戏与“地基中的地基”</a><a class="toc-link level-2" href="#c02-31">八、关于“敏感期”：别被“错过就完了”吓住</a><div class="toc-group">按年龄陪玩</div><a class="toc-link level-1" href="#chapter-title-03">03 · 0–12 个月</a><a class="toc-link level-2" href="#c03-1">一、把话说在最前面：这一年，宝宝的「功课」根本不是数学</a><a class="toc-link level-2" href="#c03-5">二、地基其实已经在打了：什么是「前数学（pre-math）」体验</a><a class="toc-link level-2" href="#c03-11">三、安全感和回应，才是这一年最高级的「启蒙」</a><a class="toc-link level-2" href="#c03-15">四、关于屏幕：这一年，最该守住的一条线</a><a class="toc-link level-2" href="#c03-18">五、「别人家娃会数数了」：唱数 ≠ 懂数，不必焦虑</a><a class="toc-link level-2" href="#c03-23">六、这一年的「真待办清单」与放过自己的话</a><a class="toc-link level-1" href="#chapter-title-04">04 · 1–2 岁</a><a class="toc-link level-2" href="#c04-1">一、先看懂这个阶段的孩子：他正在用身体做数学实验</a><a class="toc-link level-2" href="#c04-5">二、数与量的萌芽：在“还要”“没了”“都掉了”里长出数感</a><a class="toc-link level-2" href="#c04-10">三、形状与空间：套杯、拼板和“上面下面里面外面”</a><a class="toc-link level-2" href="#c04-14">四、分类的萌芽：把“一样的”放一起</a><a class="toc-link level-2" href="#c04-18">五、重复和平行游戏：别打断他，那是他在学习</a><a class="toc-link level-2" href="#c04-22">六、把“数学的话”自然地加进每一天</a><a class="toc-link level-2" href="#c04-26">七、写给容易焦虑的你：放轻松，你已经做得很好了</a><a class="toc-link level-1" href="#chapter-title-05">05 · 2–3 岁</a><a class="toc-link level-2" href="#c05-1">一、先分清楚：会“唱数”，离会“数数”还有一段可爱的路</a><a class="toc-link level-2" href="#c05-4">二、最关键的那一步：“一一对应”——一个对一个</a><a class="toc-link level-2" href="#c05-7">三、那个神奇的瞬间：“数完最后一个，就是一共”</a><a class="toc-link level-2" href="#c05-10">四、不用数也知道：“一眼看出几个”的本事（一眼识数）</a><a class="toc-link level-2" href="#c05-13">五、“谁的多？”——先学会“比”，不急着比数字</a><a class="toc-link level-2" href="#c05-16">六、归归类、排排队、找形状：数学不只是数字</a><a class="toc-link level-2" href="#c05-21">七、趁着语言大爆发，把“数学词汇”喂进去</a><a class="toc-link level-2" href="#c05-25">写在这一章的最后</a><a class="toc-link level-1" href="#chapter-title-06">06 · 3–4 岁</a><a class="toc-link level-2" href="#c06-1">一、稳定点数：从“会背”到“真会数”</a><a class="toc-link level-2" href="#c06-4">二、把“数字符号”接上“数量”：认数字 vs 懂数量</a><a class="toc-link level-2" href="#c06-7">三、写数字：可以开始，但千万别较劲</a><a class="toc-link level-2" href="#c06-11">四、早期加减的“感觉”：用生活和实物，不上算式</a><a class="toc-link level-2" href="#c06-14">五、模式与规律：藏在游戏里的“代数启蒙”</a><a class="toc-link level-2" href="#c06-17">六、测量启蒙：比一比，不上尺子</a><a class="toc-link level-2" href="#c06-20">七、空间与方位：在搭、拼、找里长出“空间脑”</a><a class="toc-link level-2" href="#c06-23">八、把这一年轻轻收个尾：你只需要做那个从容的人</a><a class="toc-link level-1" href="#chapter-title-07">07 · 4–5 岁</a><a class="toc-link level-2" href="#c07-1">一、把数字“拆开又拼起来”：合成与分解才是加减法真正的地基</a><a class="toc-link level-2" href="#c07-4">二、最早的加减法：用故事和实物，让“多了”“少了”变得有画面</a><a class="toc-link level-2" href="#c07-7">三、“大概有多少”：估算和数感，比精确更早、更重要</a><a class="toc-link level-2" href="#c07-9">四、模式进阶：找规律、修规律、自己造规律</a><a class="toc-link level-2" href="#c07-12">五、几何与空间：形状、对称、拼搭与“找路”</a><a class="toc-link level-2" href="#c07-17">六、会“量”东西：从“用回形针量桌子”开始理解测量</a><a class="toc-link level-2" href="#c07-20">七、时间、顺序与钱：把数学连进真实生活</a><a class="toc-link level-2" href="#c07-23">八、把这一年放轻松：给家长的总收尾</a><a class="toc-link level-1" href="#chapter-title-08">08 · 5–6 岁</a><a class="toc-link level-2" href="#c08-1">一、20 以内的加减：从“掰手指”到“心里有谱”</a><a class="toc-link level-2" href="#c08-5">二、数位的萌芽：原来“十几”是“一个十和几个一”</a><a class="toc-link level-2" href="#c08-9">三、数线、顺序与序数：数字住在哪里、排第几</a><a class="toc-link level-2" href="#c08-14">四、测量与连续量：从“比一比”到“看刻度”</a><a class="toc-link level-2" href="#c08-18">五、数据萌芽：分类、计数，再变成一张会说话的图</a><a class="toc-link level-2" href="#c08-22">六、“你是怎么想的？”——比答案更重要的事</a><a class="toc-link level-2" href="#c08-26">七、要不要提前学？幼小衔接，怎么做才对</a><a class="toc-link level-2" href="#c08-31">八、怎么判断孩子“准备好上学的数学”了</a><a class="toc-link level-2" href="#c08-35">写在这一章的最后</a><div class="toc-group">落地工具</div><a class="toc-link level-1" href="#chapter-title-09">09 · 把数学藏进生活</a><a class="toc-link level-2" href="#c09-1">一、厨房和饭桌：一天里最好的“数学教室”</a><a class="toc-link level-2" href="#c09-4">二、穿衣与整理：分类、配对、顺序，全藏在乱糟糟里</a><a class="toc-link level-2" href="#c09-7">三、出门和路上：把零碎时间变成数学小旅行</a><a class="toc-link level-2" href="#c09-10">四、买东西：超市是最大的“应用题现场”</a><a class="toc-link level-2" href="#c09-13">五、时间和作息：让孩子摸到“看不见的数学”</a><a class="toc-link level-2" href="#c09-16">六、户外和大自然：天地之间，全是免费的数学教具</a><a class="toc-link level-2" href="#c09-19">七、一边做家务一边聊：你的“数学语言”清单（math talk）</a><a class="toc-link level-2" href="#c09-21">八、游戏与亲子时光：玩着玩着，数学就长出来了</a><a class="toc-link level-2" href="#c09-24">写在这一章的最后：你已经在做了</a><a class="toc-link level-1" href="#chapter-title-10">10 · 工具箱：玩具与绘本</a><a class="toc-link level-2" href="#c10-1">一、为什么“开放式玩具”才是数学启蒙的主力</a><a class="toc-link level-2" href="#c10-4">二、积木、套杯与“大件主力”：最值得投入的几样</a><a class="toc-link level-2" href="#c10-9">三、磁力片、拼图、天平、量杯：进阶但依然平价的好物</a><a class="toc-link level-2" href="#c10-15">四、扑克、骰子、多米诺、棋类：一桌子人的数学游戏</a><a class="toc-link level-2" href="#c10-20">五、各教育流派的教具，以及“在家自制”的平价方案</a><a class="toc-link level-2" href="#c10-24">六、数学绘本：怎么选，更要会“聊”</a><a class="toc-link level-2" href="#c10-28">七、屏幕、App 与早教课：它们的“正确位置”和红线</a><a class="toc-link level-2" href="#c10-32">八、按年龄的极简采购 / 借阅清单</a><div class="toc-group">避坑与心态</div><a class="toc-link level-1" href="#chapter-title-11">11 · 最该避开的坑</a><a class="toc-link level-2" href="#c11-1">一、最常见的几个误区，一个个拆给你看</a><a class="toc-link level-2" href="#c11-6">二、再来几个，关于“把数学做坏了”的坑</a><a class="toc-link level-2" href="#c11-10">三、屏幕、网课，以及“算得快”的迷思</a><a class="toc-link level-2" href="#c11-13">四、最隐蔽的坑：我们自己的“数学焦虑”会传染</a><a class="toc-link level-2" href="#c11-16">五、别让性别刻板印象，悄悄给孩子设限</a><a class="toc-link level-2" href="#c11-18">六、“教得太多、太早”的信号：孩子在用行为喊“停”</a><a class="toc-link level-2" href="#c11-21">七、个体差异、红旗信号，与“何时该找专业人士”</a><a class="toc-link level-2" href="#c11-25">八、家长自检：我是不是用力过猛了？</a><a class="toc-link level-1" href="#chapter-title-12">12 · 别人家怎么做 + 总清单</a><a class="toc-link level-2" href="#c12-1">一、先把“流派焦虑”放下：你不是在选门派，是在偷招式</a><a class="toc-link level-2" href="#c12-2">二、逛一圈“别人家”：五种有名做法，去神秘化</a><a class="toc-link level-2" href="#c12-9">三、东方与西方：两套思路，各有长短</a><a class="toc-link level-2" href="#c12-13">四、其实我们国家早就说清楚了：《3–6 岁儿童学习与发展指南》</a><a class="toc-link level-2" href="#c12-17">五、一张能贴在冰箱上的清单：每个阶段，做到这几件就够了</a><a class="toc-link level-2" href="#c12-24">六、最后想跟你说的话：孩子对数学的第一印象，写在你的脸上</a></nav>
   </aside>
   <main>
     <div class="reading">
@@ -112,7 +166,7 @@
     </div>
     <aside class="method-note">
       <strong>阅读口径</strong>
-      <p>全文以发展心理学与早期数学教育的公开共识为基线（如哈佛大学“发展中儿童中心”、美国幼教协会 NAEYC、美国数学教师协会 NCTM、斯坦福 DREME、埃里克森早期数学中心等），并参考中国《3–6 岁儿童学习与发展指南》。书中尽量区分“有较多研究支持的共识”与“某一流派的主张”；文中月龄只是大致参考，每个孩子节奏不同，请把这本书当成一张温柔的地图，而不是一张要赶的进度表。本手册为科普与陪玩建议，涉及具体发育、健康或心理问题，请咨询专业人士。</p>
+      <p>全文以发展心理学与早期数学教育的公开共识为基线（如哈佛大学儿童发展中心、美国全国幼儿教育协会 NAEYC、美国数学教师协会 NCTM、斯坦福 DREME、埃里克森早期数学中心等），并参考中国《3–6 岁儿童学习与发展指南》。书中尽量区分“有较多研究支持的共识”与“某一流派的主张”；文中月龄只是大致参考，每个孩子节奏不同，请把这本书当成一张温柔的地图，而不是一张要赶的进度表。本手册为科普与陪玩建议，涉及具体发育、健康或心理问题，请咨询专业人士。</p>
     </aside>
   </section>
       
@@ -190,7 +244,7 @@
 <ul>
 <li><strong>怎么玩：</strong> 拿几块小饼干（或葡萄、橘子瓣），和孩子一起分给家里的人（或几个玩偶）。“咱们三个人，这些饼干怎么分才公平呀？”</li>
 <li><strong>你可以这样说：</strong> “你一个、妈妈一个、爸爸一个……再来一轮，你一个、妈妈一个……咦，最后多出来一个，怎么办呀？”</li>
-<li><strong>它在悄悄培养什么：</strong> 一一对应（一人一个）、平均分的直觉（这是除法的根）、数量守恒、还有协商和公平意识。注意，全程不用出现任何算式，那个“多出来一个怎么办”的小纠结，本身就是最好的数学思考。</li>
+<li><strong>它在悄悄培养什么：</strong> 一一对应（一人一个）、平均分的直觉（这是除法的根）、还有协商和公平意识。注意，全程不用出现任何算式，那个“多出来一个怎么办”的小纠结，本身就是最好的数学思考。</li>
 </ul>
 <p><strong>2. 爬楼梯报数：把数字“踩”进身体里</strong></p>
 <ul>
@@ -224,12 +278,12 @@
 <li><strong>别用“算得快”夸孩子。</strong> 当我们总说“哇你算得真快”，孩子会以为数学就等于比速度。一旦遇到要慢慢想的难题，他就会觉得“我变慢了等于我变笨了”而放弃。要夸，就夸他“想办法”的过程：“你刚才排成一队来比，这个办法真好！”</li>
 <li><strong>别报班图安心。</strong> 给一个三四岁的孩子报“思维班”来缓解自己的焦虑，很多时候是把本该在生活和游戏里自然发生的事，搬到了书桌上、变成了任务。这一阶段，最好的“班”就是你家的厨房、客厅和小区楼下。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>美国全国幼儿教育协会（NAEYC），早期数学相关立场与资源，<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
 <li>美国数学教师协会（NCTM），<a href="https://www.nctm.org" target="_blank" rel="noopener noreferrer">https://www.nctm.org</a></li>
-<li>斯坦福大学 DREME（Development and Research in Early Math Education）项目，<a href="https://www.dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://www.dreme.stanford.edu</a></li>
+<li>斯坦福大学 DREME（Development and Research in Early Mathematics Education）项目，<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>埃里克森学院早期数学教育中心，<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c01-5">二、生活即数学：启蒙发生在厨房和楼梯口，不在书桌上</h2>
 <h3 id="c01-6">数学不是“科目”，是空气</h3>
@@ -289,12 +343,12 @@
 <li><strong>别用屏幕代替陪玩和聊天。</strong> 这点我想认真说一句：再“益智”的数学 App，也替代不了你和孩子之间真实的、有来有回的对话与动手操作。屏幕大多是单向的，而数学思维长在互动里、长在真实的手感里。这一阶段，请把屏幕放在很次要、很有限的位置。（关于屏幕，世界卫生组织和美国儿科学会都有面向低龄儿童的具体建议，后面章节会细讲。）</li>
 <li><strong>别因为“我不会教”就什么都不做。</strong> 看到这你可能会想：“道理我懂，可我自己数学就不好啊。” 别担心——生活里的这些聊天，<strong>不需要任何数学水平</strong>，只需要你愿意开口、愿意一起玩。你会数到十、会说“大一点小一点”“多了少了”，就完全够用了。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>哈佛大学儿童发展中心，关于早期经验与大脑发育，<a href="https://developingchild.harvard.edu" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu</a></li>
-<li>斯坦福大学 DREME 项目（含 Math Talk 资源），<a href="https://www.dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://www.dreme.stanford.edu</a></li>
+<li>斯坦福大学 DREME 项目（含 Math Talk 资源），<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>零到三岁组织（ZERO TO THREE），<a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
 <li>美国全国幼儿教育协会（NAEYC），<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c01-8">三、为什么 0–6 岁的数学体验重要？（说真话，不夸大）</h2>
 <h3 id="c01-9">先把话说在前面：我不会吓唬你</h3>
@@ -355,12 +409,12 @@
 <li><strong>别为了“成果”而牺牲兴趣。</strong> 如果你发现孩子开始抗拒、躲避某个“数学活动”，那一定是哪里太多了、太硬了。<strong>孩子的兴趣，是你最该看的那块仪表盘。</strong> 宁可少做，也别做到他讨厌。</li>
 <li><strong>别迷信“关键期一去不复返”的恐吓。</strong> 大脑确实在早期有很强的可塑性，但这绝不意味着“错过几个月就完了”。一个轻松、充满探索的童年环境，远比任何“抢时间窗口”的焦虑有用。学习的窗口，远比那些营销话术说的要宽得多、长得多。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>哈佛大学儿童发展中心，<a href="https://developingchild.harvard.edu" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu</a></li>
-<li>斯坦福大学 DREME 项目，<a href="https://www.dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://www.dreme.stanford.edu</a></li>
+<li>斯坦福大学 DREME 项目，<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>美国全国幼儿教育协会（NAEYC），<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
 <li>联合国儿童基金会（UNICEF），早期儿童发展，<a href="https://www.unicef.org" target="_blank" rel="noopener noreferrer">https://www.unicef.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c01-12">四、早期数学的“地图”：八个领域，贯穿全书</h2>
 <h3 id="c01-13">给你一张全局地图</h3>
@@ -439,16 +493,16 @@
 </aside><aside class="warn-tip"><div class="warn-tip-label">⚠️ 要注意</div>
 <ul>
 <li><strong>别把“地图”当成“打卡清单”。</strong> 这八个领域不是让你逐个去“教完”、去考核的。它们是帮<strong>你</strong>心里有数，知道生活里哪些事都算数学，从而更自然地去聊、去玩。<strong>这张地图是给家长的，不是给孩子的作业表。</strong></li>
-<li><strong>别厚此薄彼，尤其别冷落“空间”和“模式”。</strong> 很多家长一启蒙就一头扑向“数与计数”，对空间感、模式规律视而不见。其实后两者特别重要又特别好玩（积木、拼图、串珠都是），别落下。</li>
+<li><strong>别厚此薄彼，尤其别冷落“空间”和“模式”。</strong> 很多家长一启蒙就一头扑向“数与计数”，对空间感、模式规律视而不见。其实空间和模式这两块特别重要又特别好玩（积木、拼图、串珠都是），别落下。</li>
 <li><strong>别忘了后两块才是重点。</strong> 如果你时间精力实在有限，记住：<strong>保护好感、多聊数学语言</strong>，这两件事的性价比最高，影响也最深远。</li>
 <li><strong>别追求“系统全面”。</strong> 你不需要像学校课表一样面面俱到、按部就班。孩子的生活本来就是混着来的，今天玩到这个、明天玩到那个，零零散散、反反复复，完全没问题——<strong>学习本来就不是一条直线。</strong></li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>美国数学教师协会（NCTM），<a href="https://www.nctm.org" target="_blank" rel="noopener noreferrer">https://www.nctm.org</a></li>
 <li>美国全国幼儿教育协会（NAEYC），<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
 <li>埃里克森学院早期数学教育中心，<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
-<li>斯坦福大学 DREME 项目，<a href="https://www.dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://www.dreme.stanford.edu</a></li>
-</ol></section>
+<li>斯坦福大学 DREME 项目，<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
+</ol></details>
 <hr>
 <h2 id="c01-22">五、心态先行：家长的“数学焦虑”会传染，先松弛下来</h2>
 <h3 id="c01-23">那个不太愿意承认的秘密</h3>
@@ -502,12 +556,12 @@
 <li><strong>别把你的考试创伤投射到孩子身上。</strong> “我当年就是数学拖后腿，你可不能这样”——这种心情可以理解，但它会变成压在孩子身上的一块石头。孩子是另一个人，他的数学故事还没开始写，别用你的旧剧本去框他。</li>
 <li><strong>别用恐吓和后果施压。</strong> “现在不学好，将来怎么办”——对一个三五岁的孩子，这种话毫无意义，只会传递焦虑。<strong>这个阶段，轻松和有趣，本身就是最好的“成绩”。</strong></li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>哈佛大学儿童发展中心，关于压力、关系与发展，<a href="https://developingchild.harvard.edu" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu</a></li>
 <li>零到三岁组织（ZERO TO THREE），<a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
 <li>美国儿科学会育儿平台 HealthyChildren，<a href="https://www.healthychildren.org" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org</a></li>
 <li>美国全国幼儿教育协会（NAEYC），<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c01-26">六、怎么用这本书：一张给你的“使用说明”</h2>
 <h3 id="c01-27">这本书不是教材，是“陪玩参谋”</h3>
@@ -531,7 +585,7 @@
 <li>推荐一些好的<strong>数学绘本</strong>，以及怎么读出其中的数学味道。</li>
 </ul>
 <p>如果你是个“别跟我讲太多道理、直接告诉我今天能干啥”的家长，可以先从这部分挑着用——但我还是建议你抽空回头看看第一部分，知道<strong>为什么</strong>这么做，你会用得更稳、更不焦虑。</p>
-<aside class="warn-tip"><div class="warn-tip-label">⚠️ 要注意</div>
+<h3 id="c01-30b">第四部分：避坑与心态</h3>
 <p>最后这部分，帮你<strong>看清坑、也看清路</strong>：</p>
 <ul>
 <li>系统梳理这个阶段最常见的误区和坑（很多就是前面各章 ⚠️ 小节的汇总和延伸）；</li>
@@ -556,19 +610,19 @@
 <li><strong>怎么做：</strong> 给自己开一张许可证：太累的那天，什么都不“做”，好好抱抱孩子、一起发会儿呆、瞎聊几句，完全 OK。</li>
 <li><strong>它在悄悄培养什么：</strong> 培养<strong>你</strong>的松弛。焦虑的天天坚持，远不如从容的偶尔为之。这恰恰是本书的精神。</li>
 </ul>
-</aside></aside><aside class="warn-tip"><div class="warn-tip-label">⚠️ 要注意</div>
+</aside><aside class="warn-tip"><div class="warn-tip-label">⚠️ 要注意</div>
 <ul>
 <li><strong>别把这本书当成“任务清单”来完成。</strong> 它是一座随时可以来逛逛的花园，不是一座必须爬到顶的山。挑你用得上的、做得开心的就好。</li>
 <li><strong>别跳过“为什么”只抄“怎么做”。</strong> 我理解你忙，但只复制游戏、不理解理念，最容易在不知不觉中又变回刷题和攀比。哪怕慢慢读，也请把第一部分读一读。</li>
 <li><strong>别拿书里的年龄、月龄去对标焦虑。</strong> 这条我已经说了很多遍，但它太重要了，值得再说一遍：<strong>那些数字是路标，不是标尺。</strong></li>
 <li><strong>别指望“一本书改变一切”。</strong> 真正改变孩子的，不是这本书，而是你日复一日那份<strong>从容的陪伴和有来有回的对话</strong>。书只是帮你把方向看清楚、让你心里更有底而已。剩下的，交给你和孩子之间那些温暖的、零零碎碎的日常就好。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>美国全国幼儿教育协会（NAEYC），<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
-<li>斯坦福大学 DREME 项目，<a href="https://www.dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://www.dreme.stanford.edu</a></li>
+<li>斯坦福大学 DREME 项目，<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>零到三岁组织（ZERO TO THREE），<a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
 <li>美国儿科学会育儿平台 HealthyChildren，<a href="https://www.healthychildren.org" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c01-31">七、把这一章收进口袋：几句话，记住就好</h2>
 <p>我们这一章聊了挺多，最后，我想用最朴素的几句话，帮你把它们收进口袋。如果你今天只带走几句，带走这些就够了：</p>
@@ -589,12 +643,12 @@
 <li><strong>别因为读完一章就急着“上强度”。</strong> 真正的改变是细水长流的“顺嘴一句”“跟随孩子”“偶尔偷懒也没关系”。</li>
 <li><strong>别忘了：此刻你愿意读这本书、愿意好好陪孩子，本身就已经是很好的开始了。</strong> 给自己一点肯定，也给自己一点信任。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>哈佛大学儿童发展中心，<a href="https://developingchild.harvard.edu" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu</a></li>
 <li>美国全国幼儿教育协会（NAEYC），<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
-<li>斯坦福大学 DREME 项目，<a href="https://www.dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://www.dreme.stanford.edu</a></li>
+<li>斯坦福大学 DREME 项目，<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>联合国儿童基金会（UNICEF），早期儿童发展，<a href="https://www.unicef.org" target="_blank" rel="noopener noreferrer">https://www.unicef.org</a></li>
-</ol></section>
+</ol></details>
 </div>
     </article>
     <article class="chapter" id="chapter-02" style="--chapter:#6f8aa6">
@@ -628,7 +682,7 @@
     </figure>
 <h3 id="c02-2">婴儿不是“数学白纸”</h3>
 <p>很多人以为，小婴儿对数量一无所知，是张白纸，得我们一笔一笔写上去。但发展心理学这几十年的研究，翻新了这个印象。</p>
-<p>研究者做过很多巧妙的实验。比如给只有几个月大的婴儿反复看“两个点”的画面，看久了他会觉得无聊、移开视线（心理学叫“习惯化”）；这时如果突然换成“三个点”，婴儿又会盯着多看一会儿——这说明他“察觉到不一样了”。也就是说，在还完全不会说话、更别提数数的年纪，婴儿就已经能<strong>粗略地分辨数量的多少</strong>。</p>
+<p>研究者做过很多巧妙的实验。比如给只有几个月大的婴儿反复看“8 个点”的画面，看久了他会觉得无聊、移开视线（心理学叫“习惯化”）；这时如果突然换成“16 个点”，婴儿又会盯着多看一会儿——这说明他“察觉到不一样了”。也就是说，在还完全不会说话、更别提数数的年纪，婴儿就已经能<strong>粗略地分辨数量的多少</strong>。</p>
 <p>这套与生俱来的本事，研究者称为<strong>近似数量系统</strong>（approximate number system，你完全不用记这个词，记住“大概其的数量感”就行）。它的特点是：</p>
 <ul>
 <li>它是<strong>估摸</strong>，不是精确。婴儿能看出“一小堆 vs 一大堆”明显不一样，但分不清“10 个 vs 11 个”这种差一点点的。</li>
@@ -657,7 +711,7 @@
 <p>下面这几个，适合<strong>大致一岁半到三岁前后</strong>、已经会到处走、爱倒腾东西的孩子（每个孩子节奏不同，玩不玩、玩多久都看他兴致）。它们不是“训练数感”，而是顺着那台天生的“弹簧秤”，让孩子多多体验“多与少”。</p>
 <ul>
 <li><strong>倒来倒去的水游戏。</strong> 洗澡时给他两个杯子，一个大一个小，让他舀水、倒来倒去。你可以在旁边说：“哇，这个杯子装得满满的，好多！这个少一点点。”“倒过去啦，这边变多了，那边变少了。”它在悄悄培养：对“多/少/满/空/变多变少”的直接身体经验。</li>
-<li><strong>一堆豆子两个碗。</strong> 抓一把大颗粒（比如大块的积木、棉球，<strong>别用容易呛到的小豆子</strong>，全程在旁边看着），让他往两个碗里抓。你说：“这个碗好多呀！那个碗只有一点点。”“你看哪个碗多？”它在悄悄培养：数量比较的直觉，也就是把天生的“大概多少”和语言挂上钩。</li>
+<li><strong>一堆积木两个碗。</strong> 抓一把大颗粒（比如大块的积木、棉球，<strong>别用容易呛到的小豆子</strong>，全程在旁边看着），让他往两个碗里抓。你说：“这个碗好多呀！那个碗只有一点点。”“你看哪个碗多？”它在悄悄培养：数量比较的直觉，也就是把天生的“大概多少”和语言挂上钩。</li>
 <li><strong>大盒子小盒子套娃。</strong> 大小不一的盒子或碗，让他一个套一个。你说：“这个大，装得下；那个小，装不下喽。”它在悄悄培养：大小、容量的空间—数量感受。</li>
 <li><strong>“还要吗？”的加减启蒙。</strong> 吃小块水果时，先给一块，问“还要一个吗？”，再添一块，说“现在变多啦，有好几块”；吃掉一块就说“哎，少了一个”。它在悄悄培养：对“添上去就变多、吃掉就变少”这个最朴素的加减直觉的体感。</li>
 </ul>
@@ -669,13 +723,13 @@
 <li><strong>别用“别人家孩子”做尺子。</strong> 有的孩子两岁就爱念叨数字，有的三岁还没兴趣，这之间的差异大得很，且与日后数学好不好没有简单对应。早开口念数字 ≠ 真懂数量，后面我们会专门讲。</li>
 <li><strong>别迷信“安静坐着的早教”胜过“满地打滚的玩”。</strong> 对小小孩，身体动起来的探索，才是认知发展的主干道。把孩子按在小桌子前“坐定学习”，往往不如让他在地上、水里、楼梯上折腾来得有营养。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（5）</summary><ol>
 <li>Harvard Center on the Developing Child，《Brain Architecture / 大脑发育》：<a href="https://developingchild.harvard.edu" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu</a></li>
 <li>ZERO TO THREE，《Early Development &amp; Well-Being》：<a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
 <li>DREME (Stanford)，《Development of Mathematical Thinking》：<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>Erikson Institute Early Math Collaborative：<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
 <li>维基百科，《Approximate number system》：<a href="https://en.wikipedia.org/wiki/Approximate_number_system" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Approximate_number_system</a></li>
-</ol></section>
+</ol></details>
 <h2 id="c02-5">二、从摸得到到想得出：具体—半具体—抽象的学习阶梯</h2>
 <p>这一节是整章的“脊梁”，也是我最想让你记牢的一个原理。如果这本书你只带走一个观点，我希望是这个。</p>
 <h3 id="c02-6">数学是怎么“长进脑子”的：CPA 三级台阶</h3>
@@ -716,12 +770,12 @@
 <li><strong>别追求“快”和“对”。</strong> 孩子摆积木数错了、分得不公平，别急着纠正抢答。让他自己折腾、自己发现“咦怎么不够分”，这个“卡壳—琢磨”的过程，比一个正确答案值钱得多。</li>
 <li><strong>别让“具体”只停在嘴上。</strong> 你说“这是 3 个”不算具体，得是<strong>他自己的手</strong>在动、在摆、在分，才算。家长代劳，等于把最有营养的部分吃掉了。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>NCTM（美国数学教师协会），《Early Childhood Mathematics》：<a href="https://www.nctm.org" target="_blank" rel="noopener noreferrer">https://www.nctm.org</a></li>
 <li>Erikson Institute Early Math Collaborative，《Big Ideas of Early Mathematics》：<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
 <li>DREME (Stanford)，《Early Math Resources for Families》：<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>NAEYC，《Math &amp; Science in Early Childhood》：<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
-</ol></section>
+</ol></details>
 <h2 id="c02-9">三、皮亚杰给我们的几个“原来如此”：孩子的脑子和我们不一样</h2>
 <p>提到儿童发展，绕不开一位叫皮亚杰的心理学家。他的某些具体结论，后来的研究有不少修正（比如他可能低估了婴幼儿的能力，小孩往往比他想的更早就懂一些；他对“年龄分界”的划法也偏死板）；但他留给我们最宝贵的一个洞见，到今天依然成立、也最能让家长释怀：</p>
 <p><strong>幼儿不是“小号的大人”。他们的脑子，有一套和我们很不一样的运作方式。</strong> 很多在我们看来“怎么会错得这么离谱”的回答，其实是这个年龄完全正常、甚至健康的思维特征。理解这一点，能帮你把“我娃是不是笨”的焦虑，换成“哦原来他正处在这个阶段”的从容。</p>
@@ -762,12 +816,12 @@
 <li><strong>别嫌孩子数错。</strong> 孩子点数时手口不一、数重数漏，是一一对应还没熟，陪他放慢、用手点着一个一个来，而不是嫌他笨、替他数完。</li>
 <li><strong>别打断孩子的“瞎归类”。</strong> 他可能按你想不到的标准分东西（比如“我喜欢的”一堆、“不喜欢的”一堆）。这也是分类思维！别急着纠正成“应该按颜色分”，尊重他的逻辑，反而可以好奇地问一句“你是按什么分的呀？”</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>维基百科，《Jean Piaget》：<a href="https://en.wikipedia.org/wiki/Jean_Piaget" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Jean_Piaget</a></li>
 <li>维基百科，《Conservation (psychology)》：<a href="https://en.wikipedia.org/wiki/Conservation_(psychology)" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Conservation_(psychology)</a></li>
 <li>Erikson Institute Early Math Collaborative，《Sets / Number Sense》：<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
 <li>NAEYC，《Developmentally Appropriate Practice》：<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
-</ol></section>
+</ol></details>
 <h2 id="c02-13">四、“数数”这件事，藏着三个台阶：背得溜不等于真会数</h2>
 <p>这一节，我要专门给一个被严重误解的能力“正名”——<strong>数数</strong>。</p>
 <p>太多家长把“数数”当成一件单一的事：孩子能从 1 哗啦哗啦背到 100，大家就拍手叫好，觉得“我娃数学有天赋”。我特别理解这种欣慰。但请你听我说一句可能有点扫兴、却特别重要的话：</p>
@@ -800,7 +854,7 @@
 <ul>
 <li><strong>数完追一句“一共几个”（练基数）。</strong> 每次陪孩子数完东西，都笑眯眯多问一句：“那现在一共有几个呀？”如果他重新数，别纠正，陪他再数；慢慢地，某天他会直接答出来——那一刻你就知道，他“通”了。它在悄悄培养：基数原则，这是数数里最关键的一跳。</li>
 <li><strong>手把手慢点数（练一一点数）。</strong> 数楼梯、数台阶、数糖，握着他的小手指，一下点一个、一下念一个，<strong>故意放慢</strong>。你说：“我们慢慢来，点一个、数一个。”它在悄悄培养：手口一致、不重不漏的点数能力。</li>
-<li><strong>故意数错让他抓（练一一对应的理解）。</strong> 你来数，故意数重一个或跳过一个：“1、2、2、4……”看他能不能发现“咦不对！”。孩子特别爱当“小老师”抓大人错。它在悄悄培养：对点数规则的理解，从“会做”到“懂为什么”。</li>
+<li><strong>故意数错让他抓（练对点数规则的理解）。</strong> 你来数，故意数重一个或跳过一个：“1、2、2、4……”看他能不能发现“咦不对！”。孩子特别爱当“小老师”抓大人错。它在悄悄培养：对点数规则的理解，从“会做”到“懂为什么”。</li>
 <li><strong>数不在眼前的东西（进阶）。</strong> “我们家有几个人呀？”“你今天吃了几顿饭？”让他数想象中、记忆里的东西。它在悄悄培养：把数数从“看得见的实物”拓展到“脑子里的表征”，是迈向抽象的一小步（等他点数已经很熟了再玩）。</li>
 <li><strong>“再添一个是几”（接龙式加减）。</strong> 数好 3 颗糖，盖住，再放进 1 颗，问“现在猜猜是几颗？”再揭开一起数。它在悄悄培养：在点数扎实的基础上，体会“添一个/拿走一个”和总数的关系。</li>
 </ul>
@@ -811,12 +865,12 @@
 <li><strong>别跳过“基数”这一跳只顾着教加减。</strong> 一个还没懂“最后一个数=总数”的孩子，你教他算 3+2，他只能死记。先确认基数通了，加减才有根。</li>
 <li><strong>别用数字儿歌/视频代替真数东西。</strong> 念数字的儿歌能磨耳朵、是好的，但它练的主要是“唱数”；真正的点数和基数，得靠孩子的手指点着真东西、一个一个来。两者别混为一谈。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>DREME (Stanford)，《Counting &amp; Cardinality》：<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>Erikson Institute Early Math Collaborative，《Counting / Cardinality》：<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
-<li>NCTM，《Counting and Cardinality (Principles &amp; Standards)》：<a href="https://www.nctm.org" target="_blank" rel="noopener noreferrer">https://www.nctm.org</a></li>
+<li>NCTM（美国数学教师协会），早期数学相关标准与资源：<a href="https://www.nctm.org" target="_blank" rel="noopener noreferrer">https://www.nctm.org</a></li>
 <li>维基百科，《Counting》：<a href="https://en.wikipedia.org/wiki/Counting" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Counting</a></li>
-</ol></section>
+</ol></details>
 <h2 id="c02-18">五、一眼看出“几个”：被低估的“看数”能力</h2>
 <h3 id="c02-19">什么是“一眼看出数量”</h3>
 <p>你掷一颗骰子，看到那个面是“五”，你需要一个一个去点“1、2、3、4、5”吗？不需要，你一眼就“看”出来是 5 了。</p>
@@ -852,12 +906,12 @@
 <li><strong>别用“看得快”去攀比。</strong> 有的孩子反应快、有的慢，这跟聪明不挂钩。比快、比赢，会把好玩的游戏变成压力源。</li>
 <li><strong>别因此就否定“一个一个数”。</strong> 一眼看数和踏实点数是好搭档，不是替代。该慢慢点数的时候（比如练基数），还是要让孩子老老实实点。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>维基百科，《Subitizing》：<a href="https://en.wikipedia.org/wiki/Subitizing" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Subitizing</a></li>
 <li>DREME (Stanford)，《Number Sense / Subitizing》：<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>Erikson Institute Early Math Collaborative，《Subitizing &amp; Number Sense》：<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
 <li>NCTM，《Number Sense in Early Childhood》：<a href="https://www.nctm.org" target="_blank" rel="noopener noreferrer">https://www.nctm.org</a></li>
-</ol></section>
+</ol></details>
 <h2 id="c02-22">六、数学是“聊”出来的：日常语言里藏着的数学课</h2>
 <h3 id="c02-23">你的嘴，是孩子最早的数学环境</h3>
 <p>读到这里你可能松了口气，又有点没底：那我到底“做点啥”才好呢？</p>
@@ -901,12 +955,12 @@
 <li><strong>别担心“我数学不好，会不会说错教坏孩子”。</strong> 这个阶段的数学语言全是大白话（多少、大小、上下），根本不涉及你怕的那些。你只要正常说话、带点意识，绝对够格。从容比“正确”更重要。</li>
 <li><strong>别为了“说得多”而打断孩子的专注。</strong> 如果他正埋头专心搭积木、玩得入神，别为了“启蒙”硬去插话解说。安静地让他沉浸，有时比你说十句都珍贵（下一节细说）。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>DREME (Stanford)，《Math Talk / Talking Math with Families》：<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>ZERO TO THREE，《Early Math &amp; Everyday Talk》：<a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
 <li>NAEYC，《Math Talk with Young Children》：<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
 <li>healthychildren.org (AAP)，《Early Learning &amp; Talking with Your Child》：<a href="https://www.healthychildren.org" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org</a></li>
-</ol></section>
+</ol></details>
 <h2 id="c02-26">七、玩，才是正经事：自由游戏与“地基中的地基”</h2>
 <h3 id="c02-27">别小看孩子“瞎玩”的那些时间</h3>
 <p>很多家长心里有个隐秘的不安：孩子整天就知道过家家、搭积木、瞎跑，会不会太“浪费时间”了？是不是该拿这些时间去学点“正经”的？</p>
@@ -954,12 +1008,12 @@
 <li><strong>别把“玩”看低、把“学”看高。</strong> 在你眼里，“瞎玩”可能不如“做题”有用，但对这个年龄的大脑，事实恰恰相反。别用大人的“有用论”去评判孩子的玩。</li>
 <li><strong>别因“怕落后”而抢跑报班。</strong> 把孩子的时间塞满课程、挤掉自由玩和好好睡，通常弊大于利。先把家里的“玩够、聊够、睡够、抱够”做扎实，这才是真正的起跑线。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>Harvard Center on the Developing Child，《Executive Function &amp; Self-Regulation》：<a href="https://developingchild.harvard.edu" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu</a></li>
 <li>NAEYC，《The Power of Play》：<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
 <li>ZERO TO THREE，《Play &amp; Learning》：<a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
 <li>healthychildren.org (AAP)，《The Power of Play / Media Use》：<a href="https://www.healthychildren.org" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org</a></li>
-</ol></section>
+</ol></details>
 <h2 id="c02-31">八、关于“敏感期”：别被“错过就完了”吓住</h2>
 <p>写到最后这一节，我想专门拆解一句几乎每个家长都听过、也最容易被它吓到的话：</p>
 <blockquote>
@@ -996,18 +1050,18 @@
 <li><strong>别让焦虑变成对孩子的压力。</strong> 你的焦虑，孩子是能感受到的。当数学陪玩变成你皱着眉头的“任务”，孩子对数学的好感也会跟着打折。</li>
 <li><strong>别忘了：你的陪伴本身就是黄金。</strong> 不必追求“专业”和“完美”，一个愿意陪、愿意聊、心态松弛的家长，就是孩子早期最好的资源——这件事，谁都替代不了你。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（5）</summary><ol>
 <li>Harvard Center on the Developing Child，《Brain Architecture &amp; Serve and Return》：<a href="https://developingchild.harvard.edu" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu</a></li>
 <li>ZERO TO THREE，《Early Brain Development》：<a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
 <li>维基百科，《Critical period》：<a href="https://en.wikipedia.org/wiki/Critical_period" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Critical_period</a></li>
 <li>UNICEF，《Early Childhood Development》：<a href="https://www.unicef.org" target="_blank" rel="noopener noreferrer">https://www.unicef.org</a></li>
 <li>healthychildren.org (AAP)，《Early Brain &amp; Child Development》：<a href="https://www.healthychildren.org" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <p>写到这儿，这一章就告一段落了。</p>
 <p>如果说有什么是我最想让你带走的，那就是这句话：<strong>孩子的数学，是从“摸得到”开始，一步一步走向“想得出”的。</strong> 这条路有它自己的节奏——先是身体和双手的体验，再是图像和手指的过渡，最后才是符号和抽象的飞跃；先是模糊的“多和少”，再是精确的“几个”，最后才是真正理解的“数量与关系”。</p>
 <p>你不需要催它，也催不动它。你能做的，是顺着这条路，陪他多摸、多玩、多聊，在他卡住时不急、在他慢时不催、在他探索时护住那份好奇和欢喜。</p>
-<p>下一章，我们会顺着这条发展的脉络，走进具体的年龄段，看看从出生到六岁，每个阶段大致可以怎么陪、怎么玩。但所有的“怎么做”，底色都是这一章讲的“为什么”——<strong>理解了规律，你就不会瞎教；心里有了底，你就不会瞎焦虑。</strong> 而一个不焦虑、乐意陪着玩的你，正是孩子学数学路上，最好的那个起点。</p>
+<p>接下来的第二部分，我们会顺着这条发展的脉络，一章一个年龄段，看看从出生到六岁，每个阶段大致可以怎么陪、怎么玩。但所有的“怎么做”，底色都是这一章讲的“为什么”——<strong>理解了规律，你就不会瞎教；心里有了底，你就不会瞎焦虑。</strong> 而一个不焦虑、乐意陪着玩的你，正是孩子学数学路上，最好的那个起点。</p>
 </div>
     </article>
     <section class="group-divider" id="group-03">
@@ -1065,7 +1119,7 @@
 <p>你大概率刷到过这样的内容：「闪卡早教，3 个月看数字，6 个月能点数」「不要让孩子输在起跑线上」「神经科学证明 0–3 岁是数学敏感期，错过不可逆」。</p>
 <p>我们一条条拆开看，你会松一口气。</p>
 <p><strong>「闪卡能让几个月大的宝宝认数」</strong>——婴儿确实会盯着高对比度的图案看，会被黑白分明、颜色鲜艳的东西吸引，这是视觉发育的正常反应，跟他盯着窗帘的条纹看、盯着你脸上的黑框眼镜看是一回事，并不等于「认识」和「理解」了数字的含义。把「3」这个符号和「三个东西的数量」对应起来，是一个相当晚才发展、需要大量实物经验铺垫的能力，绝不是盯着卡片看出来的。宝宝盯着「3」看得入神，他「看见」的是一个有趣的弯弯曲曲的形状，而不是「三」。</p>
-<p><strong>「0–3 岁是不可逆的敏感期，错过就完了」</strong>——发展科学里确实有「敏感期」（或叫「关键期」）的概念，比如视觉、母语的语音辨别，确实存在某些时间窗口更敏感。但第一，这些窗口远没有商家说的那么狭窄、那么一锤定音；第二，<strong>数学这种高度依赖后天经验、语言和系统教育的能力，根本不存在「1 岁前不启蒙就永久落后」这回事。</strong> 把模糊的科学概念掐头去尾、包装成「再不买就来不及」的话术，是营销，不是科学。真正的发展科学传递的从来不是恐吓。</p>
+<p><strong>「0–3 岁是不可逆的敏感期，错过就完了」</strong>——发展科学里确实有「敏感期」的概念（其中错过后很难弥补的那一类，才叫「关键期」），比如视觉、母语的语音辨别，确实存在某些时间窗口更敏感。但第一，这些窗口远没有商家说的那么狭窄、那么一锤定音；第二，<strong>数学这种高度依赖后天经验、语言和系统教育的能力，根本不存在「1 岁前不启蒙就永久落后」这回事。</strong> 把模糊的科学概念掐头去尾、包装成「再不买就来不及」的话术，是营销，不是科学。真正的发展科学传递的从来不是恐吓。</p>
 <p><strong>「别人家娃 1 岁会数到 10」</strong>——这一章后面会专门讲，先记住一句话：那多半是背诵（像背一句顺口溜、一首儿歌），不是真懂数量。「会背数」和「懂数量」是两件完全不同的事，不必羡慕，更不必焦虑。</p>
 <p>把这些拆开看，你会发现一个朴素的规律：<strong>制造焦虑的人，往往是要卖你东西的人。</strong> 而真正负责任的发展科学和教育机构（比如这一章末尾列出的那些），传递的信息恰恰是反过来的——慢一点，没关系，陪着就好，你已经做得很好了。</p>
 <aside class="do-tip"><div class="do-tip-label">🎮 在家这样玩</div>
@@ -1099,12 +1153,12 @@
 <li><strong>别把「陪伴」外包给产品。</strong> 再贵的早教机、点读笔、所谓的「益智早教玩具」，都替代不了你这张会笑、会回应、会随机应变的脸。少即是多，你本人就是最好的「教具」，而且免费。</li>
 <li><strong>别打断专注。</strong> 宝宝盯着自己的小手看了五分钟，或者反复把勺子扔在地上看你捡——别急着塞新玩具、换新刺激。他正在专心做研究呢，这份专注力本身，比任何「内容」都珍贵，它将来是包括数学在内一切深度学习的底层能力。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>哈佛大学儿童发展中心（Center on the Developing Child, Harvard University），官网主页 <a href="https://developingchild.harvard.edu" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu</a></li>
 <li>Zero to Three（美国零到三岁组织），官网主页 <a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
 <li>美国儿科学会育儿网站（HealthyChildren.org, American Academy of Pediatrics），官网主页 <a href="https://www.healthychildren.org" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org</a></li>
 <li>联合国儿童基金会（UNICEF）早期儿童发展，官网主页 <a href="https://www.unicef.org" target="_blank" rel="noopener noreferrer">https://www.unicef.org</a></li>
-</ol></section>
+</ol></details>
 <h2 id="c03-5">二、地基其实已经在打了：什么是「前数学（pre-math）」体验</h2>
 <h3 id="c03-6">数学不是从数字开始的</h3>
 <p>我们成年人一想到「数学」，脑子里跳出来的多半是：阿拉伯数字、加减乘除、考试卷子、那个让人头疼的「鸡兔同笼」。难怪很多家长一听「数学启蒙」就本能地紧张、手心冒汗——因为我们自己对数学的记忆，常常是和「怕」「错」「来不及」连在一起的。</p>
@@ -1186,12 +1240,12 @@
 <li><strong>别用一堆玩具淹没他。</strong> 一次给太多，反而让他眼花缭乱、无从专注，每个都玩两下就扔。少而精、可反复玩、玩法开放的东西，比满地的玩具更滋养。隔几天轮换一批旧玩具，对他来说就像「新」的一样。</li>
 <li><strong>别急着「纠正」。</strong> 他把大的往小的里塞、塞了半天塞不进去、急得直哼哼时，先别急着伸手「教正确做法」。让他自己多试几次、多体会几次「咦，塞不进」，这个「卡住—琢磨—再试」的过程，恰恰是最宝贵的思考。你一伸手「帮」他，就把这份思考拿走了。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
-<li>DREME（Development and Research in Early Math Education, Stanford University），官网主页 <a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
+<li>DREME（Development and Research in Early Mathematics Education, Stanford University），官网主页 <a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>Erikson Institute 早期数学教育中心（Early Math Collaborative），官网主页 <a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
-<li>美国全国幼教协会（NAEYC, National Association for the Education of Young Children），官网主页 <a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
+<li>美国幼儿教育协会（NAEYC, National Association for the Education of Young Children），官网主页 <a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
 <li>客体永久性（Object permanence），维基百科词条 <a href="https://en.wikipedia.org/wiki/Object_permanence" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Object_permanence</a></li>
-</ol></section>
+</ol></details>
 <h2 id="c03-11">三、安全感和回应，才是这一年最高级的「启蒙」</h2>
 <h3 id="c03-12">大脑是在关系里长大的</h3>
 <p>如果让我用一句话概括这一年最该做的事，那不是「玩什么游戏」「买什么玩具」，而是：<strong>好好回应你的宝宝。</strong></p>
@@ -1234,12 +1288,12 @@
 <li><strong>别忽视照顾好自己。</strong> 你的休息、你的情绪、你和伴侣 / 家人之间的支持系统，都是宝宝成长环境的一部分。允许自己累、允许自己偶尔崩溃、允许自己求助和「偷懒」，你不必做满分父母。</li>
 <li><strong>别让屏幕替你回应。</strong> 一个会回应、会随机变化、会犯错再调整的真人，是任何屏幕都给不了的。这一点下一节细说。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>哈佛大学儿童发展中心，「Serve and Return」互动专题，官网主页 <a href="https://developingchild.harvard.edu" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu</a></li>
 <li>Zero to Three，早期发展与依恋，官网主页 <a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
 <li>美国儿科学会育儿网站 HealthyChildren.org，官网主页 <a href="https://www.healthychildren.org" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org</a></li>
 <li>世界卫生组织（WHO）早期儿童发展，官网主页 <a href="https://www.who.int" target="_blank" rel="noopener noreferrer">https://www.who.int</a></li>
-</ol></section>
+</ol></details>
 <h2 id="c03-15">四、关于屏幕：这一年，最该守住的一条线</h2>
 <h3 id="c03-16">为什么 0–1 岁要尽量远离屏幕</h3>
 <p>如果说这一年有一条「红线」值得家长认真守住，那就是：<strong>尽量别让这么小的宝宝看屏幕。</strong></p>
@@ -1284,12 +1338,12 @@
 <li><strong>别迷信「早教 / 数学」类视频的功效。</strong> 标签改变不了屏幕的本质，对这个年纪，它替代不了真实互动，也教不会真正的数学。别为了「不让孩子落后」而专门给他看这类视频，那反而南辕北辙。</li>
 <li><strong>别因偶尔用了屏幕就过度自责。</strong> 守住大方向即可。育儿不是一场满分考试，没有完美父母，照顾好那个疲惫的、需要喘息的你，同样重要。一次妥协，不会毁掉孩子。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>世界卫生组织（WHO），《5 岁以下儿童身体活动、久坐行为和睡眠指南》相关页面，官网主页 <a href="https://www.who.int" target="_blank" rel="noopener noreferrer">https://www.who.int</a></li>
 <li>美国儿科学会（AAP），官网主页 <a href="https://www.aap.org" target="_blank" rel="noopener noreferrer">https://www.aap.org</a></li>
 <li>美国儿科学会育儿网站 HealthyChildren.org，媒体使用建议，官网主页 <a href="https://www.healthychildren.org" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org</a></li>
 <li>Zero to Three，关于屏幕与幼儿，官网主页 <a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
-</ol></section>
+</ol></details>
 <h2 id="c03-18">五、「别人家娃会数数了」：唱数 ≠ 懂数，不必焦虑</h2>
 <h3 id="c03-19">一个最常见、最戳人的焦虑</h3>
 <p>「我同事家娃 11 个月就会从 1 数到 10 了，我家这个连『妈妈』都说不利索……」</p>
@@ -1349,12 +1403,12 @@
 <li><strong>别纠正、别扫兴。</strong> 就算宝宝将来大一点开始「乱数」（比如「一二五七十」），也别急着皱眉纠错、打断他。这个阶段，他敢开口、觉得数数好玩、愿意凑过来一起数，比数得对重要一百倍。兴趣是最娇贵、最容易被浇灭的东西，别用「纠正」当冷水。</li>
 <li><strong>别用「数数表演」换关注和夸奖。</strong> 别因为娃一数数全家就鼓掌叫好，而不知不觉把数数变成了一种讨好大人、博取关注的「节目」。让数量安安静静地留在自然的生活里，别把它变成需要观众的表演。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>DREME（Stanford University 早期数学教育研究），官网主页 <a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>Erikson Institute 早期数学教育中心（Early Math Collaborative），官网主页 <a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
 <li>美国数学教师协会（NCTM, National Council of Teachers of Mathematics），官网主页 <a href="https://www.nctm.org" target="_blank" rel="noopener noreferrer">https://www.nctm.org</a></li>
-<li>美国全国幼教协会（NAEYC），官网主页 <a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
-</ol></section>
+<li>美国幼儿教育协会（NAEYC），官网主页 <a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
+</ol></details>
 <h2 id="c03-23">六、这一年的「真待办清单」与放过自己的话</h2>
 <h3 id="c03-24">把「该做的」收成一张轻松的小清单</h3>
 <p>讲了这么多，我有点怕你反而记乱了、又把它们当成一堆任务背在身上。所以这一节，我把这一年「真正值得做的事」收成一张极简清单——注意，它轻松得让你几乎不敢相信，因为这些事，你本来就已经在做了：</p>
@@ -1390,12 +1444,12 @@
 <li><strong>别独自硬扛。</strong> 累了就向伴侣、家人开口求助；如果情绪长期低落、提不起劲、对什么都没兴趣，请认真对待（产后情绪问题相当常见，也完全值得被好好看见和帮助），必要时寻求专业支持。照顾好你自己，本身就是在照顾好孩子。</li>
 <li><strong>别让「鸡娃」的声音来定义你这个家长。</strong> 你完全有资格、也有底气去选择做一个从容的、相信「慢就是快」的父母。这不是不上进、不是躺平，这恰恰是更懂发展科学、也更深地爱着孩子的那种选择。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>哈佛大学儿童发展中心，早期大脑发育与「serve and return」，官网主页 <a href="https://developingchild.harvard.edu" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu</a></li>
 <li>美国儿科学会育儿网站 HealthyChildren.org，发育里程碑与个体差异，官网主页 <a href="https://www.healthychildren.org" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org</a></li>
 <li>Zero to Three，0–12 个月发展，官网主页 <a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
 <li>联合国儿童基金会（UNICEF），育儿与早期发展，官网主页 <a href="https://www.unicef.org" target="_blank" rel="noopener noreferrer">https://www.unicef.org</a></li>
-</ol></section>
+</ol></details>
 </div>
     </article>
     <article class="chapter" id="chapter-04" style="--chapter:#6fa39b">
@@ -1481,18 +1535,18 @@
 <li><strong>别用电子发声玩具代替你的陪伴和真实材料。</strong> 那种一按就唱“1、2、3”的塑料玩具，看着很“教育”，其实大多是孩子按一下、它响一声，互动很单薄，孩子并没有真正动手去“操作数量”。真正有营养的是会装会倒的真实容器、能塞能掏的盒子，和会跟他说话、陪他玩的你。</li>
 <li><strong>别打断他的“重复”。</strong> 后面会专门讲——他第三十次倒水不是无聊，是在学习。忍住“换个新的玩吧”的冲动。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>哈佛大学儿童发展中心（Center on the Developing Child），<a href="https://developingchild.harvard.edu" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu</a></li>
 <li>埃里克森研究所早期数学协作中心（Early Math Collaborative, Erikson Institute），<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
 <li>美国幼儿教育协会（NAEYC），<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
 <li>零到三岁（ZERO TO THREE），<a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c04-5">二、数与量的萌芽：在“还要”“没了”“都掉了”里长出数感</h2>
 <p>很多家长一想到“数学启蒙”，脑子里立刻浮现“教数数”。但对 1–2 岁的孩子来说，真正重要的不是嘴上那串“一二三”，而是藏在生活里的<strong>数量感觉</strong>——他对“多和少”“有和没有”“又来一个”的真实体会。这一节，我们专门聊这件最容易被忽视、却最打底的事。</p>
 <h3 id="c04-6">“数感”到底是什么？为什么它比“会数数”重要</h3>
 <p>“数感”是个听起来玄、其实很实在的词。你可以把它理解成：<strong>一个人对数量的直觉和亲切感</strong>——看到一堆东西，不用一个个数就大概知道“挺多”还是“没几个”；给少了，能察觉“不对，少了”；多给一个，能感到“诶，多了”。</p>
-<p>这种感觉，是远在“会数数”之前就存在的。它不是背出来的，是在无数次真实的多与少、给与拿、添与减里慢慢养出来的。一个数感好的孩子，将来学数学时，数字对他来说不是冷冰冰的符号，而是连着真实世界的“量”——说到“5”，他脑子里会浮现差不多五个东西的画面，而不是一个空洞的字。这就是为什么我们说：<strong>对小小孩，养数感 远比 教数数 重要。</strong></p>
+<p>这种感觉，是远在“会数数”之前就存在的。它不是背出来的，是在无数次真实的多与少、给与拿、添与减里慢慢养出来的。一个数感好的孩子，将来学数学时，数字对他来说不是冷冰冰的符号，而是连着真实世界的“量”——说到“5”，他脑子里会浮现差不多五个东西的画面，而不是一个空洞的字。这就是为什么我们说：<strong>对小小孩，养数感远比教数数重要。</strong></p>
 <p>而养数感的最佳场所，不是书桌，是饭桌、是玩具堆、是日常生活的每一个角落。它不需要专门腾时间，它就发生在你给他分葡萄、收积木、添饭的那些再普通不过的瞬间里。</p>
 <h3 id="c04-7">“还要”“没了”“都掉了”——孩子早就在表达数量</h3>
 <p>你留意一下，1 岁多的孩子在用各种方式表达数量，只是没用数字而已：</p>
@@ -1512,7 +1566,7 @@
 </ul>
 <p>看到没有？你没有在“上课”，你只是在好好说话。但在这种好好说话里，孩子一遍遍地把“没了”“还要”“多/少”“一个/两个”“一样多”这些数量概念，和真实的体验牢牢绑在了一起。这就是最高质量的数感启蒙，而且它不花一分钱、不占一分钟额外的时间。</p>
 <h3 id="c04-8">唱数儿歌：让数字先变成好听的声音</h3>
-<p>数字儿歌（“一二三四五，上山打老虎”“一二三四五六七，七个阿姨来摘果”）对这个阶段非常好，但你得用对心态。</p>
+<p>数字儿歌（“一二三四五，上山打老虎”“一二三四五六七，七六五四三二一”）对这个阶段非常好，但你得用对心态。</p>
 <p>它的价值在于：<strong>让孩子先熟悉数字的“声音”和“顺序”，觉得数字好玩、好听、有韵律。</strong> 这是在为日后理解数字意义铺路，就像孩子先会哼一首歌的调子，以后才慢慢懂歌词。等到三四岁，他真正开始“边点边数”的时候，这串早就听熟了的数字顺序，会帮上大忙。</p>
 <p>它的“不该期待”在于：<strong>别指望他借此真懂了数量。</strong> 他能流利地唱“一二三四五”，不代表他知道“五”是五个。这两件事在大脑里是分开发展的，“会按顺序念数字”长得早，“懂得数字对应多少个”长得晚。</p>
 <p>所以，唱归唱，开心唱，但你心里要清楚：这是在玩声音、玩韵律、玩亲子互动，不是在“教会他数学”。带着这个心态，你就不会因为他“只会唱不会数”而焦虑了。你也不必非得唱得“正确完整”，他唱跳了、唱乱了、自己瞎编了几个音，都挺好，那说明他在主动玩这串声音。</p>
@@ -1530,7 +1584,7 @@
 你可以这样说：“给你一个。还要呀？好，再加一个，现在两个啦。再来一个，三个！哇都吃完了，没有了，空盘子。”
 它在悄悄培养什么：把“还要/添加”“没了/吃完”和真实数量绑定，最朴素的“加一”“归零”体验，以及“越加越多”的方向感。</p>
 <p><strong>3. 唱数小火车</strong>
-抱着孩子或拉着他的小手，边走边唱数字儿歌，上下楼梯时尤其好用（下一节细说）。
+抱着孩子或拉着他的小手，边走边唱数字儿歌，上下楼梯时尤其好用（第六节细说）。
 你可以这样说：“一二三四五，宝宝去散步～”纯粹图个开心和韵律。
 它在悄悄培养什么：对数字声音和顺序的熟悉、亲子韵律互动。（记住：唱开心就好，不考他。）</p>
 <p><strong>4. 一支笔一个家</strong>
@@ -1549,12 +1603,12 @@
 <li><strong>别买太多“一按就报数”的电子玩具。</strong> 它替孩子把话说了，孩子只负责按，互动和思考都被省略了。养数感靠的是真实的多与少、你来我往的对话和真实物品的进进出出，不是塑料喇叭。</li>
 <li><strong>别强迫互动。</strong> 如果孩子今天不想玩配对、不想跟唱，没关系，换个他想玩的，或者干脆让他自己玩。逼出来的“启蒙”会让孩子对数量游戏产生反感，得不偿失。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>斯坦福大学早期数学教育研究与发展中心（DREME, Stanford University），<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>埃里克森研究所早期数学协作中心（Early Math Collaborative, Erikson Institute），<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
 <li>美国幼儿教育协会（NAEYC），<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
 <li>美国数学教师协会（NCTM），<a href="https://www.nctm.org" target="_blank" rel="noopener noreferrer">https://www.nctm.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c04-10">三、形状与空间：套杯、拼板和“上面下面里面外面”</h2>
     <figure class="atlas-figure">
@@ -1614,12 +1668,12 @@
 <li><strong>注意拼板、套杯的零件安全。</strong> 小块拼图、小套杯同样要确认尺寸，全程看护，玩完收好，别让小零件成为吞咽隐患。</li>
 <li><strong>别因为他“老把圆往方洞塞”就笑他、纠他。</strong> 试错就是学习。他正是在一次次“塞不进”里，搞明白形状的不同。你的耐心和不评判，比“教对”更重要。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>埃里克森研究所早期数学协作中心（Early Math Collaborative, Erikson Institute），<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
 <li>斯坦福大学早期数学教育研究与发展中心（DREME, Stanford University），<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>美国幼儿教育协会（NAEYC），<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
 <li>美国儿科学会育儿网站 HealthyChildren.org，<a href="https://www.healthychildren.org" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c04-14">四、分类的萌芽：把“一样的”放一起</h2>
 <p>“分类”听起来像个学校里的词，但它其实是人类思维特别基础的一项能力，而且——你信不信——一岁多的孩子就已经在偷偷练习了。这一节，我们聊聊“把一样的放一起”这件小事，为什么是数学，以及怎么陪孩子玩。</p>
@@ -1675,15 +1729,15 @@
 <li><strong>别为了“教分类”破坏他的自由玩。</strong> 如果他正按自己的玩法玩得高兴，别非要打断他来“做分类”。分类游戏是顺势引导，不是强行安排——他不感兴趣，就先放着。</li>
 <li><strong>当心收纳和分类用的小物件安全。</strong> 纽扣、小珠子、回形针这类天然适合分类的东西，对这个年龄恰恰是吞咽高风险品，要么换成大块安全物，要么全程紧盯、玩完立刻收走。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>埃里克森研究所早期数学协作中心（Early Math Collaborative, Erikson Institute），<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
 <li>美国幼儿教育协会（NAEYC），<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
 <li>斯坦福大学早期数学教育研究与发展中心（DREME, Stanford University），<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>美国数学教师协会（NCTM），<a href="https://www.nctm.org" target="_blank" rel="noopener noreferrer">https://www.nctm.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c04-18">五、重复和平行游戏：别打断他，那是他在学习</h2>
-<p>这一节，我想单独拎出来讲，因为它太重要，也太容易被家长误解。如果说这一整章只能记住一件事，我希望是这一件：<strong>当孩子一遍遍重复同一个动作时，请别打断他——他不是无聊，他是在学习。</strong></p>
+<p>这一节，我想单独拎出来讲，因为它太重要，也太容易被家长误解。如果说这一节只能记住一件事，我希望是这一件：<strong>当孩子一遍遍重复同一个动作时，请别打断他——他不是无聊，他是在学习。</strong></p>
 <h3 id="c04-19">第三十次倒水，不是无聊，是科学研究</h3>
 <p>你一定见过这个场景：孩子拿着杯子，把水倒进盆里，再舀起来，再倒进去，再舀起来……第五次了，第十次了，第三十次了，他还在倒，眼睛专注得发亮。你在旁边急得不行：“好啦好啦，玩点别的吧！”</p>
 <p>请你把那句话咽回去。</p>
@@ -1719,7 +1773,7 @@
 它在悄悄培养什么：尊重他的节奏、平行游戏的健康发展、被陪伴的安全感。</p>
 <p><strong>4. 同一个绘本读一百遍</strong>
 他要求把同一本书读了又读，那就读。重复听同一个故事，对语言、记忆和认知都好。
-你可以这样说：“又要这本呀？好，我们再读一遍！&#39;小熊找妈妈&#39;……”读到熟悉的句子，停一下，让他来接。
+你可以这样说：“又要这本呀？好，我们再读一遍！《小熊找妈妈》……”读到熟悉的句子，停一下，让他来接。
 它在悄悄培养什么：语言、记忆、预期（他会抢着说下一句）、安全感——重复在认知上的价值，同样适用于阅读。</p>
 </aside><aside class="warn-tip"><div class="warn-tip-label">⚠️ 要注意</div>
 <ul>
@@ -1729,12 +1783,12 @@
 <li><strong>别让“陪玩”变成“指挥”。</strong> 陪伴不等于一直发指令、一直纠正、一直“教”。很多时候，闭上嘴、安静地在旁边看着、需要时再出手，就是最好的陪伴。</li>
 <li><strong>别让屏幕替你“陪重复”。</strong> 孩子爱重复看同一个动画片段，和他亲手重复倒水，是完全不同的两件事。真实世界的重复操作有身体参与、有手感、有因果反馈、有结果可以观察；屏幕里的重复大多只是被动观看。这个阶段，尽量把重复留给真实的玩。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>哈佛大学儿童发展中心（Center on the Developing Child），<a href="https://developingchild.harvard.edu" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu</a></li>
 <li>零到三岁（ZERO TO THREE），<a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
 <li>美国幼儿教育协会（NAEYC），<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
 <li>美国儿科学会育儿网站 HealthyChildren.org，<a href="https://www.healthychildren.org" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c04-22">六、把“数学的话”自然地加进每一天</h2>
 <p>到这里你可能已经发现，这一章反复出现一个动作：<strong>说。</strong> 不是教，不是考，就是在陪孩子做事、玩耍时，把和数量、形状、空间有关的话，自然地说出来。这一节，我们把这件最重要、也最简单的事，单独讲透。</p>
@@ -1786,18 +1840,18 @@
 它在悄悄培养什么：数量、顺序、空间词，在每天必做的事里自然积累。</p>
 </aside><aside class="warn-tip"><div class="warn-tip-label">⚠️ 要注意</div>
 <ul>
-<li><strong>别把“说数学”变成“满堂灌”和考试。</strong> 重点是自然、点到为止，不是把每件事都变成教学，更不是不停追问“这是几”“那是几形”。孩子一感到被考，就会扫兴、走开。</li>
+<li><strong>别把“说数学”变成“满堂灌”和考试。</strong> 重点是自然、点到为止，不是把每件事都变成教学，更不是不停追问“这是几”“那是什么形状”。孩子一感到被考，就会扫兴、走开。</li>
 <li><strong>别因为孩子不回应、不接话就觉得“白说了”。</strong> 他在听、在吸收，只是还不一定回应（很多孩子是“先听进去很久，某天突然冒出来”）。语言的滋养是细水长流的，你只管自然地说，不用要求他立刻给反馈。</li>
 <li><strong>别用“教学腔”。</strong> 不需要刻意、严肃、字正腔圆地“教”，越像平时聊天、越带着玩的口气，孩子越受用。</li>
 <li><strong>别贪多贪难。</strong> 一次说太多、用太难的词（比如非要教“立方体”“平行”），对这个阶段没必要。围绕最基础的大白话（多少、大小、上下里外）就足够了。</li>
 <li><strong>别用屏幕的“数学动画”替代你的真人对话。</strong> 屏幕的声音再标准，也比不上你一边和他做事、一边对着真实物品说的话——后者有眼神、有动作、有回应、有当下真实的情境，这是任何屏幕都给不了的。这个年纪，真人陪着说，永远胜过任何“早教神器”。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>斯坦福大学早期数学教育研究与发展中心（DREME, Stanford University），<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>埃里克森研究所早期数学协作中心（Early Math Collaborative, Erikson Institute），<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
 <li>美国数学教师协会（NCTM），<a href="https://www.nctm.org" target="_blank" rel="noopener noreferrer">https://www.nctm.org</a></li>
 <li>零到三岁（ZERO TO THREE），<a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c04-26">七、写给容易焦虑的你：放轻松，你已经做得很好了</h2>
 <p>聊了这么多“怎么玩”“怎么说”，最后这一节，我想把工具放下，和你说几句掏心窝子的话。因为我知道，很多家长读到这里，心里那根弦反而更紧了：要做的好像好多啊，我会不会漏了？我做得够不够？别人家娃会数到二十了，我家这个还在乱倒水，是不是落后了？</p>
@@ -1837,12 +1891,12 @@
 <li><strong>别迷信任何“快速见效”的早教产品或课程。</strong> 这个阶段真正有用的，是免费的日常陪伴和对话，不是花钱买来的“速成”。对承诺“提升智商”“赢在起跑线”的东西，尤其要警惕——那多半是在卖你的焦虑，而不是真为你孩子好。</li>
 <li><strong>别忘了：你愿意翻开这一章、读到这里，本身就说明你是个用心的家长。</strong> 这份用心，已经是孩子最大的幸运了。请对自己也温柔一点，别那么苛求自己。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>哈佛大学儿童发展中心（Center on the Developing Child），<a href="https://developingchild.harvard.edu" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu</a></li>
 <li>零到三岁（ZERO TO THREE），<a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
 <li>美国儿科学会育儿网站 HealthyChildren.org，<a href="https://www.healthychildren.org" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org</a></li>
 <li>联合国儿童基金会（UNICEF）育儿板块，<a href="https://www.unicef.org/parenting" target="_blank" rel="noopener noreferrer">https://www.unicef.org/parenting</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <p>最后，把这一章的心意浓缩成几句话，送给此刻有点累、又很用心的你：</p>
 <p>1 到 2 岁的孩子，正用他的小手和小脚，第一次遇见这个由数、形和空间组成的世界。他塞、他倒、他堆、他推、他钻、他爬、他一遍又一遍地重复——<strong>这些不是瞎玩，这是他的数学课，而你，是他最好的同学和玩伴。</strong></p>
@@ -1867,7 +1921,7 @@
 </blockquote>
 <hr>
 <p>如果说 0–1 岁是“还根本不用谈数学”，1–2 岁是“在搬搬倒倒、塞进掏出里悄悄攒着数感”，那么 2–3 岁，就是一个特别热闹、特别可爱、也特别容易让家长“误会”的阶段。</p>
-<p>热闹在哪儿？这个年龄大致前后的孩子，嘴巴突然像开了闸。一两个月前还只会“妈妈、抱抱、要要”，转眼就能跟着你“一、二、三、四、五”地往上数，有的甚至能一口气背到二十、背到三十。坐电梯看见数字会念，看见广告牌上的“1”会指，吃饭前能跟着喊“三、二、一，开动！”——那股得意劲儿，那个奶声奶气的小调调，谁听了都要化掉。</p>
+<p>热闹在哪儿？这个年龄前后的孩子，嘴巴突然像开了闸。一两个月前还只会“妈妈、抱抱、要要”，转眼就能跟着你“一、二、三、四、五”地往上数，有的甚至能一口气背到二十、背到三十。坐电梯看见数字会念，看见广告牌上的“1”会指，吃饭前能跟着喊“三、二、一，开动！”——那股得意劲儿，那个奶声奶气的小调调，谁听了都要化掉。</p>
 <p>可爱也在这儿，“误会”也在这儿。</p>
 <p>很多家长一看孩子能从 1 背到 20，心里“咯噔”一下：哎呀，我家娃数学是不是有天赋？或者反过来——隔壁同龄的孩子都能背到 30 了，我家这个数到 7 就乱，是不是落后了、是不是该补补了？</p>
 <p>我想先把这一章最重要的一句话放在最前面。请你深吸一口气，把它记到心里去：</p>
@@ -1889,7 +1943,7 @@
 <h3 id="c05-2">嘴上的数字，和心里的数量，是两条腿</h3>
 <p>我们先打个比方。</p>
 <p>你有没有教过孩子背一首儿歌、或者背《三字经》的头几句？“人之初，性本善”——孩子背得滚瓜烂熟，可你要是问他“性本善是啥意思呀”，他多半一脸天真：不知道呀，但是好听！</p>
-<p>孩子早期的“一二三四五六七八九十”，本质上和背儿歌特别像。在他心里，这一长串很可能就是<strong>一首没有意义、但是好听、还能换来大人鼓掌的“声音串”</strong>。“一二三四五”是连在一起的一坨，就像“小燕子，穿花衣”是连在一起的一坨。他不一定知道“三”单独拎出来代表什么，就像他不一定知道“花衣”到底是件什么衣裳。有的孩子甚至会把“七八九”念成一个连读的音“七八九”，自己都分不清里面藏着三个数——这不是糊涂，这是“声音串”还没被切成一个一个的“零件”而已。</p>
+<p>孩子早期的“一二三四五六七八九十”，本质上和背儿歌特别像。在他心里，这一长串很可能就是<strong>一首没有意义、但是好听、还能换来大人鼓掌的“声音串”</strong>。“一二三四五”是连在一起的一坨，就像“小燕子，穿花衣”是连在一起的一坨。他不一定知道“三”单独拎出来代表什么，就像他不一定知道“花衣”到底是件什么衣裳。有的孩子甚至会把“七八九”含含糊糊连成一个音、一口气带过去，自己都分不清里面藏着三个数——这不是糊涂，这是“声音串”还没被切成一个一个的“零件”而已。</p>
 <p>发展心理学和早期数学教育里，专门用了两个词来区分这件事：</p>
 <ul>
 <li>一个叫 <strong>口头数数 / 唱数（rote counting，也叫 verbal counting）</strong>：就是像背歌谣一样，把数词按顺序念出来。</li>
@@ -1939,12 +1993,12 @@
 <li><strong>别在孩子点数手口不一时，急着打断纠正、露出失望。</strong> “哎呀又数错了！”“不对不对，重数！”——这种打断，最伤兴趣。他正一脸认真地探索呢，你一盆冷水下去，下次他可能就不愿意数了。如果实在想帮他，就笑眯眯地拉着他的手，陪他重新慢慢点一遍，把“纠错”变成“再玩一次”。</li>
 <li><strong>别用“奖励”逼数数。</strong> “数对了给你块糖”“数到十才能看动画”——一旦数数变成讨价还价的筹码，孩子对它本身的兴趣就被偷换掉了。让数数自己好玩，而不是用外面的东西去吊着。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>Erikson Institute Early Math Collaborative，《Big Ideas of Early Mathematics》：<a href="https://earlymath.erikson.edu/" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu/</a></li>
-<li>DREME（Development and Research in Early Math Education），Stanford University：<a href="https://dreme.stanford.edu/" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu/</a></li>
+<li>DREME（Development and Research in Early Mathematics Education），Stanford University：<a href="https://dreme.stanford.edu/" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu/</a></li>
 <li>NAEYC（美国幼儿教育协会），官网：<a href="https://www.naeyc.org/" target="_blank" rel="noopener noreferrer">https://www.naeyc.org/</a></li>
 <li>Zero to Three，官网：<a href="https://www.zerotothree.org/" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org/</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c05-4">二、最关键的那一步：“一一对应”——一个对一个</h2>
 <h3 id="c05-5">什么是一一对应？它为什么是地基里的地基</h3>
@@ -1990,12 +2044,12 @@
 <li><strong>别只在“正式数数”时才想起数学。</strong> 一一对应的精华就在日常。如果你只在拿出卡片、正襟危坐时才“教数学”，反而把它框死了、变累了。它本该像呼吸一样，融在递碗、配袜子的每一天里。</li>
 <li><strong>小东西注意安全。</strong> 用扣子、小球这类做游戏时，全程有大人在旁边，玩完收好。这个年龄的孩子还可能往嘴里塞，安全永远排在数学前面。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>Erikson Institute Early Math Collaborative，《Big Ideas of Early Mathematics》：<a href="https://earlymath.erikson.edu/" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu/</a></li>
 <li>DREME，Stanford University：<a href="https://dreme.stanford.edu/" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu/</a></li>
 <li>NAEYC，官网：<a href="https://www.naeyc.org/" target="_blank" rel="noopener noreferrer">https://www.naeyc.org/</a></li>
 <li>NCTM（美国数学教师协会），官网：<a href="https://www.nctm.org/" target="_blank" rel="noopener noreferrer">https://www.nctm.org/</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c05-7">三、那个神奇的瞬间：“数完最后一个，就是一共”</h2>
 <h3 id="c05-8">基数原则：藏在数数最后的“啊哈”</h3>
@@ -2024,7 +2078,7 @@
 <blockquote>
 <p><strong>怎么玩：</strong> 数完三块积木“一共三块”之后，把积木换个位置、排成一排或堆成一堆，再问：“咦，现在还是几块呀？”让他发现：哦，不管怎么摆，还是三块。</p>
 <p><strong>你可以这样说：</strong> “刚才是三块，现在我把它们排成一条线……你猜还是几块？我们再数数看——一、二、三，还是三块！它没有变多也没有变少哦，神奇吧！”</p>
-<p><strong>它在悄悄培养什么：</strong> 悄悄渗透一个更深的道理——东西的数量，不会因为摆法变了就变（这叫“数量守恒”的萌芽，要到更大、往往四五岁以后才真正稳固，现在只是埋个有趣的种子）。同时再次强化“数完的那个数代表总数”。</p>
+<p><strong>它在悄悄培养什么：</strong> 悄悄渗透一个更深的道理——东西的数量，不会因为摆法变了就变（这叫“数量守恒”的萌芽，要到更大、往往五六岁甚至上小学以后才真正稳固，现在只是埋个有趣的种子）。同时再次强化“数完的那个数代表总数”。</p>
 </blockquote>
 <p><strong>3. 抓一把，数一数，装进去</strong></p>
 <blockquote>
@@ -2041,16 +2095,16 @@
 </aside><aside class="warn-tip"><div class="warn-tip-label">⚠️ 要注意</div>
 <ul>
 <li><strong>别逼他“必须答出一共几个”。</strong> 这是个需要等待开窍的能力，逼不出来。你连着问三遍“到底一共几个！”，只会让他紧张。问一次，他答不上来，你就自己温柔地把答案说出来，过几天再玩。等，是这里最重要的功夫。</li>
-<li><strong>别因为他“又重头数了”就觉得他笨、或者自己没教好。</strong> 重头数，正是这个阶段的典型表现，说明他还在路上，一切正常。开窍是水到渠成的事，急不来。</li>
+<li><strong>别因为他“又从头数了”就觉得他笨、或者自己没教好。</strong> 从头数，正是这个阶段的典型表现，说明他还在路上，一切正常。开窍是水到渠成的事，急不来。</li>
 <li><strong>别用“考问”的语气连环追问。</strong> “几个？再说一遍？刚说的对吗？真的吗？”——把温馨的陪玩变成审讯，是兴趣杀手。我们是在玩，不是在验收。</li>
 <li><strong>别因为他暂时不会“拿三个”就反复操练。</strong> 这是更难的一步，不是这个阶段的“必达目标”。今天玩不来，过一个月再玩，可能就轻松了。别把好玩的事练成任务。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>DREME，Stanford University：<a href="https://dreme.stanford.edu/" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu/</a></li>
 <li>Erikson Institute Early Math Collaborative：<a href="https://earlymath.erikson.edu/" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu/</a></li>
 <li>NCTM（美国数学教师协会），官网：<a href="https://www.nctm.org/" target="_blank" rel="noopener noreferrer">https://www.nctm.org/</a></li>
 <li>维基百科，“Counting”词条：<a href="https://en.wikipedia.org/wiki/Counting" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Counting</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c05-10">四、不用数也知道：“一眼看出几个”的本事（一眼识数）</h2>
 <h3 id="c05-11">什么是“一眼识数”？我们大人天天在用</h3>
@@ -2061,7 +2115,7 @@
 <p>而且，培养一眼识数特别轻松、特别好玩，因为它不需要“数”，只需要“看”和“认”。</p>
 <h3 id="c05-12">骰子、手指、点点：天生的“一眼识数”教具</h3>
 <p>你有没有发现，骰子上的点数（一个点、两个点、三个点……）、麻将、扑克牌、还有我们的手指头，其实都是现成的“一眼识数”教具？</p>
-<p>它们的妙处在于：点子的排列是固定的、有规律的。骰子上的“三”永远是斜斜的三个点，看多了，孩子不用数，看一眼那个图案就知道“是三”。这种固定图案，特别有助于孩子建立“数量的样子”——心理学上有时把这种“看图案认数”叫作“概念性一眼识数”，意思是他记住了“三个点摆成这样”的整体形象。</p>
+<p>它们的妙处在于：点子的排列是固定的、有规律的。骰子上的“三”永远是斜斜的三个点，看多了，孩子不用数，看一眼那个图案就知道“是三”。这种固定图案，特别有助于孩子建立“数量的样子”——他记住的是“三个点摆成这样”的整体形象。（研究里说的“概念性一眼识数”是再往后的一步：把一堆点看成“2 和 3”这样的小组，合起来知道是 5。）</p>
 <aside class="do-tip"><div class="do-tip-label">🎮 在家这样玩</div>
 <p><strong>1. 骰子认点点</strong></p>
 <blockquote>
@@ -2093,12 +2147,12 @@
 <li><strong>别把一眼识数游戏变成抢答考试、答错就扫兴。</strong> 它的乐趣在“快、巧、像变魔术”。如果你板着脸“错了，再看！”，魔术就变成了考试，孩子立刻没兴趣。答错就笑呵呵“哈哈再来一次”。</li>
 <li><strong>别只盯着固定排列、忽略了真实生活。</strong> 骰子点卡是好工具，但别让孩子以为“三”只长骰子那个样。多在生活里指给他看各种各样的“三个”——三个苹果、三只袜子、三个台阶，他才知道“三”是个到处都有的概念，不是一张卡片。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>Erikson Institute Early Math Collaborative，《Big Ideas of Early Mathematics》：<a href="https://earlymath.erikson.edu/" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu/</a></li>
 <li>DREME，Stanford University：<a href="https://dreme.stanford.edu/" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu/</a></li>
 <li>维基百科，“Subitizing”词条：<a href="https://en.wikipedia.org/wiki/Subitizing" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Subitizing</a></li>
 <li>NAEYC，官网：<a href="https://www.naeyc.org/" target="_blank" rel="noopener noreferrer">https://www.naeyc.org/</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c05-13">五、“谁的多？”——先学会“比”，不急着比数字</h2>
 <h3 id="c05-14">比多少，靠的不是数字，是“对一对”</h3>
@@ -2134,7 +2188,7 @@
 <p><strong>4. 大碗小碗，谁装得多</strong></p>
 <blockquote>
 <p><strong>怎么玩：</strong> 玩水、玩米、玩沙的时候，拿两个杯子，让孩子比“哪个装得多”。可以倒来倒去：“这杯倒进那杯，装得下吗？满出来了吗？”</p>
-<p><strong>你可以这样说：</strong> “这两杯水，哪杯多呀？我们把这杯倒进这杯试试——哎呀满出来了，说明这杯更多！”</p>
+<p><strong>你可以这样说：</strong> “这两个杯子，哪个装得多呀？我们把这一杯装满，倒进那个空杯子试试——哎呀满出来了，说明这一杯装得更多！”</p>
 <p><strong>它在悄悄培养什么：</strong> 这是“量”的比较（连续的量，不是一个一个的数），是数量感受的另一个维度，为以后理解“容量、体积”埋下生活化的种子。玩水玩沙孩子又特别开心。</p>
 </blockquote>
 <p><strong>5. “公平分”——一人一个轮着发</strong></p>
@@ -2150,12 +2204,12 @@
 <li><strong>别把“比多少”变成“比输赢”的攀比。</strong> 比多少是认知游戏，不是“谁赢谁牛”。尤其多个孩子在一起时，别用“看谁多谁厉害”来刺激，容易让孩子把数量和“我比你强”绑在一起，得不偿失。</li>
 <li><strong>别只在分东西时强调“谁多”，也常说说“一样多”。</strong> 很多家长无意中只在“分得不公平”时才提多少，结果孩子满脑子“谁多谁少”。多带他玩“配得刚刚好、一样多”的体验，让“相等”也成为他熟悉的概念。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>Erikson Institute Early Math Collaborative，《Big Ideas of Early Mathematics》：<a href="https://earlymath.erikson.edu/" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu/</a></li>
 <li>DREME，Stanford University：<a href="https://dreme.stanford.edu/" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu/</a></li>
 <li>NCTM，官网：<a href="https://www.nctm.org/" target="_blank" rel="noopener noreferrer">https://www.nctm.org/</a></li>
 <li>NAEYC，官网：<a href="https://www.naeyc.org/" target="_blank" rel="noopener noreferrer">https://www.naeyc.org/</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c05-16">六、归归类、排排队、找形状：数学不只是数字</h2>
 <h3 id="c05-17">数学远不止“数数”，还有规律、关系和空间</h3>
@@ -2199,7 +2253,7 @@
 <p><strong>5. 三明治变形状——吃的也能玩形状</strong></p>
 <blockquote>
 <p><strong>怎么玩：</strong> 做三明治、切水果、烙小饼时，切成不同形状：方形的、三角形的（对角一切就是三角）、用模具压成圆形的。边吃边认。</p>
-<p><strong>你可以这样说：</strong> “妈妈把面包切一刀，变成两个三角形啦！你吃的是三角形，妈妈吃方形。”“苹果切开，中间是不是有点像小星星？”</p>
+<p><strong>你可以这样说：</strong> “妈妈把面包切一刀，变成两个三角形啦！你吃的是三角形，妈妈吃方形。”“苹果横着切开，中间是不是有点像小星星？”</p>
 <p><strong>它在悄悄培养什么：</strong> 把形状和最有动力的“吃”结合，认形状的同时还隐约感受“一个方形切一刀变两个三角形”——这是几何和“分割”的有趣启蒙。</p>
 </blockquote>
 <p><strong>6. 排个小规律——红蓝红蓝接下去</strong></p>
@@ -2216,12 +2270,12 @@
 <li><strong>别因为孩子说错形状就当场严肃纠正。</strong> 他把三角形叫成“尖尖的”，特别可爱也特别对——他抓住了三角形的特征！你只要顺势补一句“对，尖尖的，这个叫三角形哦”，别否定他的观察。</li>
 <li><strong>别只给他“完美的标准图形”。</strong> 现实里的形状有大有小、有胖有瘦、躺着的站着的。如果只见过卡片上端正的三角形，孩子容易以为“倒过来的、瘦长的就不是三角形”。多让他见识各种各样的形状，他的概念才不会被框死。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>NCTM（美国数学教师协会），官网：<a href="https://www.nctm.org/" target="_blank" rel="noopener noreferrer">https://www.nctm.org/</a></li>
 <li>Erikson Institute Early Math Collaborative：<a href="https://earlymath.erikson.edu/" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu/</a></li>
 <li>DREME，Stanford University：<a href="https://dreme.stanford.edu/" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu/</a></li>
 <li>NAEYC，官网：<a href="https://www.naeyc.org/" target="_blank" rel="noopener noreferrer">https://www.naeyc.org/</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c05-21">七、趁着语言大爆发，把“数学词汇”喂进去</h2>
 <h3 id="c05-22">2–3 岁是语言金矿，数学词也搭着这趟车</h3>
@@ -2275,18 +2329,18 @@
 </blockquote>
 </aside><aside class="warn-tip"><div class="warn-tip-label">⚠️ 要注意</div>
 <ul>
-<li><strong>别用 App、动画片代替真人陪聊和真实点数。</strong> 这是这个阶段最大的坑之一。再好的数学 App，也给不了真实物品摸在手里的质感，给不了你那句带着表情和温度的“一共几个呀”。屏幕是单向的，而数学启蒙最需要的，是你和孩子之间一来一回的真实互动、真实的东西被真实地摸过数过。多家权威机构都建议：大致 2 岁前尽量避免（视频通话除外）；2 岁以后也要严格控制时长、优先选高质量内容、并且尽量有大人陪着一起看、一起聊。这个年龄，真人陪玩和实物，无可替代。（具体建议可参考本节来源。）</li>
+<li><strong>别用 App、动画片代替真人陪聊和真实点数。</strong> 这是这个阶段最大的坑之一。再好的数学 App，也给不了真实物品摸在手里的质感，给不了你那句带着表情和温度的“一共几个呀”。屏幕是单向的，而数学启蒙最需要的，是你和孩子之间一来一回的真实互动、真实的东西被真实地摸过数过。多家权威机构都建议：大致 2 岁前尽量避免让孩子看屏幕（视频通话除外）；2 岁以后也要严格控制时长、优先选高质量内容、并且尽量有大人陪着一起看、一起聊。这个年龄，真人陪玩和实物，无可替代。（具体建议可参考本节来源。）</li>
 <li><strong>别把“数学话”变成“数学考”。</strong> 喂词的精髓是“自然地说给他听、和他聊”，不是“不停地考他”。如果你一开口就是“这是几？那是几？什么形状？”，聊天就变审问了。多陈述、多感叹、多开放提问，少封闭考问。</li>
 <li><strong>别强迫孩子“表演式数数”给别人看。</strong> “来，给爷爷数个数！”“在阿姨面前数到 20 给她听听！”——这种当众表演的要求，会把数数变成讨好大人的任务，甚至带来压力和抵触。数数是他自己探索世界的工具，不是给大人鼓掌用的节目。他愿意当众数，欢迎；不愿意，千万别逼、别扫他面子。</li>
 <li><strong>别在他说错词时反复纠正、打断。</strong> 他把“高”说成“大”、把“明天”说成“昨天”，都太正常。你只要在自己的话里把正确的说法自然地用出来（温和示范），不用揪着他改。被频繁纠正的孩子，会越来越不敢开口。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（5）</summary><ol>
 <li>DREME，Stanford University，“Math Talk” / Family Math 资源：<a href="https://dreme.stanford.edu/" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu/</a></li>
 <li>Zero to Three，官网：<a href="https://www.zerotothree.org/" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org/</a></li>
 <li>美国儿科学会（AAP），HealthyChildren.org（含幼儿媒体使用建议）：<a href="https://www.healthychildren.org/" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org/</a></li>
 <li>NAEYC，官网：<a href="https://www.naeyc.org/" target="_blank" rel="noopener noreferrer">https://www.naeyc.org/</a></li>
 <li>Harvard University，Center on the Developing Child：<a href="https://developingchild.harvard.edu/" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu/</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c05-25">写在这一章的最后</h2>
 <p>如果你一路读到这里，我想再陪你把心放一放。</p>
@@ -2296,12 +2350,12 @@
 <p>就这些。温温的，松松的，融在一天天的日子里。</p>
 <p>也许你自己当年就有点怕数学，一想到要“启蒙”心里就发怵。请放心：这一章里没有一件事，是需要你“会数学”才能做的。你只需要会陪他玩、会跟他聊、会在他数错时不皱眉。你的从容，本身就是他最好的数学环境——因为孩子是从你脸上的表情，学到“数学是好玩的，还是吓人的”。</p>
 <p>你不需要会教数学。你只需要在他身边，从从容容地，陪他一起，慢慢摸到那扇“多少”的门——然后，把推开它的乐趣和时间，留给他自己。</p>
-<section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+<details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>Harvard University，Center on the Developing Child：<a href="https://developingchild.harvard.edu/" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu/</a></li>
 <li>Zero to Three，官网：<a href="https://www.zerotothree.org/" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org/</a></li>
 <li>Erikson Institute Early Math Collaborative：<a href="https://earlymath.erikson.edu/" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu/</a></li>
 <li>DREME，Stanford University：<a href="https://dreme.stanford.edu/" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu/</a></li>
-</ol></section>
+</ol></details>
 </div>
     </article>
     <article class="chapter" id="chapter-06" style="--chapter:#6e8f6a">
@@ -2380,12 +2434,12 @@
 <li><p><strong>别用“快点数、数快点”去催。</strong> 数数是个需要专注、手口配合的精细活儿，催促只会让他乱、让他慌。让他慢慢来，数得慢，反而数得准。</p>
 </li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
-<li>DREME (Development and Research in Early Math Education), Stanford University，《Early Math Resources》<a href="https://dreme.stanford.edu/" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu/</a></li>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
+<li>DREME (Development and Research in Early Mathematics Education), Stanford University，《Early Math Resources》<a href="https://dreme.stanford.edu/" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu/</a></li>
 <li>Erikson Institute Early Math Collaborative，《Big Ideas of Early Mathematics》<a href="https://earlymath.erikson.edu/" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu/</a></li>
 <li>National Council of Teachers of Mathematics (NCTM)，《Early Childhood Mathematics》<a href="https://www.nctm.org/" target="_blank" rel="noopener noreferrer">https://www.nctm.org/</a></li>
 <li>NAEYC，《Early Childhood Mathematics》<a href="https://www.naeyc.org/" target="_blank" rel="noopener noreferrer">https://www.naeyc.org/</a></li>
-</ol></section>
+</ol></details>
 <h2 id="c06-4">二、把“数字符号”接上“数量”：认数字 vs 懂数量</h2>
 <h3 id="c06-5">一个最容易被搞反的优先级</h3>
 <p>我们先做一个小小的区分，因为它太重要了。</p>
@@ -2402,7 +2456,7 @@
 <h3 id="c06-6">怎么帮他把“3”和“●●●”接上头</h3>
 <p>接上头的关键，不是让他对着卡片反复念“这是 3、这是 3、这是 3”，而是让他<strong>在真实的数量旁边，反复地遇见这个符号</strong>，让符号自自然然地“贴”到数量上去。</p>
 <p>生活里这样的机会其实到处都是：电梯按钮上的数字（按 3 楼时，“我们要去的就是 3 楼”）、遥控器上的频道、门牌号、日历上的日期、钟表上的点、扑克牌、骰子、超市价签、外卖单上的份数……你完全不用刻意制造，只要在碰到这些数字的时候，顺口把“这个符号”和“它代表多少 / 它指哪个”连起来说一说就好。</p>
-<p>我特别想推荐两样小东西：<strong>骰子</strong>和<strong>点卡</strong>。骰子妙在它一面既有“4 这个数量的点子”、又能让孩子去数，把“看一眼就知道几个”和“一个一个数”自然连在了一起。点卡（自己用硬纸片做：一面写数字“4”、另一面画四个点）更是天生为“配对”而生的好玩具。这种“看一眼就知道是几个”的本事，研究里有个名字叫“感数”——三四个以内的小数量，孩子常常不用数就能一眼认出来，这也是数感很重要的一块，多用骰子、点卡玩，正好在喂它。</p>
+<p>我特别想推荐两样小东西：<strong>骰子</strong>和<strong>点卡</strong>。骰子妙在它一面既有“4 这个数量的点子”、又能让孩子去数，把“看一眼就知道几个”和“一个一个数”自然连在了一起。点卡（自己用硬纸片做两套：一套写数字，一套画对应数量的圆点）更是天生为“配对”而生的好玩具。这种“看一眼就知道是几个”的本事，就是上一章讲过的“一眼识数”（subitizing，也有人译作“感数”）——三四个以内的小数量，孩子常常不用数就能一眼认出来，这也是数感很重要的一块，多用骰子、点卡玩，正好在喂它。</p>
 <aside class="do-tip"><div class="do-tip-label">🎮 在家这样玩</div>
 <p><strong>1）数字和点卡“找朋友”</strong></p>
 <p>怎么玩：自己用硬纸片做两套卡。一套写数字 0–5（先别贪多），一套画对应数量的圆点（一个点、两个点、三个点……）。和孩子一起玩“找朋友”——把“3”和画着●●●的那张，配成一对好朋友。</p>
@@ -2435,12 +2489,12 @@
 <li><p><strong>别因为他把“6”和“9”搞混、把数字念串了就着急。</strong> 形状像的、读音近的，这个年龄混着很正常。轻轻说一遍正确的，带过去就好，别当成大事反复纠。</p>
 </li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>DREME, Stanford University，《Subitizing &amp; Number Sense Resources》<a href="https://dreme.stanford.edu/" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu/</a></li>
 <li>Erikson Institute Early Math Collaborative，《Number Sense (Big Ideas)》<a href="https://earlymath.erikson.edu/" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu/</a></li>
 <li>NAEYC，《Math at Home》<a href="https://www.naeyc.org/" target="_blank" rel="noopener noreferrer">https://www.naeyc.org/</a></li>
 <li>ZERO TO THREE，《Early Math》<a href="https://www.zerotothree.org/" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org/</a></li>
-</ol></section>
+</ol></details>
 <h2 id="c06-7">三、写数字：可以开始，但千万别较劲</h2>
 <h3 id="c06-8">先把焦虑稳稳放下</h3>
 <p>到了三岁多、四岁，很多家长会冒出一个新念头：“是不是该教他写数字了？”幼儿园门口、家长群里，也总有人在比“我家孩子会写 1 到 10 了”。</p>
@@ -2485,12 +2539,12 @@
 <li><p><strong>别用写数字，挤掉了自由玩和动手玩。</strong> 串珠、捏泥、搭积木对这个阶段的价值，远大于在纸上一笔一画地写数字。别把时间花反了。</p>
 </li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>HealthyChildren.org (American Academy of Pediatrics)，《Developmental Milestones / Fine Motor Skills》<a href="https://www.healthychildren.org/" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org/</a></li>
 <li>ZERO TO THREE，《Early Development &amp; Fine Motor Skills》<a href="https://www.zerotothree.org/" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org/</a></li>
 <li>NAEYC，《Young Children &amp; Early Learning》<a href="https://www.naeyc.org/" target="_blank" rel="noopener noreferrer">https://www.naeyc.org/</a></li>
 <li>American Academy of Pediatrics，<a href="https://www.aap.org/" target="_blank" rel="noopener noreferrer">https://www.aap.org/</a></li>
-</ol></section>
+</ol></details>
 <h2 id="c06-11">四、早期加减的“感觉”：用生活和实物，不上算式</h2>
 <h3 id="c06-12">加减，先是一种“感觉”，不是一道“题”</h3>
 <p>我们大人一听“加减”，脑子里立刻蹦出“3+2=5”这样的算式。但对一个三四岁的孩子来说，加减最初不该是纸上的式子，而应该是一种<strong>在身体和生活里反复体验过的、活生生的感觉</strong>：</p>
@@ -2535,12 +2589,12 @@
 <li><p><strong>别因为他算不出就着急。</strong> 这个年龄“想不出来还剩几”，太正常了。算不出，就一起把实物再数一遍，重点是过程里的体验和琢磨，不是“答对”那一下。</p>
 </li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>Erikson Institute Early Math Collaborative，《Operations: Addition &amp; Subtraction (Big Ideas)》<a href="https://earlymath.erikson.edu/" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu/</a></li>
 <li>DREME, Stanford University，《Operations &amp; Number Sense Resources》<a href="https://dreme.stanford.edu/" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu/</a></li>
 <li>NCTM，《Early Childhood Mathematics》<a href="https://www.nctm.org/" target="_blank" rel="noopener noreferrer">https://www.nctm.org/</a></li>
 <li>NAEYC，《Math at Home》<a href="https://www.naeyc.org/" target="_blank" rel="noopener noreferrer">https://www.naeyc.org/</a></li>
-</ol></section>
+</ol></details>
 <h2 id="c06-14">五、模式与规律：藏在游戏里的“代数启蒙”</h2>
 <h3 id="c06-15">为什么“找规律”这么重要</h3>
 <p>如果让我在这一章里挑一件“看起来最不像数学、其实最是数学”的事，那一定是<strong>模式（pattern），也就是我们常说的“规律”</strong>。</p>
@@ -2585,12 +2639,12 @@
 <li><p><strong>接错了，不批评。</strong> 接错，说明他还在摸索这串规律，很正常。你可以陪他一起从头把这串排列“读”一遍，让那个一来一回的节奏帮他听出来、悟出来，而不是直接告诉他“错了”。</p>
 </li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>DREME, Stanford University，《Patterns &amp; Algebraic Thinking Resources》<a href="https://dreme.stanford.edu/" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu/</a></li>
 <li>Erikson Institute Early Math Collaborative，《Pattern (Big Ideas of Early Mathematics)》<a href="https://earlymath.erikson.edu/" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu/</a></li>
 <li>NCTM，《Early Childhood Mathematics》<a href="https://www.nctm.org/" target="_blank" rel="noopener noreferrer">https://www.nctm.org/</a></li>
 <li>NAEYC，《Math &amp; Young Children》<a href="https://www.naeyc.org/" target="_blank" rel="noopener noreferrer">https://www.naeyc.org/</a></li>
-</ol></section>
+</ol></details>
 <h2 id="c06-17">六、测量启蒙：比一比，不上尺子</h2>
 <h3 id="c06-18">测量的第一步，是“比较”，不是“读数”</h3>
 <p>提起“测量”，我们又会习惯性地想到尺子、秤、刻度、单位。但对三四岁的孩子来说，测量启蒙的第一步，跟数字、单位一点关系都没有，而是更朴素、更身体化的一件事——<strong>比较</strong>。</p>
@@ -2631,12 +2685,12 @@
 <li><p><strong>别把“比较”变成“攀比”。</strong> 我们“比”的是物品的属性，不是孩子和孩子之间谁高谁矮谁重。千万别顺嘴把测量游戏，带到“你看你比人家小朋友还矮”上去——那就既跑偏、又伤人了。</p>
 </li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>Erikson Institute Early Math Collaborative，《Measurement (Big Ideas of Early Mathematics)》<a href="https://earlymath.erikson.edu/" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu/</a></li>
 <li>DREME, Stanford University，《Measurement Resources》<a href="https://dreme.stanford.edu/" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu/</a></li>
 <li>NCTM，《Early Childhood Mathematics》<a href="https://www.nctm.org/" target="_blank" rel="noopener noreferrer">https://www.nctm.org/</a></li>
 <li>NAEYC，《Math at Home》<a href="https://www.naeyc.org/" target="_blank" rel="noopener noreferrer">https://www.naeyc.org/</a></li>
-</ol></section>
+</ol></details>
 <h2 id="c06-20">七、空间与方位：在搭、拼、找里长出“空间脑”</h2>
 <h3 id="c06-21">空间感，是常被忽略的数学硬实力</h3>
 <p>聊起数学启蒙，大家的注意力几乎全在“数”上。但其实，还有一大块同样重要、却常常被忽略的能力，叫<strong>空间能力</strong>——对形状、位置、方向、远近，对上下、左右、前后、里外的理解和把玩。</p>
@@ -2677,12 +2731,12 @@
 <li><p><strong>少包办，多等待。</strong> 看他卡住了，先别急着伸手。给他多一点时间，相信他能自己试出来——那一声“我自己搭成啦！”的欢呼、那张脸上的光，比你帮他搭得又快又好，珍贵一百倍。</p>
 </li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>Harvard Center on the Developing Child，《Early Childhood Development》<a href="https://developingchild.harvard.edu/" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu/</a></li>
 <li>DREME, Stanford University，《Spatial Relations &amp; Geometry Resources》<a href="https://dreme.stanford.edu/" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu/</a></li>
 <li>Erikson Institute Early Math Collaborative，《Spatial Relationships &amp; Shape (Big Ideas)》<a href="https://earlymath.erikson.edu/" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu/</a></li>
 <li>NAEYC，《Math &amp; Block Play》<a href="https://www.naeyc.org/" target="_blank" rel="noopener noreferrer">https://www.naeyc.org/</a></li>
-</ol></section>
+</ol></details>
 <h2 id="c06-23">八、把这一年轻轻收个尾：你只需要做那个从容的人</h2>
 <p>写到这里，这一章的“怎么做”已经讲了一大堆。但我想在最后，把所有具体的玩法都先放到一边，跟你说几句更要紧、更想让你记在心里的话。</p>
 <h3 id="c06-24">这一年，理解永远比速度重要</h3>
@@ -2708,13 +2762,13 @@
 </ul>
 <p>这一年走完，你的孩子大概不会变成什么“数学神童”——他也根本不需要。他只要带着一双爱找规律的眼睛、一双爱搭爱拼的手、一个遇到“有多少”会想去数一数的脑子，以及最重要的——<strong>一份“数学好像还挺好玩”的好心情</strong>，轻轻松松地，走向下一年，就足够好了。</p>
 <p>而你，只要继续做那个从容的、愿意蹲下来陪他玩的大人，就已经做得非常非常好了。</p>
-<section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+<details class="sources"><summary class="sources-title">来源与延伸阅读（5）</summary><ol>
 <li>Harvard Center on the Developing Child，《Serve and Return / Brain Architecture》<a href="https://developingchild.harvard.edu/" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu/</a></li>
 <li>DREME, Stanford University，《Family Math Resources》<a href="https://dreme.stanford.edu/" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu/</a></li>
 <li>NAEYC，《Math at Home》<a href="https://www.naeyc.org/" target="_blank" rel="noopener noreferrer">https://www.naeyc.org/</a></li>
 <li>ZERO TO THREE，《Early Math》<a href="https://www.zerotothree.org/" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org/</a></li>
 <li>Erikson Institute Early Math Collaborative，《Big Ideas of Early Mathematics》<a href="https://earlymath.erikson.edu/" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu/</a></li>
-</ol></section>
+</ol></details>
 </div>
     </article>
     <article class="chapter" id="chapter-07" style="--chapter:#b07f86">
@@ -2733,7 +2787,7 @@
 <strong>温馨口径：</strong>这是启蒙陪玩建议，不是教学大纲，更不是处方；每个孩子节奏不同，请不要拿月龄去对标和焦虑。</p>
 </blockquote>
 <p>如果说三岁前我们陪孩子建立的是“一个、两个、好多”这种最朴素的数量感觉，那么到了四五岁前后，孩子的脑子里会悄悄发生一件特别美妙的事：他开始觉得数字是“可以拆、可以拼、可以变”的东西了。</p>
-<p>你可能会在某个再普通不过的下午，听见这样的对话——你给孩子分饼干，本来一人三块，孩子忽然说：“妈妈你那块给我一块，那我就有四块，你就剩两块啦。”你愣一下，心里咯噔一声：咦，他怎么会算了？</p>
+<p>你可能会在某个再普通不过的下午，听见这样的对话——你给孩子分饼干，本来一人三块，孩子忽然说：“妈妈你的给我一块，那我就有四块，你就剩两块啦。”你愣一下，心里咯噔一声：咦，他怎么会算了？</p>
 <p>其实他不是凭空“会算”了，而是他开始<strong>理解数量是怎么组合起来、又怎么拆开的</strong>。这就是这一章要讲的核心：四五岁这一年前后，是孩子从“会数数”慢慢走向“会运算”的一座桥。但请你先记住一句要紧的话——这座桥的关键，从来不是让孩子早一点学会加减法的算式，而是让他先在心里、在手指上、在真实的饼干和积木上，把“5 就是 2 和 3”“再来 2 个就多 2 个”这件事<strong>摸透、玩熟、想明白</strong>。</p>
 <p>我特别想先给你吃一颗定心丸：四五岁孩子之间的差别，大得超出很多家长的想象。有的孩子四岁出头就开始对数字着迷，张口闭口“那个有几个”；有的孩子快五岁了还更爱玩泥巴、追蝴蝶，对数字爱搭不理——这两种孩子，都完完全全是正常的。发展心理学和早期教育研究一再强调：在学龄前这个阶段，个体差异本来就极大，月龄从来不是一把可以拿来排队、对标的尺子。所以这一章里所有提到的“大致在四五岁前后会……”，请你都当成一个松松垮垮的、留足了余地的参考，而不是一张你家娃必须按时打卡的时刻表。</p>
 <p>这一章我们会聊几件大事：运算的直觉（合成分解、加减、估算）、模式的进阶、几何与空间、以及“会量东西”（测量、时间、钱）。它们听起来很“数学”，但你会发现，全都能在厨房、楼梯、玩具筐和过家家里玩出来。你不需要会教，你只需要陪着玩、陪着聊、陪着慢慢来。</p>
@@ -2757,7 +2811,7 @@
 <p>我知道有些家长心里会犯嘀咕：“道理我懂，可万一这么&#39;慢悠悠&#39;地玩，孩子上了小学跟不上怎么办？”我特别理解这份担心。但你可以反过来想一想：小学一年级的数学，几乎全部建立在“理解 20 以内数的组成与加减”之上——而这恰恰就是你现在陪他用葡萄、用手指反复玩透的东西。一个把“5 是 2 和 3”“8 还差 2 就到 10”玩得滚瓜烂熟、心里有底的孩子，上学后面对算式时，是“哦，这个我懂”；而一个被提前逼着背了一堆算式、却没摸过实物的孩子，面对的常常是“这是啥，我背过吗”。哪一种更可能“跟得上”，其实不难判断。所以，陪他慢慢玩透，不是耽误，恰恰是你能给他的、最扎实的“提前量”。</p>
 <h3 id="c07-3">用身体和实物去“看见”组成</h3>
 <p>四五岁的孩子，抽象思维还在慢慢长，他们特别需要<strong>看得见、摸得着</strong>的东西来撑着思考。所以这个阶段最忌讳的，就是跳过实物、直接上算式。</p>
-<p>最好的工具其实就长在孩子自己身上——<strong>十根手指</strong>。手指是天然的、随身携带的“计算器”，而且它特别适合用来表达“组成”：伸出 5 根手指，弯下去 2 根，还剩 3 根，“你看，5 就是 2 和 3 拼起来的”。很多家长怕孩子“掰手指丢人”“掰手指就是笨”，急着不让孩子数手指——这其实是个挺普遍的误区，我们后面“要注意”里会专门掰开来讲。</p>
+<p>最好的工具其实就长在孩子自己身上——<strong>十根手指</strong>。手指是天然的、随身携带的“计算器”，而且它特别适合用来表达“组成”：伸出 5 根手指，弯下去 2 根，还剩 3 根，“你看，5 就是 2 和 3 拼起来的”。很多家长怕孩子“掰手指丢人”“掰手指就是笨”，急着不让孩子数手指——这其实是个挺普遍的误区，我们在下一节的“要注意”里会专门掰开来讲。</p>
 <p>除了手指，家里任何能数的小东西都行：纽扣、黄豆、小积木、葡萄、糖豆、瓶盖。核心玩法就一个，简单到你会怀疑“这也算数学”——<strong>把一堆东西分成两堆，看看有几种分法。</strong></p>
 <aside class="do-tip"><div class="do-tip-label">🎮 在家这样玩</div>
 <p><strong>1. 葡萄分两盘（合成分解启蒙）</strong></p>
@@ -2791,12 +2845,12 @@
 <li><strong>别急着纠正“错误”，先听他怎么想的。</strong> 孩子说“3 和 3 合起来是 5”，先别急着说“错了”。可以问问他：“真的吗？我们摆出来数数看？”让他自己发现，比你直接告诉他答案，学到的多十倍，而且一点都不伤自信。</li>
 <li><strong>别因为别人家孩子“会算”就焦虑。</strong> 邻居家娃能算 20 以内加减，你家还在掰手指数到 5——这太正常了，没有任何问题。理解的深度和后劲，远比此刻算得快重要得多。你越焦虑，越容易不知不觉把刷题的压力压到孩子身上，那才真是坏事。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
-<li>DREME（Stanford University），《Development and Research in Early Math Education》，<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
+<li>DREME（Stanford University），《Development and Research in Early Mathematics Education》，<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>Erikson Institute，《Early Math Collaborative》，<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
 <li>National Council of Teachers of Mathematics（NCTM），<a href="https://www.nctm.org" target="_blank" rel="noopener noreferrer">https://www.nctm.org</a></li>
 <li>National Association for the Education of Young Children（NAEYC），<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c07-4">二、最早的加减法：用故事和实物，让“多了”“少了”变得有画面</h2>
 <p>理解了“数的组成”，加减法就不再是凭空冒出来吓人的怪物，而是同一件事的两个方向：<strong>合起来（加）、拿走（减）</strong>。四五岁前后这一年，我们要做的，是让孩子在大量真实情境里反反复复地体验这两种动作，让加减法变成有画面、有故事、有手感的东西。</p>
@@ -2841,12 +2895,12 @@
 <li><strong>别急着让孩子“心算”“脱离手指”。</strong> 这个阶段他需要拐杖，那就大大方方给他拐杖。强行让他心算，只会让他蒙、让他靠运气猜、让他怕。</li>
 <li><strong>别一上来就追求“10 以内”甚至“20 以内”。</strong> 5 以内玩透、玩熟、真正理解了，远胜过 20 以内囫囵吞枣。这个阶段宁可窄而深，不要宽而浅。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>Erikson Institute，《Early Math Collaborative》，<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
 <li>DREME（Stanford University），<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>ZERO TO THREE，<a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
 <li>HealthyChildren.org（American Academy of Pediatrics），<a href="https://www.healthychildren.org" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c07-7">三、“大概有多少”：估算和数感，比精确更早、更重要</h2>
 <p>我们成年人太习惯“精确”了，以至于常常忽略一件事：<strong>人对数量最早、最底层的感觉，其实是“估”出来的，不是“数”出来的。</strong> 很小的婴儿都能大致分辨“多”和“少”；而“会估”，恰恰是数感强的一个重要标志。</p>
@@ -2882,12 +2936,12 @@
 <li><strong>别强求“猜得准”。</strong> 四五岁孩子估得离谱是再正常不过的事（“我猜有一百个！”其实就十几个）。重点根本不是准不准，而是他开始有了“大概多少”这个意识，并且愿意拿真实结果去对照、去更新。</li>
 <li><strong>别用估算去否定数数。</strong> 估完一定要一起数一数对照——估和数是一对搭档，不是对手。让孩子体会“先估个大概，再数个准确”，这两种本领都重要，缺一不可。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>DREME（Stanford University），<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>NAEYC，<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
 <li>NCTM，<a href="https://www.nctm.org" target="_blank" rel="noopener noreferrer">https://www.nctm.org</a></li>
 <li>Erikson Institute，《Early Math Collaborative》，<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c07-9">四、模式进阶：找规律、修规律、自己造规律</h2>
 <p>在更小的年龄，孩子已经能玩简单的模式了，比如“红、蓝、红、蓝……接下来是什么？”到了四五岁前后，模式可以玩得更复杂、更有创造性。而<strong>模式，是数学的灵魂之一</strong>——往大了说，数学本质上就是一门研究规律、研究“重复与变化”的学问。一个对模式敏感的孩子，将来理解乘法（几个几反复出现）、理解函数、理解各种规律时，往往都会更顺一些。</p>
@@ -2901,7 +2955,7 @@
 <p>而且模式根本不一定是颜色和形状。它可以是<strong>声音</strong>（拍手、跺脚：啪、咚、啪、咚）、可以是<strong>动作</strong>（蹲、站、蹲、站）、可以是<strong>词语</strong>（苹果、香蕉、苹果、香蕉）。让模式动起来、响起来，孩子会更投入、更兴奋。</p>
 <aside class="do-tip"><div class="do-tip-label">🎮 在家这样玩</div>
 <p><strong>1. 串珠子排花样</strong></p>
-<p>用彩色珠子、彩色通心粉（煮熟晾干）或纽扣，串一串有规律的小项链。从最简单的 ABAB 开始，玩熟了慢慢到 ABBABB、ABCABC。</p>
+<p>用彩色珠子、彩色通心粉（生的干通心粉用食用色素染色后晾干）或纽扣，串一串有规律的小项链。从最简单的 ABAB 开始，玩熟了慢慢到 ABBABB、ABCABC。</p>
 <p>你可以这样说：“红、蓝、红、蓝……接下来该串什么颜色啦？”“这次我们来个难一点的：红、蓝、蓝、红、蓝、蓝，你接得上吗？”</p>
 <p>它在悄悄培养：识别和延续模式、专注力，还有精细动作（串珠子本身就在练小手、练手眼协调）。</p>
 <p><strong>2. 当小侦探：找错修错</strong></p>
@@ -2929,12 +2983,12 @@
 <li><strong>别把模式做得太难太长，挫伤了兴趣。</strong> 如果孩子总也接不上、一脸沮丧，就果断退回到简单一点的。模式游戏的目的，是那一声“啊哈，我看出来了！”的愉悦感，不是要难倒他。</li>
 <li><strong>别把模式局限在颜色和形状里。</strong> 声音、动作、词语、甚至日常作息（先刷牙后讲故事，天天如此，这也是一种“规律”）里都藏着模式。视野放宽一点，你会发现生活处处是素材。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>Erikson Institute，《Early Math Collaborative》，<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
 <li>DREME（Stanford University），<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>NCTM，<a href="https://www.nctm.org" target="_blank" rel="noopener noreferrer">https://www.nctm.org</a></li>
 <li>NAEYC，<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c07-12">五、几何与空间：形状、对称、拼搭与“找路”</h2>
 <p>数学不只有数，还有“形”和“空间”。很多家长一提数学启蒙就死死盯着数数和算术，其实<strong>几何与空间能力</strong>同样重要，而且四五岁前后正是它发展的好时候。研究发现，早期的空间能力，往往和后来整体的数学学习有联系——这并不是说“练空间就能数学好”那么简单粗暴，但它确实提醒我们：空间这一块，值得认认真真陪孩子玩，别只盯着数字。更让人安心的是，搭积木、玩拼图这些事，孩子本来就爱玩，几乎不用你“教”。</p>
@@ -2980,12 +3034,12 @@
 <li><strong>别用屏幕里的“拼图 App”去代替真实的动手。</strong> 屏幕上手指滑一滑的拼图，缺了真实的抓握、旋转、放上去又拿下来、塔倒了再重搭的那种身体经验。真实的积木、纸、七巧板，那种手感和分量，是屏幕给不了的。屏幕可以偶尔玩玩，但请别让它替代真东西。</li>
 <li><strong>别只盯着“认形状的名字”。</strong> 孩子能脱口而出“梯形”“平行四边形”，听着是挺唬人，但远不如让他真正去摸一摸、拼一拼、感受形状的特征来得有用、有根。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>DREME（Stanford University），<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>NAEYC，<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
 <li>Center on the Developing Child（Harvard University），<a href="https://developingchild.harvard.edu" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu</a></li>
 <li>NCTM，<a href="https://www.nctm.org" target="_blank" rel="noopener noreferrer">https://www.nctm.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c07-17">六、会“量”东西：从“用回形针量桌子”开始理解测量</h2>
 <p>“测量”两个字听起来挺专业的，又是尺子又是单位。但对四五岁的孩子来说，测量的启蒙根本不需要尺子，而是从一个特别朴素、又特别要紧的思想开始：<strong>用一样东西，一个接一个、首尾相接地排起来，去量另一样东西有多长。</strong></p>
@@ -3031,12 +3085,12 @@
 <li><strong>别太在意“量得准不准”。</strong> 孩子排回形针中间留了缝、走脚步没接上，都没关系——这正是和他一起讨论“哎呀有缝，是不是就量不准啦”的好机会，而不是批评他的理由。</li>
 <li><strong>别怕弄湿弄脏。</strong> 倒水、玩沙这类测量游戏，难免湿一身、撒一地。如果能在阳台、浴室或户外放手让他玩，孩子的收获远比那点擦地的麻烦值钱。试着把心里那句“别弄湿”，换成嘴上一句“来，我们卷起袖子玩水喽”。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>Erikson Institute，《Early Math Collaborative》，<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
 <li>DREME（Stanford University），<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>NCTM，<a href="https://www.nctm.org" target="_blank" rel="noopener noreferrer">https://www.nctm.org</a></li>
 <li>NAEYC，<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c07-20">七、时间、顺序与钱：把数学连进真实生活</h2>
 <p>数学从来不是孤零零躺在纸上的，它织进了生活的每一处。这一节我们聊三件和日子紧紧缠在一起的事：<strong>时间的顺序、一天的流程，以及对钱币的初步认识。</strong> 它们既悄悄养着数学，又养着孩子对生活秩序的把握感和安全感。</p>
@@ -3084,12 +3138,12 @@
 <li><strong>别把“过家家开小店”变成“算术考试”。</strong> 一旦你板起脸开始“考”他“该找几块钱”“算错了重来”，那点乐趣立马就没了。让它就老老实实做个好玩的游戏，算错了一起笑一笑、再数一遍就是了。</li>
 <li><strong>别因为孩子时间感“乱”就着急。</strong> 他把昨天今天说颠倒、把“等一会儿”当成“好久好久”，这些都不是错，是发育中再正常不过的现象。你在生活里温和地、自然地多用这些词，比一次次纠正他有用得多。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>ZERO TO THREE，<a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
 <li>HealthyChildren.org（American Academy of Pediatrics），<a href="https://www.healthychildren.org" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org</a></li>
 <li>Erikson Institute，《Early Math Collaborative》，<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
 <li>DREME（Stanford University），<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c07-23">八、把这一年放轻松：给家长的总收尾</h2>
 <p>写到这里，你大概已经发现了：这一整章，没有一个游戏需要你去买昂贵的教具，没有一项内容要求孩子“背”和“刷”，更没有任何一处让你去和别人家的孩子比一比。全都是——葡萄、积木、回形针、硬币、几个杯子、一张折纸，外加你愿意蹲下来陪他玩、陪他聊的那一点点时间。</p>
@@ -3101,13 +3155,13 @@
 <p>最后，我想再对你说一遍，尤其是对那些自己当年就有点怕数学的爸爸妈妈：<strong>你完全、完全不需要会教数学。</strong> 你需要做的，只是和孩子一起分葡萄、一起搭积木、一起猜罐子里有几颗糖、一起开个过家家的小店——然后，在他眼睛发亮、嘴里小声嘟囔着数数的时候，由衷地、笑眯眯地陪他高兴一下。</p>
 <p>数学启蒙的真相，朴素得让人安心：<strong>它不在书桌前，而在生活里；它不靠教，而靠陪；它要的不是你多懂数学，而是你愿意蹲下来，陪他一起，觉得这个世界真有意思。</strong> 这件事，你一定做得到——你早就已经在做了。</p>
 <p>慢慢来，陪着玩。这一年，会很美好。</p>
-<section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+<details class="sources"><summary class="sources-title">来源与延伸阅读（5）</summary><ol>
 <li>Center on the Developing Child（Harvard University），<a href="https://developingchild.harvard.edu" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu</a></li>
 <li>NAEYC，<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
 <li>ZERO TO THREE，<a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
 <li>DREME（Stanford University），<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>UNICEF，《Early childhood development》，<a href="https://www.unicef.org" target="_blank" rel="noopener noreferrer">https://www.unicef.org</a></li>
-</ol></section>
+</ol></details>
 </div>
     </article>
     <article class="chapter" id="chapter-08" style="--chapter:#7d93ab">
@@ -3143,12 +3197,12 @@
       </figcaption>
     </figure>
 <p>到了 5–6 岁前后，很多孩子会自然地对“合起来”“拿走”“还剩几个”这类问题产生兴趣——分饼干、抢玩具、数糖果，生活里到处是天然的加减题。这一节我们聊聊，怎么陪孩子把 20 以内的加减，从“一个一个数”慢慢长成“心里有策略”。当然，也有孩子到了六岁还更喜欢一个一个数，这没问题，下面的一切都是“可以陪着玩”，不是“必须练到会”。</p>
-<p>请先记住一句话：<strong>好的算术能力，不是算得快，而是算得“懂”。</strong> 一个会“凑十”的孩子，和一个把“7+5=12”硬背下来的孩子，看起来答案一样，但脑子里发生的事完全不同——前者在思考数与数的关系，后者只是在调取一段记忆。打个比方：前者像一个真正认路的人，到了陌生的岔路口也能自己绕；后者像一个只背了一条固定路线的人，路一改就懵。我们要陪养的，是前者。</p>
+<p>请先记住一句话：<strong>好的算术能力，不是算得快，而是算得“懂”。</strong> 一个会“凑十”的孩子，和一个把“7+5=12”硬背下来的孩子，看起来答案一样，但脑子里发生的事完全不同——前者在思考数与数的关系，后者只是在调取一段记忆。打个比方：前者像一个真正认路的人，到了陌生的岔路口也能自己绕；后者像一个只背了一条固定路线的人，路一改就懵。我们要培养的，是前者。</p>
 <h3 id="c08-2">从“一个一个数”到“接着数”</h3>
 <p>最早的时候，孩子算“5 加 3”，会从头数：摆出 5 个，再摆 3 个，然后从 1 开始一个一个数到 8。这完全正常，是几乎每个孩子都要走的必经之路，别急着嫌慢，更别在旁边催。</p>
 <p>慢慢地，你会发现孩子开始“偷懒”了——他不从 1 数了，而是手指点着第一堆说“5……”，然后接着数“6、7、8”。这个小小的跳跃，在早期数学研究里叫<strong>“接着数”（counting on）</strong>，是一个了不起的进步：它意味着孩子已经把“5”当成了一个整体来对待，不需要再从头一个一个去确认。</p>
 <p>你可以悄悄帮他发现这个捷径，但别强迫，更别因为他“还在从头数”而失望。比如算“6+2”，你可以笑着说：“这次我们试试不从头数，手指头按住 6，记住它，然后往后蹦两下——6……7、8！”蹦两下的动作很有画面感，孩子会觉得好玩，多玩几次他自己就开始用了。</p>
-<p>一个温柔的小窍门：<strong>当两个数一大一小时，从大的那个&#39;接着数&#39;最省事。</strong> 比如“2+7”，与其从 2 数 7 下，不如从 7 数 2 下。你可以引导：“哪个数大呀？我们站在大数上往前走，是不是少走好几步？”这其实就是加法交换律（“2+7 和 7+2 一样多”）的萌芽——不用讲术语，让他在“偷懒省事”里自己体会到就好。哪天他得意地告诉你“反过来加也一样”，你就知道他真的懂了。</p>
+<p>一个温柔的小窍门：<strong>当两个数一大一小时，从大的那个“接着数”最省事。</strong> 比如“2+7”，与其从 2 数 7 下，不如从 7 数 2 下。你可以引导：“哪个数大呀？我们站在大数上往前走，是不是少走好几步？”这其实就是加法交换律（“2+7 和 7+2 一样多”）的萌芽——不用讲术语，让他在“偷懒省事”里自己体会到就好。哪天他得意地告诉你“反过来加也一样”，你就知道他真的懂了。</p>
 <h3 id="c08-3">“凑十”：20 以内加减的一条好用路子</h3>
 <p>如果说这一节有什么特别值得陪孩子玩的，那就是<strong>凑十</strong>。</p>
 <p>为什么“十”这么重要？因为我们用的是十进制——满十就进一位。一个对“十”特别有感觉、能熟练把数字“拆开又凑成十”的孩子，后面学进位加、退位减，往往会顺很多。这就像盖房子先把承重墙立稳，后面加楼层才不慌。</p>
@@ -3166,14 +3220,14 @@
 <p>你不需要系统地“教”这些策略，更不要做成一张表逼孩子背。你要做的，是在他算对一道题之后，多问一句：“你是怎么想出来的呀？”当他磕磕绊绊说出自己的小窍门时，由衷地惊喜一下：“哇，你居然发现了这个办法，太会动脑子了！”被看见、被欣赏的策略，会自己生长、自己冒出更多。这一点，我们在第六节还会专门展开讲。</p>
 <aside class="do-tip"><div class="do-tip-label">🎮 在家这样玩</div>
 <p><strong>1. 凑十接龙（扑克牌版）</strong>
-怎么玩：拿一副扑克，抽掉 J、Q、K 和大小王，只留 A（当 1）到 10。两个人轮流出牌，规则是——你出的牌要和上一张“凑成 10”。比如对方出 6，你就要找一张 4 拍上去，喊“6 和 4，凑成 10！”找不到就摸牌补，谁先出完谁赢。
+怎么玩：拿一副扑克，抽掉 J、Q、K 和大小王，只留 A（当 1）到 9。两个人轮流出牌，规则是——你出的牌要和上一张“凑成 10”。比如对方出 6，你就要找一张 4 拍上去，喊“6 和 4，凑成 10！”找不到就摸牌补，谁先出完谁赢。
 你可以这样说：“快帮 7 找朋友——7 还差几个就满 10 啦？对，找一张 3！”
 它在悄悄培养什么：把“凑十”的搭档关系练成脱口而出的直觉（哪两个数是一对），这是 20 以内加减的地基。孩子是在“赢牌”的劲头里练的，比做口算题单有动力多了。</p>
 <p><strong>2. 多米诺骨牌找伙伴</strong>
 怎么玩：把多米诺骨牌（或自己在卡片上画点子）摊开，让孩子找出“两边加起来等于某个数”的牌。比如喊“找出加起来是 9 的！”孩子去翻找“5 和 4”“6 和 3”“7 和 2”。
 你可以这样说：“这块牌一边 5 个点、一边 4 个点，合起来是几？对，9，这就是我们要找的！还有别的也凑成 9 的吗？”
 它在悄悄培养什么：让孩子直观看到“同一个数可以由不同的两堆组成”（数的分解与组合），这是加减法真正的内核，也为将来一年级的“分与合”打下手感。</p>
-<p><strong>3. 开一家“二十文以内”小商店</strong>
+<p><strong>3. 开一家“二十以内”小商店</strong>
 怎么玩：用纸画些“价钱标签”（都标在 20 以内）贴在玩具或零食上，给孩子一把硬币或自制纸币当本金，轮流当老板和顾客。买东西要算“我有 15 块，买了 8 块的，还剩几块？”找零要算“顾客给我 10 块，东西 7 块，找回几块？”
 你可以这样说：“顾客给了我 10 块，可这个玩具才 7 块——老板要找回他几块呀？我们一起数着找。”
 它在悄悄培养什么：在真实又好玩的情境里练加减和找零，孩子会因为“想买到东西”“想当好老板”而主动算，把数学和“过日子”连在一起。</p>
@@ -3189,16 +3243,16 @@
 <ul>
 <li><strong>别禁止掰手指、别催“快点心算”。</strong> 手指和实物是合法、健康的思维工具，5–6 岁甚至更大一点用都没问题。逼孩子“光用脑子想”，只会让他焦虑、瞎蒙、甚至厌恶动脑。理解到位了，速度是水到渠成的事，急不得。</li>
 <li><strong>别把“算得快”当成唯一目标。</strong> 限时口算、抢答比赛偶尔当游戏玩玩无妨，但天天搞、还总拿来跟别人比，会让孩子把数学等同于“压力测试”。算得慢但讲得清“为什么”的孩子，往往走得更稳更远。</li>
-<li><strong>别用死记硬背代替理解。</strong> 让孩子背“加法表”“口诀”，短期看着挺唬人，可一旦题目稍微变个样，背的就用不上了。我们要陪养的，是会拆会凑的脑子，不是会背的嘴。</li>
+<li><strong>别用死记硬背代替理解。</strong> 让孩子背“加法表”“口诀”，短期看着挺唬人，可一旦题目稍微变个样，背的就用不上了。我们要培养的，是会拆会凑的脑子，不是会背的嘴。</li>
 <li><strong>错了别急着纠、别叹气、别翻白眼。</strong> 孩子算错时，先别说“错了重算”，而是温和地问“你能数给我看看吗？”很多时候他自己数着数着就发现问题了。你的一声叹气、一个皱眉、一句“这么简单都错”，杀伤力比错题本身大得多——它伤的是孩子“我愿意试”的勇气。</li>
 <li><strong>别看到别人家孩子“会列算式”就慌着追。</strong> 这个阶段，“会用豆子摆出 8+5 是多少”比“会在本子上写 8+5=13”重要得多。理解在前，符号在后，顺序别颠倒。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>美国数学教师协会（NCTM），<a href="https://www.nctm.org" target="_blank" rel="noopener noreferrer">https://www.nctm.org</a></li>
 <li>斯坦福大学 DREME 早期数学项目，<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>埃里克森学院早期数学协作组织，<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
 <li>美国幼儿教育协会（NAEYC），<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c08-5">二、数位的萌芽：原来“十几”是“一个十和几个一”</h2>
 <p>我们大人觉得“理所当然”的事，对孩子其实是个大发现：<strong>“13”这个数，不是“十三个零散的东西排在一起”，而是“一捆十”再加上“三个一”。</strong> 这就是“数位”（位值）概念的萌芽，是整个小学数学计算的根基。但请务必注意——<strong>5–6 岁我们只求“萌芽”“有点感觉”，绝不要求“掌握”。</strong> 这一节里所有的活动，都是“陪着玩、留个印象”，而不是“教会、考会”。</p>
@@ -3240,12 +3294,12 @@
 <li><strong>别因为孩子把“十几”念颠倒、写反就着急上火。</strong> 比如把 14 说成“四十”、把 13 写成 31，都是这个阶段非常常见的小迷糊，多玩多接触自然会顺，绝不是“笨”或“没天赋”，更不值得你叹气。</li>
 <li><strong>别用“会数到几”去攀比。</strong> 数得高，常常只是顺口溜背得熟，未必懂背后的“几个十几个一”。比这个，最没意义。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>斯坦福大学 DREME 早期数学项目，<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>埃里克森学院早期数学协作组织，<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
 <li>美国数学教师协会（NCTM），<a href="https://www.nctm.org" target="_blank" rel="noopener noreferrer">https://www.nctm.org</a></li>
 <li>哈佛大学儿童发展中心，<a href="https://developingchild.harvard.edu" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c08-9">三、数线、顺序与序数：数字住在哪里、排第几</h2>
 <p>5–6 岁前后的孩子，常常对“顺序”特别着迷——谁排第一、谁是最后、第几个轮到我、为什么哥哥总是先。这份天然的兴趣，正好可以长成几个重要又好玩的数学概念：数线、序数、单双数、跳着数。这些都不用“教”，藏在生活里随手就能玩。</p>
@@ -3297,12 +3351,12 @@
 <li><strong>跳数别太早脱离实物。</strong> 让孩子一边跳数一边指着真实的东西（袜子、手指、小棒），实实在在地明白每跳一下是“又多了一组”，而不是空喊一串顺口溜。</li>
 <li><strong>别因为孩子数线“走错方向”就纠结。</strong> 把“往上当成减”偶尔搞反很正常，多在楼梯上走几趟，身体自己就记住了。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>美国数学教师协会（NCTM），<a href="https://www.nctm.org" target="_blank" rel="noopener noreferrer">https://www.nctm.org</a></li>
 <li>斯坦福大学 DREME 早期数学项目，<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>埃里克森学院早期数学协作组织，<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
 <li>零到三岁组织（ZERO TO THREE），<a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c08-14">四、测量与连续量：从“比一比”到“看刻度”</h2>
 <p>前面几章里，孩子已经会“比长短”“比高矮”“比多少”了。到了 5–6 岁前后，可以往前走一小步：<strong>开始接触“标准化测量”——尺子、秤、量杯上的刻度。</strong> 但请记住四个字：<strong>理解为主。</strong> 这个阶段我们绝不追求孩子会读精确数值，而是让他慢慢明白“为什么人类要发明刻度这种东西”。懂了“为什么”，将来用尺子才不是机械地读数字。</p>
@@ -3345,17 +3399,17 @@
 它在悄悄培养什么：用孩子最关心的“自己”做一次长期测量记录，体会测量的意义和数据随时间的变化，期待感满满。</p>
 </aside><aside class="warn-tip"><div class="warn-tip-label">⚠️ 要注意</div>
 <ul>
-<li><strong>别追求精确读数、别纠结单位换算。</strong> 这个阶段量出“大概到 12 那儿”就非常棒了。逼孩子精确到毫米、教他“100 厘米等于 1 米”的换算，是把小学中段的内容硬塞过来，只会徒增挫败。</li>
+<li><strong>别追求精确读数、别纠结单位换算。</strong> 这个阶段量出“大概到 12 那儿”就非常棒了。逼孩子精确到毫米、教他“100 厘米等于 1 米”的换算，是把小学二三年级的内容硬塞过来，只会徒增挫败。</li>
 <li><strong>别跳过“为什么要有标准”，直接上来教读尺子。</strong> 那个“用脚量会吵架”的发现过程，恰恰是最有价值的部分。少了它，尺子对孩子就只是一根印着数字的怪棍子。</li>
 <li><strong>别急着教看钟表认分钟。</strong> 5–6 岁有大致时间感、认得整点就够了。精确认读钟表对很多孩子要到小学才不费劲，早逼只会让他怕看钟、怕“几点几分”。</li>
 <li><strong>别因为孩子量得“不准”就接手代劳。</strong> 量歪了、对不齐 0，正是学习的机会。陪他笑着重量一次，比你一把抢过来量准了更有用。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>美国数学教师协会（NCTM），<a href="https://www.nctm.org" target="_blank" rel="noopener noreferrer">https://www.nctm.org</a></li>
 <li>埃里克森学院早期数学协作组织，<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
 <li>斯坦福大学 DREME 早期数学项目，<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>美国儿科学会育儿网站（HealthyChildren），<a href="https://www.healthychildren.org" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c08-18">五、数据萌芽：分类、计数，再变成一张会说话的图</h2>
 <p>“数据”听起来是个特别高级、特别“大人”的词，但它的种子，其实就藏在 5–6 岁孩子最爱干的几件事里：<strong>分类、数数、然后比一比“哪种多哪种少”。</strong> 这一节我们聊聊，怎么陪孩子把一堆零散的东西，整理成一张能“说话”的图。这件事不光是数学，也在悄悄养孩子“用证据说话”“不被一堆数字唬住”的脑子——这是这个时代特别需要的本事。</p>
@@ -3405,12 +3459,12 @@
 <li><strong>别只让孩子埋头做图，却不带他读图。</strong> 做完图一定要坐下来聊“你发现了什么”。会读图、能说出结论，比把图做得漂亮重要得多。</li>
 <li><strong>别追求“标准答案”，多鼓励他说发现。</strong> 同一张图，孩子可能看出好几件有意思的事，都值得肯定，别急着把他往“唯一正确”上拽——数据本来就允许从不同角度看。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>美国数学教师协会（NCTM），<a href="https://www.nctm.org" target="_blank" rel="noopener noreferrer">https://www.nctm.org</a></li>
 <li>斯坦福大学 DREME 早期数学项目，<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>埃里克森学院早期数学协作组织，<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
 <li>美国幼儿教育协会（NAEYC），<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c08-22">六、“你是怎么想的？”——比答案更重要的事</h2>
 <p>如果让我从这一整章里挑一句最想让你记住、最想让你天天挂在嘴边的话，那就是这五个字：</p>
@@ -3465,12 +3519,12 @@
 <li><strong>别只问“是不是”这种封闭问题。</strong> “是不是 13？”孩子只能答是或否，话匣子打不开。多问“你怎么想的”“为什么”“你怎么看出来的”这类敞开的问题。</li>
 <li><strong>别只在“做题”时才问思路。</strong> 分水果、上楼梯、买东西……生活里随手都能问一句“你怎么知道的呀”，这才是它真正融进日常的样子。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>美国数学教师协会（NCTM），<a href="https://www.nctm.org" target="_blank" rel="noopener noreferrer">https://www.nctm.org</a></li>
 <li>斯坦福大学 DREME 早期数学项目，<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>埃里克森学院早期数学协作组织，<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
 <li>哈佛大学儿童发展中心，<a href="https://developingchild.harvard.edu" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c08-26">七、要不要提前学？幼小衔接，怎么做才对</h2>
 <p>这一节，是为你——那个在深夜刷着家长群、心里七上八下的你——专门写的。我们把这个让无数家庭焦虑得睡不着的问题，平心静气地、掰开揉碎地讲透。</p>
@@ -3484,14 +3538,14 @@
 <p><strong>代价一：把胃口吊坏，提前厌学。</strong>
 孩子对世界本有用不完的好奇心。可如果在本该玩耍探索的年纪，被按在桌前反复刷题、被反复要求“坐好、写对、再快一点”，他很可能在真正上学之前，就已经悄悄把“数学 = 枯燥、痛苦、被催、挨说”这个等式刻进了心里。等到一年级真正需要他投入时，他的胃口已经被败坏了。<strong>童年只有一次，孩子对数学的“第一印象”，也只有一次。</strong></p>
 <p><strong>代价二：错误的自信，让他在课堂上“提前关机”。</strong>
-这是个特别隐蔽、很多家长事后才追悔的坑。提前把一年级内容学过一遍的孩子，开学头几个月会觉得“这些我早就会了”，于是上课走神、觉得无聊、慢慢养成“反正我懂了、不用认真听”的习惯。可他“会”的，往往只是表面的、机械的操作。等到学到他没提前学过、需要真功夫的部分时，他既丢了认真听讲的习惯，又因为“咦，我怎么突然不会了”而自信崩塌、慌了神。<strong>提前学带来的，常常不是真领先，而是&#39;假领先&#39;外加一个很难改的坏习惯。</strong></p>
+这是个特别隐蔽、很多家长事后才追悔的坑。提前把一年级内容学过一遍的孩子，开学头几个月会觉得“这些我早就会了”，于是上课走神、觉得无聊、慢慢养成“反正我懂了、不用认真听”的习惯。可他“会”的，往往只是表面的、机械的操作。等到学到他没提前学过、需要真功夫的部分时，他既丢了认真听讲的习惯，又因为“咦，我怎么突然不会了”而自信崩塌、慌了神。<strong>提前学带来的，常常不是真领先，而是“假领先”外加一个很难改的坏习惯。</strong></p>
 <p><strong>代价三：用分数掩盖了理解的漏洞。</strong>
 靠死记硬背、机械刷题抢出来的“会”，像一层好看的漆，盖住了底下没打牢的地基。孩子“会算”7+5=12，却说不清为什么；“会列”竖式，却不懂位值是怎么回事。这些漏洞被暂时漂亮的分数掩盖着，越往后越难补，最后常常变成那种让人心疼的局面——“明明很努力，数学就是上不去”。<strong>真正的理解漏洞，是抢跑这笔买卖里最贵、最隐形的那张账单。</strong></p>
 <h3 id="c08-29">那……什么才是真正有用的“入学准备”？</h3>
 <p>好消息是，真正有用的入学准备，<strong>几乎都不是“学知识”，而是养能力、养状态、养习惯</strong>——而且这些，大多是你这几年陪玩时早就在不知不觉做的事。它们是：</p>
 <ul>
 <li><strong>能投入、坐得住一会儿。</strong> 能安安静静、专心做一件事十几二十分钟，不是靠“管”出来的，是靠“投入到有意思的事里”养出来的。拼图、搭积木、过家家、听绘本，都在悄悄养它。</li>
-<li><strong>听得懂、做得到多步指令。</strong> “请把那三块红色的积木拿给奶奶”——能听清、记住、照做这样两三步的指令，是课堂学习的基本功。日常多和孩子玩“听口令”的游戏。</li>
+<li><strong>听得懂、做得到多步指令。</strong> “请先把红色的积木收进盒子，再把盒子拿给奶奶，然后去洗手”——能听清、记住、照做这样两三步的指令，是课堂学习的基本功。日常多和孩子玩“听口令”的游戏。</li>
 <li><strong>对数学有好感、不怕数字。</strong> 这是你这几年陪玩最大、最值钱的成果。一个打心底觉得“数字好玩、动脑有意思”的孩子，已经赢在了最要紧的地方。</li>
 <li><strong>够用的基础数感。</strong> 真的不用很多：能数到 20 左右、看到几个东西（5 以内）不用一个个数也大概知道多少、懂得比多比少、知道“加是变多、减是变少”……这些日常玩出来的底子，对入学完全足够了。</li>
 <li><strong>会用嘴巴表达自己。</strong> 能说出“我觉得”“因为”“我是这样想的”，能向老师表达需求（“我想上厕所”“我没听清”）、向小朋友说明自己的想法。</li>
@@ -3516,13 +3570,13 @@
 <li><strong>警惕“超前班”“幼小衔接班”的焦虑营销。</strong> “错过黄金期就追不上了”“别人家孩子都在学”是经典话术，目的就是把你的焦虑，变成它的收入。报班之前冷静问自己一句：这到底是孩子需要，还是我的焦虑需要被安抚？（当然，如果是为了让内向的孩子提前适应集体环境、熟悉校园，那是另一回事，目标不在“学知识”。）</li>
 <li><strong>别把你的焦虑，悄悄传染给孩子。</strong> 孩子是敏锐的情绪雷达，你嘴上说“不着急”，眉头却皱着，他全感觉得到。你越淡定从容，他越能带着安全感去探索；你越紧张、越爱比较，他越容易怕数学、怕上学、怕让你失望。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（5）</summary><ol>
 <li>哈佛大学儿童发展中心，<a href="https://developingchild.harvard.edu" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu</a></li>
 <li>美国幼儿教育协会（NAEYC），<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
 <li>美国儿科学会育儿网站（HealthyChildren），<a href="https://www.healthychildren.org" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org</a></li>
 <li>联合国儿童基金会（UNICEF），<a href="https://www.unicef.org" target="_blank" rel="noopener noreferrer">https://www.unicef.org</a></li>
 <li>斯坦福大学 DREME 早期数学项目，<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c08-31">八、怎么判断孩子“准备好上学的数学”了</h2>
 <p>读到这里，你心里可能还是有个小钩子放不下：<strong>“道理我都懂，可我到底怎么知道我家娃准备好没有？”</strong></p>
@@ -3574,13 +3628,13 @@
 <li><strong>别在孩子面前流露失望。</strong> “你怎么连这个都不会”——这种话孩子会记很久，甚至记一辈子。你的信任和欣赏，才是他面对小学最大的底气和盔甲。</li>
 <li><strong>真有持续的担心，别拖着、也别自己吓自己。</strong> 找老师、找专业人员聊一聊，是从容、负责的做法，绝不是给孩子“贴标签”。早一点温柔地了解，永远好过憋着焦虑、错过帮孩子的好时机。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（5）</summary><ol>
 <li>哈佛大学儿童发展中心，<a href="https://developingchild.harvard.edu" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu</a></li>
 <li>美国幼儿教育协会（NAEYC），<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
 <li>零到三岁组织（ZERO TO THREE），<a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
 <li>美国儿科学会育儿网站（HealthyChildren），<a href="https://www.healthychildren.org" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org</a></li>
 <li>联合国儿童基金会（UNICEF），<a href="https://www.unicef.org" target="_blank" rel="noopener noreferrer">https://www.unicef.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c08-35">写在这一章的最后</h2>
 <p>亲爱的家长，如果你一路读到了这里，我想隔着书页，给你一个大大的、用力的拥抱。</p>
@@ -3651,7 +3705,7 @@
 <li>“勺子也是哦，一个人一个勺子，别让谁没有。”</li>
 </ul>
 <p>当孩子把“一个碗—一双筷子—一个勺子”一组一组配好，他做的事情，在数学上叫“建立集合之间的一一对应关系”。这正是“数量”这个概念的根基：所谓“五个人”和“五个碗”是“一样多”，本质就是它们能一个对一个地配起来，不多不少。你完全不用讲这些术语，他在摆碗的时候，身体和小手已经替他懂了。等他配完，你还能顺口数一遍：“来，我们点一下，一、二、三、四、五个碗——刚好每个人都有，谁都没落下。”</p>
-<p>这里还藏着一个特别有意思的现象，值得你留意：很多两三岁的孩子，能熟练地配好五个碗、五双筷子，却还不一定能准确回答“一共几个”。这是完全正常的——“一一对应”（一个配一个）和“基数”（最后那个数代表总数）是两种不同的能力，往往是前者先成熟。所以当你问“一共几个碗”，他数完却又重头数、或者随口报个数，别急着说他错。你可以慢慢地、用手指着、和他一起数最后一遍，把手停在最后一个碗上说：“……四、五，所以一共是五个碗。”反复这样做，他迟早会明白“数到的最后那个数，就是总数”。这一步看似微小，却是真正“懂数”的关键一跳，急不得。</p>
+<p>这里还藏着一个特别有意思的现象，值得你留意：很多两三岁的孩子，能熟练地配好五个碗、五双筷子，却还不一定能准确回答“一共几个”。这是完全正常的——“一一对应”（一个配一个）和“基数”（最后那个数代表总数）是两种不同的能力，往往是前者先成熟。所以当你问“一共几个碗”，他数完却又从头数、或者随口报个数，别急着说他错。你可以慢慢地、用手指着、和他一起数最后一遍，把手停在最后一个碗上说：“……四、五，所以一共是五个碗。”反复这样做，他迟早会明白“数到的最后那个数，就是总数”。这一步看似微小，却是真正“懂数”的关键一跳，急不得。</p>
 <aside class="do-tip"><div class="do-tip-label">🎮 在家这样玩</div>
 <p><strong>1. 数葡萄（数量与点数）</strong>
 洗一小串葡萄，倒进碗里。和孩子一颗一颗往嘴里送，每送一颗数一个数：“一、二、三……”</p>
@@ -3690,12 +3744,12 @@
 <li><strong>分东西时，别用“惩罚”破坏公平的乐趣。</strong>“你再不听话就只给你一块！”——这会把“数量”和“被剥夺的恐惧”绑在一起。我们想让孩子觉得“分东西、算数量”是好玩的、是有掌控感的，而不是被大人拿来威胁的工具。</li>
 <li><strong>别因为“添乱”就把孩子赶出厨房。</strong>洒一点米、摆歪一双筷子、把碗叠歪，是参与的成本，也是学习的过程。可以在安全前提下（远离刀、火、热汤、热油）给他一个固定的“小任务岗位”，比如“今天你负责发勺子”。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>DREME（Stanford University, Development and Research in Early Mathematics Education），早期数学家庭与日常实践资源：<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>Erikson Institute, Early Math Collaborative，日常生活中的早期数学：<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
 <li>NAEYC（National Association for the Education of Young Children），幼儿数学与家庭：<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
 <li>ZERO TO THREE，早期数学与日常互动：<a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c09-4">二、穿衣与整理：分类、配对、顺序，全藏在乱糟糟里</h2>
 <p>每天穿衣服、收玩具，听起来是最枯燥、最容易“催到崩溃”的环节。但恰恰是这些重复的小事，藏着数学里非常核心的几样东西：<strong>配对、分类、顺序</strong>。而且这些事孩子本来就要做，你只是在做的时候多说两句话而已，几乎不占额外时间，还顺便把“催收拾”变成了游戏。</p>
@@ -3748,12 +3802,12 @@
 <li><strong>别要求“分得跟大人一样标准”。</strong>孩子可能按“我喜欢的”和“我不喜欢的”来分玩具——这也是一种完全合理的分类标准！分类的关键不是“分得对不对”，而是“有没有一个一致的标准”。先肯定他的标准（“哦，你是按喜不喜欢分的呀”），再慢慢引入新的分法。</li>
 <li><strong>别让整理变成惩罚。</strong>“不收好就扔掉！”这类话会让孩子把整理（以及其中的分类、排序）和恐惧绑在一起。我们要的是“物归其类很舒服”的秩序感，而不是被威胁出来的服从。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>Erikson Institute, Early Math Collaborative（分类、模式与排序）：<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
 <li>DREME（Stanford University），家庭日常中的数学：<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>NAEYC，幼儿的数学学习与游戏：<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
 <li>HealthyChildren.org（American Academy of Pediatrics），学龄前儿童发展与自理能力：<a href="https://www.healthychildren.org" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c09-7">三、出门和路上：把零碎时间变成数学小旅行</h2>
     <figure class="atlas-figure">
@@ -3773,7 +3827,7 @@
 <li>“今天我们数到了几呀？哇，爬了十二级台阶才到家。”</li>
 <li>“下楼我们倒着数试试看：十、九、八、七……到一啦！”</li>
 </ul>
-<p>为什么爬楼梯这么好用？因为它把抽象的数，变成了身体的节奏——每抬一次脚，就是一个数，孩子用整个身体在体会“一个一个增加”。这种“一步一数、不重不漏”的稳稳对应，正是前面说过的那个底层能力（手口一致、一一对应）的绝佳练习，而楼梯帮你把它做对了：他不可能跳过一级台阶却数两个数，身体替他把节奏卡准了。倒着数（10、9、8……）则在悄悄铺垫减法和“数序可以往回走”的概念，对很多孩子来说，倒着数比正着数难得多，能流畅地倒数，说明他对数序是真的熟了、内化了，而不是只会像唱儿歌一样顺口溜一遍。还可以玩“接力数”：你数“一、二、三”，停下，让他接“四、五、六”——这又比从头数难一点，因为他得从中间任意一个数往下接，这是数序真正灵活了的标志。</p>
+<p>为什么爬楼梯这么好用？因为它把抽象的数，变成了身体的节奏——每抬一次脚，就是一个数，孩子用整个身体在体会“一个一个增加”。这种“一步一数、不重不漏”的稳稳对应，正是前面说过的那个底层能力（手口一致、一一对应）的绝佳练习，而楼梯帮你把它做对了：他很难迈一级台阶却数出两个数，也很难迈了一级却漏掉不数，身体替他把节奏卡准了。倒着数（10、9、8……）则在悄悄铺垫减法和“数序可以往回走”的概念，对很多孩子来说，倒着数比正着数难得多，能流畅地倒数，说明他对数序是真的熟了、内化了，而不是只会像唱儿歌一样顺口溜一遍。还可以玩“接力数”：你数“一、二、三”，停下，让他接“四、五、六”——这又比从头数难一点，因为他得从中间任意一个数往下接，这是数序真正灵活了的标志。</p>
 <h3 id="c09-9">电梯、门牌、车牌：到处都是数字</h3>
 <p>等电梯、找楼层、看门牌，是认数字（认识数字符号、读出数字）的好机会——请注意，是“认识”“读出”，不是“写”。写数字是更晚、更需要手部精细动作成熟才适合的事，幼儿阶段完全不必着急。</p>
 <p>你可以这样说：</p>
@@ -3815,12 +3869,12 @@
 <li><strong>别强求“必须数对、数完”。</strong>孩子今天只想看路边的蚂蚁、不想数台阶，完全可以。这些是顺手玩的小调味，不是必须完成的任务。强扭着数，反而坏了兴致。</li>
 <li><strong>别用手机喂过路时间。</strong>等电梯、坐地铁这些碎片时间，很容易顺手塞个手机给孩子。偶尔可以，但请记得：你和他随口聊两句门牌、数两级台阶，那种你来我往的互动，对大脑的滋养远胜过被动地刷屏。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>DREME（Stanford University），日常情境中的数学对话：<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>NCTM（National Council of Teachers of Mathematics），家庭如何支持数学：<a href="https://www.nctm.org" target="_blank" rel="noopener noreferrer">https://www.nctm.org</a></li>
 <li>Erikson Institute, Early Math Collaborative：<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
 <li>ZERO TO THREE，早期数学与日常：<a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c09-10">四、买东西：超市是最大的“应用题现场”</h2>
 <p>带孩子去超市、菜市场，常常被家长当成“遭罪”——孩子又吵又闹又乱拿，恨不得把他锁在家里。但换个角度，超市其实是世界上最大的“数学应用现场”：这里有数量、有价格、有轻重、有比较、有钱币、有找零。让孩子从“捣乱的小尾巴”变成“帮忙的小采购员”，整个购物体验都会不一样——他有了任务，反而不闹了。</p>
@@ -3875,12 +3929,12 @@
 <li><strong>别用购物当作“考数学”的借口，破坏逛街的乐趣。</strong>孩子在超市更想看的是花花绿绿的东西、想摸想拿，这是他探索世界的方式。数字游戏点到为止，别让“妈妈又要考我了”成为他对逛超市的全部记忆。</li>
 <li><strong>别在攀比里谈钱。</strong>“你看人家买得起，我们买不起”这种话，会把数量、价格和匮乏、自卑悄悄绑在一起。我们想让孩子对“价格、比较”保持轻松好奇，而不是从小就背上压力。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>DREME（Stanford University），购物与日常中的数学：<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>NCTM，家庭数学支持资源：<a href="https://www.nctm.org" target="_blank" rel="noopener noreferrer">https://www.nctm.org</a></li>
 <li>NAEYC，日常生活中的早期数学：<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
 <li>Erikson Institute, Early Math Collaborative：<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c09-13">五、时间和作息：让孩子摸到“看不见的数学”</h2>
 <p>时间是最抽象的东西——看不见、摸不着，却又无处不在。对幼儿来说，“五分钟”“明天”“下周”这些词一开始几乎是没有意义的（一个两三岁的孩子，常常以为“昨天”就是“过去发生的一切”）。但恰恰因为抽象，时间才更需要我们用大量生活化的语言，一点点帮他“具象”出来。而且，时间里藏着顺序、数数、倒数、间隔，是非常丰富的数学场景。</p>
@@ -3935,12 +3989,12 @@
 <li><strong>别把时间变成催促的鞭子。</strong>如果“时间”在家里永远和“快点快点、来不及了、你怎么这么磨蹭”绑在一起，孩子会对时间又怕又烦。多用一些轻松的、期待性的时间语言（“还有三天就到你最喜欢的周末啦”），平衡一下那些催促。</li>
 <li><strong>别用倒计时制造紧张对抗。</strong>“我数到三！三、二、一……”如果总用在威胁场景，倒数就变成了战争号角，孩子一听到就紧张。倒数本来是个好玩的数学游戏（火箭发射倒数！），别让它只剩下火药味。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>ZERO TO THREE，幼儿的时间概念与日常作息：<a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
 <li>HealthyChildren.org（AAP），作息、屏幕时间与幼儿发展：<a href="https://www.healthychildren.org" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org</a></li>
 <li>DREME（Stanford University），日常中的数学：<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>Erikson Institute, Early Math Collaborative：<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c09-16">六、户外和大自然：天地之间，全是免费的数学教具</h2>
 <p>带孩子下楼、去公园、去郊外，是最舒展、最不像“学习”的时光。而大自然恰恰是最慷慨的数学教室——石头、树叶、花瓣、影子、虫子，全都免费，全都比任何教具更鲜活、更会变化。在户外做的数学，最大的好处是它和“玩、探索、用整个身体去感受”完全融为一体，孩子根本不会觉得这是在“学数学”。</p>
@@ -4007,12 +4061,12 @@
 <li><strong>别强迫“必须完成任务”。</strong>寻宝任务、排序游戏，孩子玩到一半不想玩了，就让他去玩别的。户外的主旋律永远是快乐和探索，数学游戏是可选项，不是作业。</li>
 <li><strong>安全和尊重自然。</strong>提醒孩子不摘公园里不该摘的花、不伤害小动物、不把石头往人扔。捡落叶、捡石头很好，但别为了“数花瓣”去揪光一整株花——这也是在教他另一种“分寸”。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>Erikson Institute, Early Math Collaborative（模式、排序、几何）：<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
 <li>DREME（Stanford University），户外与日常中的数学：<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>NAEYC，通过游戏与探索学数学：<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
 <li>维基百科“Pattern（规律/模式）”词条（概念参考）：<a href="https://en.wikipedia.org/wiki/Pattern" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Pattern</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c09-19">七、一边做家务一边聊：你的“数学语言”清单（math talk）</h2>
 <p>前面六节讲的都是“在某个场景做某件事”。这一节我想专门拎出来讲一件更底层、更省力、也更重要的事——<strong>数学语言（math talk）</strong>。</p>
@@ -4093,12 +4147,12 @@
 <li><strong>别为了“说数学”而打断孩子的话和玩。</strong>如果孩子正兴致勃勃讲他的恐龙故事，你非要插一句“你有几只恐龙？数数！”，这是打断、不是滋养。顺着他的兴趣聊（“哦，这只霸王龙最大对不对？比那只小的大好多”），数学自然会冒出来。</li>
 <li><strong>别因为自己“数学不好”就不敢开口。</strong>这一节所有的词——多少、大小、先后、圆方——没有一个需要你会解方程、会背公式。你完全有能力把这些日常词说得又自然又好。放轻松，你说得越松弛，孩子越爱听、越敢说。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>DREME（Stanford University），家庭中的“数学对话（math talk）”：<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>Erikson Institute, Early Math Collaborative：<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
 <li>NAEYC，支持幼儿数学语言发展：<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
 <li>ZERO TO THREE，日常对话与早期学习：<a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c09-21">八、游戏与亲子时光：玩着玩着，数学就长出来了</h2>
 <p>如果说前面讲的是“把数学藏进必须做的事”，那这一节讲的就是“把数学藏进本来就快乐的事”——游戏。游戏是孩子的天职，也是早期数学最自然、最深入的发生地。在玩积木、拼图、桌游、过家家、扑克骰子的时候，孩子是全情投入、主动思考的，这种状态下的“数学”，比任何被动灌输都扎实得多。</p>
@@ -4160,12 +4214,12 @@
 <li><strong>别用屏幕游戏替代真实的玩。</strong>市面上有很多“数学早教 App”，偶尔玩玩无妨，但请记住：孩子用手摸真实的积木、和真人面对面玩牌时，调动的感官、互动和思考，是屏幕远远给不了的。屏幕是配角，真实陪玩才是主角。（关于屏幕时间，可参考美国儿科学会的建议：大致 18–24 个月前尽量避免视频聊天以外的屏幕，2–5 岁也建议有节制、最好有家长陪伴一起看；具体可见 HealthyChildren.org。各家庭情况不同，重点是“有节制、有陪伴”。）</li>
 <li><strong>别替孩子把积木搭好、把拼图拼完。</strong>看着他笨手笨脚、半天拼不上，很想伸手帮忙，但试错、失败、再来一次的过程，正是数学思维（空间推理、解决问题、坚持）生长的地方。忍住手，多给鼓励：“再试试看，你快找到啦！”</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>NAEYC，通过游戏学习数学：<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
 <li>Erikson Institute, Early Math Collaborative（积木与空间）：<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
 <li>HealthyChildren.org（AAP），游戏的力量与屏幕时间建议：<a href="https://www.healthychildren.org" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org</a></li>
 <li>DREME（Stanford University），家庭游戏中的数学：<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c09-24">写在这一章的最后：你已经在做了</h2>
 <p>如果读到这里你有点“原来这些都算数学”的恍然，那就对了。</p>
@@ -4173,12 +4227,12 @@
 <p>请把这一章当成一个轻松的“灵感库”，而不是一张必须打勾的清单。今天顺手玩了数葡萄，明天忘了也没关系；这周爬楼梯数得起劲，下周只想抱着上楼也行。“坚持”的意思从来不是“每天都要做满几项”，而是“让数学一直松松地、愉快地待在你们的日常里”——三天打鱼两天晒网也没关系，别让那张网破了就好。</p>
 <p>我还想最后叮嘱一句，也是这一章最想替你卸下的包袱：如果你家有特别小的宝宝（尤其是大致一岁以前），请安心，他这个阶段根本不需要任何“数学训练”。你抱着他、跟他说话、回应他的咿呀、陪他看这看那——这些温暖的、回应式的日常陪伴，就是他这个年龄段最需要、也最好的“数学环境”。数感、空间感这些东西，会在往后的岁月里，伴着生活慢慢长出来，不必抢、不必赶。</p>
 <p>最后再说一遍这一章的灵魂，也是送给你的一句宽心话：<strong>这些都不是“上课”，是顺口说、顺手玩；坚持比强度重要。</strong>你的从容、你的陪伴、你饭桌上随口的那句“一人一块，公平吗”，就是孩子能得到的、最好的家庭数学。</p>
-<section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+<details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>DREME（Stanford University），家庭日常数学的整体理念：<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>Erikson Institute, Early Math Collaborative：<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
 <li>NAEYC，幼儿数学学习立场与家庭支持：<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
 <li>ZERO TO THREE，回应式陪伴与早期发展：<a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
-</ol></section>
+</ol></details>
 </div>
     </article>
     <article class="chapter" id="chapter-10" style="--chapter:#8a7d9b">
@@ -4243,12 +4297,12 @@
 <li><strong>别一次买太多。</strong> 玩具堆成山，孩子反而每样都浅尝辄止、注意力被切得很碎。无数家长的经验都指向同一件事：<strong>玩具少而精，孩子反而玩得更深、更专注、更有创造力。</strong> 与其十个玩具各玩五分钟，不如三个玩具各玩半小时。</li>
 <li><strong>不必追求“原版进口”“国际大牌”。</strong> 在安全合格的前提下，平价国产积木和昂贵进口积木，在“培养数感和空间感”上没有本质差别。孩子不认牌子，孩子只认“好不好玩”。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>NAEYC（美国幼教协会），《Play and Children&#39;s Learning》 <a href="https://www.naeyc.org/" target="_blank" rel="noopener noreferrer">https://www.naeyc.org/</a></li>
 <li>DREME（斯坦福早期数学网络），主页 <a href="https://dreme.stanford.edu/" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu/</a></li>
 <li>Erikson Institute Early Math Collaborative，主页 <a href="https://earlymath.erikson.edu/" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu/</a></li>
 <li>ZERO TO THREE，《Toys &amp; Play》 <a href="https://www.zerotothree.org/" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org/</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c10-4">二、积木、套杯与“大件主力”：最值得投入的几样</h2>
 <p>如果你预算有限、家里地方也有限，只能买几样，我建议把钱花在下面这几样“主力”上。它们几乎覆盖了 0–6 岁数学启蒙的大半江山，而且大多不贵、特别耐玩，是真正能“陪孩子长大”的东西。</p>
@@ -4296,12 +4350,12 @@
 <li><strong>数量比品种重要。</strong> 积木买一大桶基础款，比买十种小盒精致造型款更耐玩、更能玩出花样和数量游戏。</li>
 <li><strong>别买“全自动”的。</strong> 有些所谓“积木”是电动的、会自己动来动去的，那就又绕回封闭式的老路上去了。我们要的，恰恰就是“孩子自己动手”的那一份。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
-<li>NAEYC，《Block Play and Math》 <a href="https://www.naeyc.org/" target="_blank" rel="noopener noreferrer">https://www.naeyc.org/</a></li>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
+<li>NAEYC，积木游戏与数学相关专题资源（官网主页） <a href="https://www.naeyc.org/" target="_blank" rel="noopener noreferrer">https://www.naeyc.org/</a></li>
 <li>Erikson Institute Early Math Collaborative，《Spatial Relationships / Shapes》 <a href="https://earlymath.erikson.edu/" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu/</a></li>
 <li>NCTM（美国数学教师协会），主页 <a href="https://www.nctm.org/" target="_blank" rel="noopener noreferrer">https://www.nctm.org/</a></li>
 <li>DREME Family Math，主页 <a href="https://dreme.stanford.edu/" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu/</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c10-9">三、磁力片、拼图、天平、量杯：进阶但依然平价的好物</h2>
 <p>第二梯队的这些，玩的能力更聚焦一些，也都不贵，可以根据孩子的兴趣慢慢添置，不用一口气买齐。</p>
@@ -4320,15 +4374,15 @@
 <p>儿童用的小天平，两边各有一个托盘可以放东西，看哪边沉下去、哪边翘起来。</p>
 <p><strong>它玩的是哪种数学能力</strong>：重量和测量、比较（重和轻）、最重要的是<strong>“相等/平衡”这个概念</strong>——两边一样重，天平就平平的、不偏不倚。这个“平衡 = 相等”的直观体验，是日后理解等式（等号两边相等）的绝佳铺垫。很多孩子上学后对“=”只理解成“算出答案”，其实它真正的意思是“两边一样多”，而玩过天平的孩子，对这一点会有身体里的记忆。</p>
 <p><strong>适龄</strong>：大致 3 岁前后以上。</p>
-<p><strong>怎么玩出花样</strong>：两边放不同的东西比轻重；玩“要放几块积木，才能和这个苹果一样重呀”；玩“想办法让天平平起来”的小挑战。<strong>你可以这样说</strong>：“你看，天平平平的，说明两边一样重，它们现在&#39;相等&#39;啦！”</p>
+<p><strong>怎么玩出花样</strong>：两边放不同的东西比轻重；玩“要放几块积木，才能和这个苹果一样重呀”；玩“想办法让天平平起来”的小挑战。<strong>你可以这样说</strong>：“你看，天平平平的，说明两边一样重，它们现在‘相等’啦！”</p>
 <h3 id="c10-13">量杯、量勺（厨房里的数学课）：容量与测量</h3>
 <p>这个不用专门买，厨房里的量杯量勺、大小不同的碗、各种勺子，就全是现成的教具。</p>
-<p><strong>它玩的是哪种数学能力</strong>：容量、测量、“守恒”的萌芽（同样多的水，倒进又高又瘦的杯子看着“高高的、好多”，倒进又矮又胖的杯子看着“矮矮的、好少”，其实一样多——这是著名的儿童认知发展现象，孩子大约要到五六岁前后才慢慢真正搞懂，搞不懂太正常了，一点都不用急）、还有分数的最早直观感受（“半杯”“一整杯”）。</p>
+<p><strong>它玩的是哪种数学能力</strong>：容量、测量、“守恒”的萌芽（同样多的水，倒进又高又瘦的杯子看着“高高的、好多”，倒进又矮又胖的杯子看着“矮矮的、好少”，其实一样多——这是著名的儿童认知发展现象，孩子大约要到六七岁前后才慢慢真正搞懂，学龄前搞不懂太正常了，一点都不用急）、还有分数的最早直观感受（“半杯”“一整杯”）。</p>
 <p><strong>适龄</strong>：玩水玩米大致 2 岁前后起（一定看护好，别呛到、别滑倒）；正经“量”的概念，4 岁前后以上再慢慢来。</p>
 <p><strong>怎么玩出花样</strong>：洗澡时用大大小小的杯子舀水互相倒（“几小杯水才能装满这一大杯呀？”）；做饭、烘焙时让孩子帮忙量米、量水（“我们这次需要 2 杯米，你来帮我数”）；玩沙子、玩干豆子同理。</p>
 <h3 id="c10-14">点数玩具 / 数字相关教具</h3>
 <p>市面上有各种“点数”玩具：数字与对应数量的配对卡、数豆子的小板、串数字珠的杆子等。</p>
-<p><strong>它玩的是哪种数学能力</strong>：数量与数字符号的对应（知道“3”这个符号，对应着“●●●”三个东西，这叫“基数概念”，是个挺重要的里程碑）、点数（手指点到哪、嘴里数到哪，手口一致地一个一个数）、数序。</p>
+<p><strong>它玩的是哪种数学能力</strong>：数量与数字符号的对应（知道“3”这个符号，对应着“●●●”三个东西，是个挺重要的里程碑）、点数（手指点到哪、嘴里数到哪，手口一致地一个一个数）、数序。</p>
 <p><strong>说句实在话</strong>：这类玩具有用，但<strong>完全可以用自制的平替代替</strong>（后面第五节会专门讲），真的不必专门花钱。如果要买，挑简单朴素、数量和数字对应清楚的，千万别挑那种“一按就唱数字歌”的——那又把孩子变回被动的小观众了。</p>
 <aside class="do-tip"><div class="do-tip-label">🎮 在家这样玩</div>
 <ul>
@@ -4344,12 +4398,12 @@
 <li><strong>不必同时拥有全部。</strong> 这一梯队，跟着孩子最近的兴趣，一样一样添就好。孩子最近迷搭高，就先上磁力片；爱倒腾水，就玩量杯。跟着兴趣走，钱才花在刀刃上。</li>
 <li><strong>天平、量杯真的不必买“教具版”。</strong> 厨房里现成的、超市里几块钱的，效果一模一样，甚至因为是“大人用的真东西”，孩子玩得更投入。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>Erikson Institute Early Math Collaborative，《Measurement / Shapes》 <a href="https://earlymath.erikson.edu/" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu/</a></li>
 <li>NCTM，主页 <a href="https://www.nctm.org/" target="_blank" rel="noopener noreferrer">https://www.nctm.org/</a></li>
 <li>healthychildren.org（美国儿科学会面向家长的网站），主页 <a href="https://www.healthychildren.org/" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org/</a></li>
 <li>DREME Family Math，主页 <a href="https://dreme.stanford.edu/" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu/</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c10-15">四、扑克、骰子、多米诺、棋类：一桌子人的数学游戏</h2>
 <p>这一节我要好好夸一夸“桌游家族”。它们便宜得感人（一副扑克两三块钱，一副骰子几块钱，一盒多米诺几十块），却是<strong>性价比最高、最能全家围坐一起玩、最能一直玩到上小学的数学资源</strong>，没有之一。而且它们天生就带着“轮流、规则、有输有赢”，顺手还把社交和情绪管理一起练了，简直一举多得。</p>
@@ -4368,16 +4422,16 @@
 <h3 id="c10-19">简单棋类：策略与空间</h3>
 <p>飞行棋、跳棋、五子棋、各种简单的走格子棋。</p>
 <p><strong>它玩的是哪种数学能力</strong>：数数（掷到几就走几格——这其实是“数线”的雏形，对日后理解加减特别有好处）、空间与方向、策略与预判、规则意识、轮流等待的耐心。</p>
-<p><strong>适龄</strong>：飞行棋、走格子棋大致 4 岁前后起；跳棋、五子棋这类更需要动脑筋想策略的，大致 4–5 岁以后慢慢能玩起来。</p>
+<p><strong>适龄</strong>：掷骰子走格子的简单自制棋盘大致 3 岁前后就能玩；规则多一些的飞行棋大致 4 岁前后起；跳棋、五子棋这类更需要动脑筋想策略的，大致 4–5 岁以后慢慢能玩起来。</p>
 <aside class="do-tip"><div class="do-tip-label">🎮 在家这样玩</div>
 <p>这一段，我单独留给扑克，因为它实在太能打了。下面按从易到难排，照着孩子当下的水平往上走，玩顺了一阶再上一阶：</p>
 <ul>
 <li><strong>① 比大小（约 3 岁前后起）</strong>：两人各翻一张牌，数字大的那个赢。<strong>你可以这样说</strong>：“你翻的是 7，我翻的是 4，7 比 4 大，这一局你赢啦！” <strong>培养</strong>：数字识别、比大小。</li>
 <li><strong>② 配对记忆（约 3–4 岁）</strong>：取几对数字相同的牌，背面朝上摆好，轮流翻两张，翻到两张一样的就拿走。<strong>你可以这样说</strong>：“我们来玩翻翻乐，翻到两张一样的，就归你！” <strong>培养</strong>：配对、记忆、数字识别。</li>
-<li><strong>③ 接龙排序（约 4 岁）</strong>：把同一花色的 1–10 打乱，让孩子按顺序排好成一条龙。<strong>你可以这样说</strong>：“1 的后面是几呀？我们把它们排成整整齐齐的一队。” <strong>培养</strong>：数序、顺序感。</li>
+<li><strong>③ 接龙排序（约 4 岁）</strong>：把同一花色的 A–10（A 当作 1）打乱，让孩子按顺序排好成一条龙。<strong>你可以这样说</strong>：“1 的后面是几呀？我们把它们排成整整齐齐的一队。” <strong>培养</strong>：数序、顺序感。</li>
 <li><strong>④ 凑十 / 找朋友（约 4–5 岁）</strong>：摊开一些牌，找出两张加起来正好等于 10 的（管它叫“找数字好朋友”）。<strong>你可以这样说</strong>：“6 的好朋友是几呀？6 再加上几，就等于 10 啦？” <strong>培养</strong>：加法、数的分解、“凑十”——这是后面学加减法非常重要的一块基础。</li>
 <li><strong>⑤ 加法翻翻乐（约 5 岁）</strong>：各翻两张牌，谁两张加起来大，谁就赢。<strong>你可以这样说</strong>：“你这两张是 3 和 5，合起来是 8；我这两张是 4 和 2，合起来是 6——你大，你赢！” <strong>培养</strong>：加法、比较。</li>
-<li><strong>⑥ “战争/抢牌”游戏（约 4 岁起）</strong>：把牌平分成两摞，两人同时各翻出一张，数字大的赢、把两张都收走，最后谁手里的牌多谁赢。简单又上瘾，常常玩到孩子不肯睡。<strong>培养</strong>：比大小、计数（最后一张张数谁的牌多）。</li>
+<li><strong>⑥ “战争/抢牌”游戏（①“比大小”的整副牌版，约 4 岁起就能玩，不必等前几阶都玩顺）</strong>：把牌平分成两摞，两人同时各翻出一张，数字大的赢、把两张都收走，最后谁手里的牌多谁赢。简单又上瘾，常常玩到孩子不肯睡。<strong>培养</strong>：比大小、计数（最后一张张数谁的牌多）。</li>
 <li><strong>⑦ 算 24 的简化版（约 6 岁，进阶）</strong>：抽两到三张牌，想办法用加减（甚至乘）把它们凑出一个约定好的目标数。<strong>你可以这样说</strong>：“这三张是 2、3、5，你能想办法让它们变成 10 吗？” <strong>培养</strong>：加减、灵活运算、坚持琢磨不放弃。</li>
 </ul>
 <p><strong>它在悄悄培养什么（总）</strong>：你看，从认数字，到比大小，到排序，到加减，再到一点点策略——一副两块钱的扑克，硬是覆盖了好几年的数感发展。最妙的地方在于，孩子是在“玩游戏、想赢”的纯粹快乐里练的，他压根不觉得自己是在“做数学”。这就是我们最想要的状态。</p>
@@ -4395,12 +4449,12 @@
 <li><strong>别用扑克逼着“算口算题”。</strong> 它是游戏，不是口算卡。一旦变成“快点！6 加 4 等于几，说！”，那点乐趣就瞬间没了，扑克也就废了。</li>
 <li><strong>注意小零件。</strong> 骰子、小棋子对很小的宝宝有误吞风险，3 岁以下务必看护好。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>DREME Family Math（含家庭数学游戏建议），主页 <a href="https://dreme.stanford.edu/" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu/</a></li>
 <li>NCTM，《Family Math / Figure This!》 <a href="https://www.nctm.org/" target="_blank" rel="noopener noreferrer">https://www.nctm.org/</a></li>
 <li>Erikson Institute Early Math Collaborative，《Counting / Number Sense》 <a href="https://earlymath.erikson.edu/" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu/</a></li>
 <li>NAEYC，主页 <a href="https://www.naeyc.org/" target="_blank" rel="noopener noreferrer">https://www.naeyc.org/</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c10-20">五、各教育流派的教具，以及“在家自制”的平价方案</h2>
 <p>逛母婴店或刷育儿内容时，你一定听过“蒙台梭利”“华德福”“瑞吉欧”这些名字，它们常常和价格不菲的整套教具捆绑在一起出现。这一节，我想帮你<strong>把它们去去神秘化</strong>：了解它们背后的好思路，但完全不必为这些名头多掏钱——很多东西，家里就能平替，效果一点不差。</p>
@@ -4415,7 +4469,7 @@
 <p>你看出来了吗？这些教具背后共同的那点巧思，就是——<strong>让数量、位值这些抽象概念，长出了一个可以触摸的“身体”。</strong> 这正是幼儿学数学最最需要的顺序：<strong>先具体，再半抽象，最后才到抽象。</strong> 顺序反了，孩子就只能死记硬背。</p>
 <p><strong>但是，在家完全不必照搬，更不必买全套。</strong> 原因有三：第一，正版教具不便宜，一套下来动辄成千上万；第二，它们原本是为“标准化的教室环境 + 受过专门培训的老师按规程引导”设计的，家长照着网上几段视频自己上手，往往用不出门道，反而把自己整焦虑了；第三，最关键的——同样“把抽象变具体”的思路，用家里的东西就能轻松实现：</p>
 <ul>
-<li><strong>数棒的平替</strong>：用积木叠成 1 根、2 根……10 根的“小楼梯”，一样能直观看到“越往后越长、越往后越多”。</li>
+<li><strong>数棒的平替</strong>：用积木分别叠出 1 块高、2 块高……10 块高的一排“小楼梯”，一样能直观看到“越往后越长、越往后越多”。</li>
 <li><strong>金色串珠的平替（给大点的孩子）</strong>：用 10 根一捆的小棒、或者一排排画好的小圈圈，照样能体会“十个一，就是一个十”。</li>
 <li><strong>纺锤棒“0 的格子”</strong>：用几个小碗，分别放 0 颗、1 颗、2 颗……豆子，照样能跟孩子聊“这个碗里一颗都没有，这就是 0 呀”。</li>
 </ul>
@@ -4463,7 +4517,7 @@
 <li><strong>纽扣分家家</strong>：把一盒杂色纽扣“哗”地倒出来，请孩子来分类。<strong>你可以这样说</strong>：“我们来帮纽扣分分家好不好？你想按什么分呀——颜色？大小？还是看它有几个洞洞？” <strong>它在悄悄培养什么</strong>：分类、发现共同属性。</li>
 <li><strong>纽扣排排队</strong>：从最小排到最大、或者按颜色规律排成一长排。<strong>你可以这样说</strong>：“我们让纽扣排个队，从最小的，一直排到最大的。” <strong>它在悄悄培养什么</strong>：排序、模式。</li>
 <li><strong>鸡蛋盒凑十</strong>：拿一个 10 格蛋盒，先放进去几颗豆子，一起数一数还差几个才满十。<strong>你可以这样说</strong>：“已经放了 6 颗啦，还差几颗就满 10 个啦？我们一颗一颗放放看。” <strong>它在悄悄培养什么</strong>：凑十、数的分解、加减法的基础。</li>
-<li><strong>夹子配数字</strong>：纸盘上写一个数字，让孩子夹上同样多的夹子。<strong>你可以这样说</strong>：“这个盘子上写的是 4，那要夹上几个夹子呀？” <strong>它在悄悄培养什么</strong>：基数概念（数字符号对应着数量）、手部精细动作。</li>
+<li><strong>夹子配数字</strong>：纸盘上写一个数字，让孩子夹上同样多的夹子。<strong>你可以这样说</strong>：“这个盘子上写的是 4，那要夹上几个夹子呀？” <strong>它在悄悄培养什么</strong>：数字与数量的对应、手部精细动作。</li>
 <li><strong>瓶盖演加减小故事</strong>：用一堆瓶盖，演“来了几个、又走了几个”的小情景剧。<strong>你可以这样说</strong>：“停车场里停了 3 辆车（摆 3 个盖），又开来了 2 辆，现在一共几辆车呀？” <strong>它在悄悄培养什么</strong>：在真实情境里理解加减，而不是干巴巴地算。</li>
 </ul>
 </aside><aside class="warn-tip"><div class="warn-tip-label">⚠️ 要注意</div>
@@ -4473,13 +4527,13 @@
 <li><strong>DIY 别追求“精美”。</strong> 歪歪扭扭的手工卡片，一点都不影响效果，孩子反而觉得亲切。别为了做得好看，把自己累到压根不想陪玩了。<strong>陪玩时你那份从容松弛的状态，比教具的颜值重要太多。</strong></li>
 <li><strong>流派之间不必“站队”。</strong> 你完全不需要给自己贴上“蒙氏家长”或“华德福家长”的标签。取各家所长、为我所用，才是最务实、最不焦虑的做法。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（5）</summary><ol>
 <li>American Montessori Society，主页 <a href="https://amshq.org/" target="_blank" rel="noopener noreferrer">https://amshq.org/</a></li>
 <li>Wikipedia，《Montessori education》 <a href="https://en.wikipedia.org/wiki/Montessori_education" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Montessori_education</a></li>
 <li>Wikipedia，《Reggio Emilia approach》 <a href="https://en.wikipedia.org/wiki/Reggio_Emilia_approach" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Reggio_Emilia_approach</a></li>
 <li>Erikson Institute Early Math Collaborative，主页 <a href="https://earlymath.erikson.edu/" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu/</a></li>
 <li>DREME Family Math，主页 <a href="https://dreme.stanford.edu/" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu/</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c10-24">六、数学绘本：怎么选，更要会“聊”</h2>
 <p>绘本，是数学启蒙里最温柔的一种工具——它把数量、形状、规律悄悄藏进故事里，让孩子在依偎着你听故事的那份暖意中，自然而然地碰到数学。但这里有一个关键，我必须先掏心窝子说在前头：</p>
@@ -4535,19 +4589,19 @@
 <li><strong>不必追“网红必买书单”。</strong> 别人家娃爱得不行的，你家娃未必买账。多借、多试，找到你家娃真心爱、愿意一读再读的那几本，比囤一整柜子没翻过几页的书强太多。</li>
 <li><strong>绘本不是越多越好、越难越好。</strong> 适合当下、孩子愿意一读再读的，就是好书。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>DREME Family Math，《Math &amp; Literacy / Reading Math Books》 <a href="https://dreme.stanford.edu/" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu/</a></li>
 <li>NAEYC，《Reading and Math》 <a href="https://www.naeyc.org/" target="_blank" rel="noopener noreferrer">https://www.naeyc.org/</a></li>
 <li>Erikson Institute Early Math Collaborative，《Math &amp; Children&#39;s Literature》 <a href="https://earlymath.erikson.edu/" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu/</a></li>
 <li>ZERO TO THREE，《Early Literacy》 <a href="https://www.zerotothree.org/" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org/</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c10-28">七、屏幕、App 与早教课：它们的“正确位置”和红线</h2>
 <p>这一节，可能是整章里最容易让家长焦虑、也最容易花冤枉钱的一块领域。我尽量讲得清楚、给你一颗定心丸。</p>
 <h3 id="c10-29">先讲屏幕：年龄越小，越少越好</h3>
 <p>关于屏幕时间，国际上有相对一致的建议方向（具体请以最新版本为准，这里只讲大方向，请千万不要对标到“分钟”上去焦虑）：</p>
 <ul>
-<li><strong>大致 18–24 个月以下</strong>：除了和远方的家人视频通话，尽量<strong>不用</strong>屏幕。这个阶段的小宝宝，要的是真实的人、真实的手感、真实的一来一回的互动，屏幕给不了这些。</li>
+<li><strong>大致 18 个月以下</strong>：除了和远方的家人视频通话，尽量<strong>不用</strong>屏幕。这个阶段的小宝宝，要的是真实的人、真实的手感、真实的一来一回的互动，屏幕给不了这些。</li>
 <li><strong>大致 18–24 个月</strong>：如果实在要用，选<strong>高质量的内容</strong>，并且<strong>家长陪在旁边一起看、一起说</strong>，而不是把孩子一个人丢给屏幕。</li>
 <li><strong>大致 2–5 岁</strong>：每天的屏幕时间要<strong>有节制</strong>（常见的建议是控制在 1 小时左右的高质量内容以内），而且最好有家长陪着，看完还能一起聊一聊。</li>
 <li>各家机构给的具体数字会略有差异，但<strong>核心精神高度一致：年龄越小越要少屏，内容要好，大人要陪，绝不能让屏幕挤掉了真实的玩耍、运动、睡眠和亲子互动。</strong></li>
@@ -4577,13 +4631,13 @@
 <li><strong>小心内购和广告。</strong> 给孩子用的 App，务必先自己上手把关一遍，关掉内购、避开带广告的。</li>
 <li><strong>课程合同别冲动签。</strong> 那种预付费、长周期的合同尤其要冷静，先去试听、先看孩子是不是真的玩得开心、课程是不是以玩为主，再决定。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（5）</summary><ol>
 <li>American Academy of Pediatrics（美国儿科学会），《Media and Children》 <a href="https://www.aap.org/" target="_blank" rel="noopener noreferrer">https://www.aap.org/</a></li>
 <li>healthychildren.org，《Screen Time Guidelines》 <a href="https://www.healthychildren.org/" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org/</a></li>
 <li>世界卫生组织 / UNICEF（关于幼儿屏幕与早期发展），UNICEF 主页 <a href="https://www.unicef.org/" target="_blank" rel="noopener noreferrer">https://www.unicef.org/</a></li>
 <li>ZERO TO THREE，《Screen Time &amp; Young Children》 <a href="https://www.zerotothree.org/" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org/</a></li>
-<li>中华人民共和国教育部，主页 <a href="https://www.moe.gov.cn/" target="_blank" rel="noopener noreferrer">https://www.moe.gov.cn/</a></li>
-</ol></section>
+<li>中华人民共和国教育部，《3–6 岁儿童学习与发展指南》（2012）及《关于开展幼儿园“小学化”专项治理工作的通知》（2018） <a href="https://www.moe.gov.cn/" target="_blank" rel="noopener noreferrer">https://www.moe.gov.cn/</a></li>
+</ol></details>
 <hr>
 <h2 id="c10-32">八、按年龄的极简采购 / 借阅清单</h2>
 <p>最后，把前面所有内容浓缩成一张“照着准备就够了”的清单。请你在往下看之前，先记住三件事：</p>
@@ -4632,7 +4686,7 @@
 <li><strong>核心</strong>：扑克（“战争”、简化版凑数）、棋类（跳棋、五子棋、简单棋类）、七巧板、磁力片（搭复杂造型）。</li>
 <li><strong>可加</strong>：多米诺（加法接龙）、稍复杂的拼图、简单的逻辑 / 策略桌游（以游戏为主、规则别太复杂的）。</li>
 <li><strong>绘本</strong>：更复杂的数量关系、加减、测量、时间故事；还有孩子感兴趣的“为什么”科普类。</li>
-<li><strong>自制</strong>：用扑克 / 骰子自创计分游戏，让孩子一起参与定规则、记分（让他当一回“小老板”)。</li>
+<li><strong>自制</strong>：用扑克 / 骰子自创计分游戏，让孩子一起参与定规则、记分（让他当一回“小老板”）。</li>
 </ul>
 <h3 id="c10-39">跨年龄的“万能三样”（如果实在只想记三样）</h3>
 <p>如果你嫌上面那张表太长太密，只想记住最划算的，那就记住这三样，闭着眼睛准备就行：</p>
@@ -4649,13 +4703,13 @@
 <li><strong>跟着孩子的兴趣和节奏走，别拿月龄去对标。</strong> 清单按年龄分档只是个大致参考，你家娃早一点、晚一点，都完全正常，都很好。</li>
 <li><strong>最贵的，从来不是玩具，是焦虑。</strong> 别让“是不是买少了 / 报晚了 / 落后了”的焦虑，挤掉了你和孩子一起玩时本该有的从容和快乐。你松弛、你爱回应，你本人，就是孩子最好的那一套“数学教具”。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（5）</summary><ol>
 <li>ZERO TO THREE，《Toys &amp; Play / Early Math》 <a href="https://www.zerotothree.org/" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org/</a></li>
 <li>DREME Family Math，主页 <a href="https://dreme.stanford.edu/" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu/</a></li>
 <li>NAEYC，《Choosing Toys / Play》 <a href="https://www.naeyc.org/" target="_blank" rel="noopener noreferrer">https://www.naeyc.org/</a></li>
 <li>healthychildren.org，《Selecting Appropriate Toys for Young Children》 <a href="https://www.healthychildren.org/" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org/</a></li>
 <li>Erikson Institute Early Math Collaborative，主页 <a href="https://earlymath.erikson.edu/" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu/</a></li>
-</ol></section>
+</ol></details>
 </div>
     </article>
     <section class="group-divider" id="group-11">
@@ -4720,7 +4774,7 @@
 <p>真正在悄悄长出来的数学能力，长这样：</p>
 <ul>
 <li>你递给他一盘草莓和哥哥的那盘，他不用一个个数，扫一眼就说“哥哥比我多！”——这是对数量的直觉；</li>
-<li>分糖的时候，他知道“一人一颗”要怎么发才公平，发到最后还会数一下是不是发匀了——这是对应和守恒的萌芽；</li>
+<li>分糖的时候，他知道“一人一颗”要怎么发才公平，发到最后还会数一下是不是发匀了——这是“一一对应”和“公平均分”的萌芽；</li>
 <li>搭积木时，他会主动把大的、宽的放下面，小的放上面，因为“这样才不会倒”——这是空间和因果的判断；</li>
 <li>你说“再帮妈妈拿两块饼干”，他能在拿到第二块的时候停下来，不多不少——这是把数词和数量真正对上了。</li>
 </ul>
@@ -4819,13 +4873,13 @@
 <li><strong>别替孩子抢答，也别催他。</strong>孩子在想的时候，那几秒钟的安静特别宝贵，别用“快说呀”“这都想不出来”去打断。耐心等一等，把舞台留给他。</li>
 <li><strong>不在别人（尤其是别的孩子）面前，说他“算得慢”“反应慢”。</strong>自尊心是从很小就有的，他全听得懂、记得住。</li>
 </ul>
-<section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+<details class="sources"><summary class="sources-title">来源与延伸阅读（5）</summary><ol>
 <li>美国国家幼儿教育协会（NAEYC），官网 <a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
 <li>哈佛大学儿童发展中心（Center on the Developing Child），官网 <a href="https://developingchild.harvard.edu" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu</a></li>
-<li>斯坦福大学 DREME（Development and Research in Early Math Education）项目，官网 <a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
+<li>斯坦福大学 DREME（Development and Research in Early Mathematics Education）项目，官网 <a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>埃里克森儿童发展研究院早期数学协作组（Erikson Institute Early Math Collaborative），官网 <a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
 <li>美国数学教师协会（NCTM），官网 <a href="https://www.nctm.org" target="_blank" rel="noopener noreferrer">https://www.nctm.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c11-6">二、再来几个，关于“把数学做坏了”的坑</h2>
 <p>上一节的几个误区，多半是“教错了方向”。这一节要讲的几个，更隐蔽一些——它们关于<strong>我们和孩子互动的方式</strong>。这些坑常常出自满满的好意，却悄悄让孩子和数学结了仇。</p>
@@ -4882,12 +4936,12 @@
 <li><strong>怎么玩：</strong>给自己定一条小规矩：孩子招呼你、把东西递给你、回头看你的时候，你就回应、就参与；他完全沉浸、根本不理你的时候，你就安静地欣赏，不去打扰。</li>
 <li><strong>它在悄悄培养什么：</strong>这是在尊重他的专注和主导权。一个被尊重的孩子，会探索得更深，也更愿意在他真正需要的时候，主动来找你一起想办法。</li>
 </ul>
-<section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+<details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>美国国家幼儿教育协会（NAEYC），官网 <a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
 <li>零至三岁组织（ZERO TO THREE），官网 <a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
 <li>美国儿科学会育儿网站 HealthyChildren.org，官网 <a href="https://www.healthychildren.org" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org</a></li>
 <li>斯坦福大学 DREME 项目，官网 <a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c11-10">三、屏幕、网课，以及“算得快”的迷思</h2>
 <p>这一节，单独拎出两个特别“当代”的坑：一个是用屏幕和网课，去替代真实的陪伴；另一个，是只盯着“算得快”。</p>
@@ -4896,7 +4950,7 @@
 <p>我不想假装清高地跟你说“屏幕一概不许碰”，那既不现实，也没必要。但关于这个年纪的数学启蒙，有几件事，我必须老老实实跟你讲清楚：</p>
 <p><strong>第一，真实的、动手的、有人陪的体验，是屏幕替代不了的。</strong>前面反复说过了，幼儿的数学，长在手上、长在身体里、长在和人一来一回的互动里。屏幕给的，是“看”和“点”。孩子的手，并没有真的去抓那三颗豆子，没有真的去把一杯水倒满，没有真的因为分糖不公平而气鼓鼓地跟你争论。而这些被屏幕抽掉的部分，恰恰是最有营养的那一块。</p>
 <p><strong>第二，再好的 App，也给不了一样东西——“回应”。</strong>启蒙里最金贵的，是一个<strong>会看着他、懂他、能随着他的反应灵活调整</strong>的大人。他搭歪了，你陪他一起笑；他卡住了，你耐心等一等；他突然冒出一句“为什么”，你跟他一起歪着头琢磨——这种活生生的、有温度的来回，App 永远做不到。它只会按既定程序往下走，孩子答对答错，它那句“真棒”的语气都一模一样，空洞得很。</p>
-<p><strong>第三，权威机构对这个年龄段的屏幕时间，是有明确建议的。</strong>大致来说：18 到 24 个月之前，除了和远方家人视频聊天，尽量不接触屏幕；2 岁到 5 岁这个阶段，每天的屏幕时间也建议有节制（一个常被引用的说法是：选高质量的内容、控制在 1 小时左右以内为宜），而且最好有大人陪着一起看、一起聊。请注意，这些都是<strong>大致的参考范围</strong>，不同机构口径略有差异，重点不在那个具体数字，而在背后的精神：屏幕越少越被动越不好，有人陪、能聊回真实生活，才好。把本就不多的陪伴时间拿去被屏幕替代，实在得不偿失。</p>
+<p><strong>第三，权威机构对这个年龄段的屏幕时间，是有明确建议的。</strong>大致来说：18 到 24 个月之前，除了和远方家人视频聊天，尽量不接触屏幕；2 岁到 5 岁这个阶段，每天的屏幕时间也建议有节制（一个常被引用的说法是：选高质量的内容、控制在 1 小时左右以内为宜），而且最好有大人陪着一起看、一起聊。请注意，这些都是<strong>大致的参考范围</strong>，不同机构口径略有差异，重点不在那个具体数字，而在背后的精神：屏幕时间越少越好，越是被动地看越不好；有人陪、能聊回真实生活，才好。把本就不多的陪伴时间拿去被屏幕替代，实在得不偿失。</p>
 <h4>⚠️ 要注意</h4>
 <ul>
 <li><strong>别把 App 当成“启蒙外包”。</strong>它顶多是偶尔的调剂，绝不能替代你、替代真实的物品和真实的陪伴。把娃往平板前一放就当“今天启蒙过了”，那是把最重要的部分省掉了。</li>
@@ -4938,19 +4992,19 @@
 <li><strong>别在他慢慢想的时候催“快点”。</strong>那句“快点”一出口，他脑子里那根正要接上的线，常常就断了。</li>
 <li><strong>别只奖励“答得快”。</strong>你越是为“快”喝彩，孩子越会为了快而牺牲“想清楚”——那就本末倒置了。</li>
 </ul>
-<section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+<details class="sources"><summary class="sources-title">来源与延伸阅读（5）</summary><ol>
 <li>美国儿科学会（AAP），官网 <a href="https://www.aap.org" target="_blank" rel="noopener noreferrer">https://www.aap.org</a></li>
 <li>美国儿科学会育儿网站 HealthyChildren.org，官网 <a href="https://www.healthychildren.org" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org</a></li>
 <li>美国数学教师协会（NCTM），官网 <a href="https://www.nctm.org" target="_blank" rel="noopener noreferrer">https://www.nctm.org</a></li>
 <li>斯坦福大学 DREME 项目，官网 <a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>世界卫生组织（WHO）关于幼儿身体活动、久坐与睡眠的指南，官网 <a href="https://www.who.int" target="_blank" rel="noopener noreferrer">https://www.who.int</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c11-13">四、最隐蔽的坑：我们自己的“数学焦虑”会传染</h2>
 <p>讲完了“做法”上的坑，现在我要跟你聊一个更深、更少被提起、却可能影响最大的坑——<strong>你自己对数学的那份情绪。</strong></p>
 <p>很多中国家长，是带着自己当年的“数学阴影”长大的。一提数学，心里就泛起一阵当年被难题支配的恐惧、被老师点名站起来答不出的尴尬、被那个分数压得喘不过气的挫败。这种感觉，我们自己常常意识不到它还在，但它会通过我们的表情、语气、用词，一点一点地，渗给孩子。</p>
 <h3 id="c11-14">“我数学也不好”这句话，最好别在孩子面前说</h3>
-<p>这是研究里一个挺有意思、也挺重要的发现：<strong>家长（以及老师）自身的“数学焦虑”，会影响到孩子的数学表现和态度；尤其是，当一个本身就对数学焦虑的家长，频繁地、紧绷地去辅导孩子做数学时，孩子的数学反而可能学得更吃力，也更容易跟着染上对数学的那份焦虑。</strong></p>
+<p>这是研究里一个挺有意思、也挺重要的发现（比如 Maloney 等人 2015 年发表在《Psychological Science》上的研究）：<strong>家长（以及老师）自身的“数学焦虑”，会影响到孩子的数学表现和态度；尤其是，当一个本身就对数学焦虑的家长，频繁地、紧绷地去辅导孩子做数学时，孩子的数学反而可能学得更吃力，也更容易跟着染上对数学的那份焦虑。</strong></p>
 <p>换句话说，<strong>带着满满的焦虑去辅导，有时候真的会帮倒忙。</strong>这不是说焦虑的家长就别管孩子了——而是想提醒我们：你传递出去的情绪，和你教的那点内容一样，都会被孩子原原本本地接收进去。有时候，情绪比内容传得还快、还牢。</p>
 <p>最典型的，就是这么几句我们常常脱口而出的话：</p>
 <ul>
@@ -4972,7 +5026,7 @@
 <li><strong>好好照顾你自己的情绪。</strong>你的松弛，是有源头的。睡够觉、别把全家人的焦虑都压在“孩子学得好不好”这一件事上。你越稳，孩子的数学环境就越好——你本身，就是他最重要的那个环境。</li>
 </ul>
 <h4>🎮 在家这样玩（练习“换一种说法”）</h4>
-<p>这是一个练给你自己的小游戏。下次遇到这些场景，试着把左边那句，换成右边那句。</p>
+<p>这是一个练给你自己的小游戏。下次遇到这些场景，试着把“别说”的那句，换成“改说”的那句。</p>
 <ul>
 <li><strong>场景：孩子问了个你也不会的问题。</strong><ul>
 <li>别说：“这个妈妈也不懂。”</li>
@@ -4991,12 +5045,12 @@
 </li>
 <li><strong>它在悄悄培养什么：</strong>孩子从你身上学到的，是<strong>面对数学、面对困难时，那一整套情绪模式</strong>——是放松、好奇、不怕错呢，还是紧张、回避、动不动就自我否定。这套模式，会比任何一个具体的知识点，跟着他更久、走得更远。</li>
 </ul>
-<section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+<details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>哈佛大学儿童发展中心（Center on the Developing Child），官网 <a href="https://developingchild.harvard.edu" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu</a></li>
 <li>斯坦福大学 DREME 项目，官网 <a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>零至三岁组织（ZERO TO THREE），官网 <a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
 <li>美国国家幼儿教育协会（NAEYC），官网 <a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c11-16">五、别让性别刻板印象，悄悄给孩子设限</h2>
 <p>还有一类暗示，藏得特别深，传得特别广，杀伤力却常被低估——那就是关于<strong>性别和数学</strong>的那些老成见。</p>
@@ -5018,12 +5072,12 @@
 <li><strong>当别人（老人、亲戚）当着孩子的面说这类话时，温和但明确地挡一下。</strong>一句“现在研究早就说啦，女孩男孩数学都一样棒，关键看大人怎么陪”，既护住了孩子，也在悄悄改变着周围那点空气。</li>
 <li><strong>留意你自己的“双标”。</strong>比如，同样是积木搭不好，你是不是会对儿子说“再试试看”，对女儿却忍不住伸手替她搭好了？留心这些不自觉的小差别——它们日积月累，影响很大。</li>
 </ul>
-<section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+<details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>美国国家幼儿教育协会（NAEYC），官网 <a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
 <li>斯坦福大学 DREME 项目，官网 <a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>联合国儿童基金会（UNICEF），官网 <a href="https://www.unicef.org" target="_blank" rel="noopener noreferrer">https://www.unicef.org</a></li>
 <li>维基百科“Mathematics and gender”（数学与性别）词条，<a href="https://en.wikipedia.org/wiki/Mathematics_and_gender" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Mathematics_and_gender</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c11-18">六、“教得太多、太早”的信号：孩子在用行为喊“停”</h2>
 <p>前面讲了一大堆“别做什么”，但你可能会问：<strong>那我怎么知道，自己有没有用力过猛了？</strong></p>
@@ -5053,12 +5107,12 @@
 <li><strong>「他一定能赢的游戏」：</strong>专门挑一些他闭着眼都能成功的简单游戏来玩，让他重新积累成就感。一个被数学伤过的孩子，最需要的，就是反复确认“我也可以”这件事。</li>
 <li><strong>「零目的的纯陪玩」：</strong>专门安排一段时间，纯粹地陪他玩，不引导、不提问、不教任何东西。让他确认一件事：和你一起玩，是安全的、轻松的，妈妈/爸爸不会玩着玩着，突然又来“考”我。<strong>修复关系，永远是一切的前提。</strong>地基塌了，盖什么都白搭。</li>
 </ul>
-<section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+<details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>零至三岁组织（ZERO TO THREE），官网 <a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
 <li>美国儿科学会育儿网站 HealthyChildren.org，官网 <a href="https://www.healthychildren.org" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org</a></li>
 <li>哈佛大学儿童发展中心（Center on the Developing Child），官网 <a href="https://developingchild.harvard.edu" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu</a></li>
 <li>美国国家幼儿教育协会（NAEYC），官网 <a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c11-21">七、个体差异、红旗信号，与“何时该找专业人士”</h2>
 <p>这一节，我们认真而温柔地，聊一个最容易引发焦虑的话题：<strong>万一……我家孩子真的“落后”了，怎么办？什么时候，是真的需要找人看一看？</strong></p>
@@ -5079,7 +5133,7 @@
 <p>话说回来，“绝大多数不用慌”，并不等于“什么都不用管”。确实有少数情况，值得你多留一个心眼，必要的时候，和<strong>儿保医生、儿科医生，或者专业的儿童发展评估人员</strong>聊一聊。请注意，下面这些，都不是让你“自己吓自己”的诊断标准，而只是“要不要去问问专业人士”的一个提示：</p>
 <ul>
 <li><strong>持续的、明显的、远超同龄范围的困难，而且很长时间几乎没有进步。</strong>请注意这里头的几个关键词：持续、明显、远超、几乎没进步。偶尔的、某一项上的慢，不算；指的是那种“很长一段时间里、在很多基础的事情上、和同龄孩子差得很远、而且怎么轻松地陪、怎么变着花样玩，都几乎不见动静”的情况。</li>
-<li><strong>到了上小学前后（大致五六岁、一年级前后），仍然非常难建立起最基础的数量概念</strong>——比如，很难理解“3 个，就是这么多”、几乎没办法把数字和实际的数量对应起来、数几个东西都极其吃力，而且这种困难，是明显的、持续的。</li>
+<li><strong>到了上小学前后（大致六七岁、一年级前后），仍然非常难建立起最基础的数量概念</strong>——比如，很难理解“3 个，就是这么多”、几乎没办法把数字和实际的数量对应起来、数几个东西都极其吃力，而且这种困难，是明显的、持续的。</li>
 <li><strong>数学上的困难，和他在其他方面的能力明显不匹配、反差很大。</strong>比如，孩子的语言、记忆、动手能力都挺好，唯独一碰到和“数、量”相关的东西就异常吃力——这种巨大的反差，值得留意。</li>
 <li><strong>伴随着其他方面的发展担忧。</strong>比如，他的语言发展、社交沟通、运动、整体的认知，也都让你隐隐担心——这种时候，就更不该只盯着数学这一项，而要去做一个整体的发展评估。</li>
 <li><strong>孩子对数学，表现出强烈的、持续的痛苦或回避</strong>，而且已经影响到了他的情绪和自我评价（比如反反复复地说“我很笨”“我什么都做不好”）——这未必是能力问题，但同样值得和专业人士聊一聊，看怎么帮他。</li>
@@ -5101,13 +5155,13 @@
 <li><strong>担心的时候，去找专业，别去找那个焦虑的群。</strong>家长群里的互相比较和互相恐吓，往往只会放大你的焦虑、误导你的判断，帮不上忙。</li>
 <li><strong>就算真的需要一些支持，也请你记住：这丝毫不改变“他是个好孩子、会有一个好未来”这件事。</strong>你的接纳、你的不慌，就是他最大的底气。</li>
 </ul>
-<section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+<details class="sources"><summary class="sources-title">来源与延伸阅读（5）</summary><ol>
 <li>美国儿科学会育儿网站 HealthyChildren.org，官网 <a href="https://www.healthychildren.org" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org</a></li>
 <li>美国儿科学会（AAP），官网 <a href="https://www.aap.org" target="_blank" rel="noopener noreferrer">https://www.aap.org</a></li>
 <li>哈佛大学儿童发展中心（Center on the Developing Child），官网 <a href="https://developingchild.harvard.edu" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu</a></li>
 <li>维基百科“Dyscalculia”（发展性计算障碍）词条，<a href="https://en.wikipedia.org/wiki/Dyscalculia" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Dyscalculia</a></li>
 <li>联合国儿童基金会（UNICEF），官网 <a href="https://www.unicef.org" target="_blank" rel="noopener noreferrer">https://www.unicef.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c11-25">八、家长自检：我是不是用力过猛了？</h2>
 <p>聊了这么多，最后，我想给你一份特别实用的东西——一份<strong>温柔的自检清单</strong>。它不是用来给你打分、让你内疚的，而是像一面镜子，帮你偶尔停下脚步，照一照：最近，我和孩子之间关于数学的相处，是不是有点跑偏了？</p>
@@ -5158,13 +5212,13 @@
 <li><strong>你的从容，就是孩子最好的数学环境。</strong>你不必爱数学，也不必擅长数学，你只要愿意松弛地、带着一点兴致地，陪着他——这份陪伴本身，就是最高级的启蒙。</li>
 </ul>
 <p>别焦虑，别抢跑，别把那份好好的礼物，亲手磨掉了。慢慢来，陪着玩，聊着长大。这条路很长很长，而你，已经在用最好的方式，走在上面了。</p>
-<section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+<details class="sources"><summary class="sources-title">来源与延伸阅读（5）</summary><ol>
 <li>美国国家幼儿教育协会（NAEYC），官网 <a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
 <li>哈佛大学儿童发展中心（Center on the Developing Child），官网 <a href="https://developingchild.harvard.edu" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu</a></li>
 <li>零至三岁组织（ZERO TO THREE），官网 <a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
 <li>斯坦福大学 DREME 项目，官网 <a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>美国儿科学会育儿网站 HealthyChildren.org，官网 <a href="https://www.healthychildren.org" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org</a></li>
-</ol></section>
+</ol></details>
 </div>
     </article>
     <article class="chapter" id="chapter-12" style="--chapter:#6fa39b">
@@ -5240,11 +5294,11 @@
 <li><strong>别被“纯正”“原版”“认证”这类词绑架。</strong> 在家陪玩根本不需要“纯正”。一个被你改得乱七八糟、但孩子玩得哈哈大笑的游戏，胜过一套你照本宣科、孩子却兴味索然的“原版教具”。</li>
 <li><strong>别花大价钱买“全套体系”再供起来吃灰。</strong> 很多家长冲动买了昂贵教具，结果孩子玩两天就腻了，或者家长嫌“不会用”束之高阁。先用家里现成的东西玩起来，确认孩子真的喜欢、你也真的会用，再考虑添置——这样的钱花得才值。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（3）</summary><ol>
 <li>美国幼儿教育协会（NAEYC），<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
 <li>斯坦福大学 DREME（Development and Research in Early Mathematics Education）项目，<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>埃里克森研究院早期数学协作组（Erikson Institute Early Math），<a href="https://earlymath.erikson.edu" target="_blank" rel="noopener noreferrer">https://earlymath.erikson.edu</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c12-2">二、逛一圈“别人家”：五种有名做法，去神秘化</h2>
 <p>现在我们正式开逛。我会用尽量大白话介绍五种在国内家长圈里最常被提到的做法：蒙台梭利、瑞吉欧、华德福、新加坡数学、芬兰 / 北欧。每一种我都讲三件事：<strong>它信什么、它在数学上怎么做、你能偷哪几招。</strong></p>
@@ -5305,7 +5359,7 @@
 <li><strong>数字符号放在最后，且不着急。</strong> 写数字、记算式，对很多孩子来说是大致 5–6 岁前后甚至上学以后的事，学前阶段重点在前两步。</li>
 </ul>
 <h3 id="c12-7">芬兰 / 北欧：玩中学、晚上学、低压力</h3>
-<p>芬兰常年被各种排行榜捧为“教育神话”。家长一听就紧张：是不是要赶紧学芬兰？</p>
+<p>芬兰曾长期被各种排行榜捧为“教育神话”（近几轮 PISA 的数学成绩已明显回落：2022 年 484 分，2025 年 469 分，只略高于 OECD 平均）。家长一听就紧张：是不是要赶紧学芬兰？</p>
 <p>先看芬兰到底怎么做：芬兰孩子<strong>正式上小学（开始系统学读写算）通常在 7 岁左右</strong>，比很多国家晚；学前阶段以<strong>玩耍、游戏、户外活动</strong>为主，强调<strong>低压力、不排名、不刷题、信任孩子</strong>。北欧国家整体类似，特别看重玩、户外、自主。</p>
 <p>这给中国家长一个特别重要的、有点反直觉的启示：<strong>这些数学表现不错的国家，恰恰是在幼儿阶段“最不像在学数学”的。</strong> 他们不是靠超前、靠刷题赢的，而是靠保护了兴趣、保护了玩的能力、不在该玩的年纪过早施压。</p>
 <p>你能偷哪几招？</p>
@@ -5326,16 +5380,16 @@
 <p>聊完“偷招式”，我也理解：现实里，很多家庭确实需要送孩子去托班、幼儿园，或者考虑某门启蒙课。那不挂任何流派的招牌时，到底怎么看一家好不好？给你几条朴素到可以直接用的判断标准，看完心里就有谱了。</p>
 <p><strong>第一，看孩子在里面是在“玩中体验”，还是“坐着刷”。</strong> 进门看一眼：孩子是在动手摆弄、走动、交流、搭建，还是一排排坐着对着纸笔、对着屏幕、对着卡片被“教”？前者对路，后者要警惕。这条几乎是万能的过滤器。</p>
 <p><strong>第二，看老师是“回应”还是“灌输”。</strong> 好老师会蹲下来、会等孩子说完、会问“你是怎么想的”、会顺着孩子的兴趣走；而不是急着给标准答案、急着赶进度、急着让所有孩子整齐划一。</p>
-<p><strong>第三，看它有没有承诺“超前成果”。</strong> 凡是拍胸脯保证“学完会算一百以内加减”“提前掌握小学知识”“三个月看得见的成果”的，请直接亮红灯。这恰恰是《指南》明确反对的方向，也是把好感最快搞没的做法。</p>
+<p><strong>第三，看它有没有承诺“超前成果”。</strong> 凡是拍胸脯保证“学完会算一百以内加减”“提前掌握小学知识”“三个月看得见的成果”的，请直接亮红灯。这恰恰是教育部《3–6 岁儿童学习与发展指南》（本章第四节会细讲）明确反对的方向，也是把好感最快搞没的做法。</p>
 <p><strong>第四，看你自己和孩子的真实感受。</strong> 孩子去了是高高兴兴、回来还想去，还是哭闹、抗拒、回来闷闷不乐？你和老师聊完是安心，还是更焦虑了？身体的反应，常常比任何宣传册都诚实。</p>
 <p>记住：再贵、再“高端”、再多人排队的地方，只要把孩子搞得怕了数学、烦了学习，对这个阶段而言，就是不划算的。</p>
-<section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+<details class="sources"><summary class="sources-title">来源与延伸阅读（5）</summary><ol>
 <li>美国幼儿教育协会（NAEYC），<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
 <li>全美数学教师理事会（NCTM），<a href="https://www.nctm.org" target="_blank" rel="noopener noreferrer">https://www.nctm.org</a></li>
 <li>维基百科 “Montessori education” 词条，<a href="https://en.wikipedia.org/wiki/Montessori_education" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Montessori_education</a></li>
 <li>维基百科 “Reggio Emilia approach” 词条，<a href="https://en.wikipedia.org/wiki/Reggio_Emilia_approach" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Reggio_Emilia_approach</a></li>
 <li>维基百科 “Singapore math” 词条，<a href="https://en.wikipedia.org/wiki/Singapore_math" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Singapore_math</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c12-9">三、东方与西方：两套思路，各有长短</h2>
 <p>逛完流派，我们再把镜头拉远一点，看一个更大的对比——<strong>东亚（包括我们中国）和西方，在对待数学这件事上，文化气质上的差别。</strong></p>
@@ -5386,7 +5440,7 @@
 你可以这样说：“不着急，我们一个一个慢慢来。”（数错了的时候）“咦，我们再数一遍看看？”
 它在悄悄培养什么：在没有压力的氛围里，把“一一对应、手口一致”这个基本功练扎实——这就是“重视基础但不焦虑”。</p>
 </li>
-<li><p><strong>【一题多玩】</strong>（融合东方“练”与西方“多种解法”）
+<li><p><strong>【换个人数再分一次】</strong>（融合东方“练”与西方“多种解法”）
 怎么玩：同一个分东西的情境，换着花样玩。“6 块糖，两个人怎么分才公平？”“那三个人呢？”“如果只分给一个人呢？”
 你可以这样说：“还有别的分法吗？我们再试试看。”
 它在悄悄培养什么：在重复（东方的“练”）中保持新鲜和灵活（西方的“多解法”），不枯燥。</p>
@@ -5403,11 +5457,11 @@
 <li><strong>别用“刷题”代替“理解”。</strong> 看到孩子算得慢，第一反应是“多练几张题”——这是典型的东亚惯性。但如果他根本没懂，刷再多题也只是更熟练地“不懂”，还顺带把兴趣刷没了。</li>
 <li><strong>也别走到另一个极端，啥都不练、全凭“快乐”。</strong> 取两者之长的意思是平衡，不是从“鸡娃”一头扎到“放养”另一头。该陪的玩要陪，该有的日常数学经验要给够。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（3）</summary><ol>
 <li>经济合作与发展组织（OECD）PISA 项目，<a href="https://www.oecd.org/pisa/" target="_blank" rel="noopener noreferrer">https://www.oecd.org/pisa/</a></li>
 <li>哈佛大学儿童发展中心（Center on the Developing Child），<a href="https://developingchild.harvard.edu" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu</a></li>
 <li>斯坦福大学 DREME 项目，<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c12-13">四、其实我们国家早就说清楚了：《3–6 岁儿童学习与发展指南》</h2>
 <p>聊了这么多“别人家”，我特别想认真地跟你讲讲“咱们家”——也就是我们国家自己的官方文件。因为很多家长不知道：<strong>在“早期数学怎么搞”这件事上，我们国家教育部的官方立场，和这本书从头到尾讲的理念，是高度一致的。</strong></p>
@@ -5419,7 +5473,7 @@
 <p><strong>第一，强调“在生活和游戏中”学数学。</strong> 《指南》明确提倡通过日常生活和游戏，引导孩子感知和体验数量、形状、空间这些数学内容，而不是脱离生活地、抽象地“教”。——这不就是我们这本书一直在说的“在日常里玩出数感”吗？</p>
 <p><strong>第二，强调“感知和体验”，而不是记忆和计算。</strong> 它用的词是“感知”“体验”“发现”“感兴趣”，重在让孩子对数学<strong>有感觉、感兴趣</strong>，而不是急着让孩子记住多少、算对多少。</p>
 <p><strong>第三，明确反对超前教育和强化训练。</strong> 《指南》专门提醒：要尊重幼儿发展的年龄特点和个体差异，<strong>不要“拔苗助长”、不要用机械记忆和强化训练的方式</strong>让孩子提前学习小学化的知识。它明确反对幼儿园教育“小学化”。</p>
-<p>你看，这三条——<strong>在生活游戏中学、重感知兴趣、反对超前刷题</strong>——和这本书的核心立场，几乎是一字不差的。</p>
+<p>你看，这三条——<strong>在生活游戏中学、重感知兴趣、反对超前刷题</strong>——和这本书的核心立场，是高度吻合的。</p>
 <aside class="do-tip"><div class="do-tip-label">🎮 在家这样玩</div>
 <p>《指南》说“在生活和游戏中”，听着像句口号，其实落到家里就是一些特别小、特别土的瞬间。下面这几个，全是“生活本来就在发生、你只要顺嘴接一句”的玩法。</p>
 <ul>
@@ -5449,11 +5503,11 @@
 <li><strong>别被打着“对接《指南》”“幼小衔接”旗号的小学化课程骗了。</strong> 有些机构嘴上说符合《指南》，实际干的是提前教写字、做算术、刷卷子的事——这正是《指南》明确反对的。判断标准很简单：<strong>是在玩中体验，还是在桌前刷题？</strong></li>
 <li><strong>别因为“官方也提倡玩”就走向完全撒手。</strong> 《指南》提倡的是“有准备、有回应的玩”，是大人用心创设环境、参与互动的玩，不是把孩子扔一边的“放养”。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（3）</summary><ol>
 <li>中华人民共和国教育部，《3–6 岁儿童学习与发展指南》，<a href="http://www.moe.gov.cn" target="_blank" rel="noopener noreferrer">http://www.moe.gov.cn</a></li>
 <li>联合国儿童基金会（UNICEF）早期儿童发展，<a href="https://www.unicef.org" target="_blank" rel="noopener noreferrer">https://www.unicef.org</a></li>
 <li>美国幼儿教育协会（NAEYC），<a href="https://www.naeyc.org" target="_blank" rel="noopener noreferrer">https://www.naeyc.org</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c12-17">五、一张能贴在冰箱上的清单：每个阶段，做到这几件就够了</h2>
 <p>好，现在到了这本书最“实用主义”的时刻。</p>
@@ -5575,12 +5629,12 @@
 <li><strong>别拿清单去给孩子“打分”。</strong> 这张表是给你定心用的，不是给孩子考核用的。他今天不想数、不想分、不想玩，那就不玩，明天再说。</li>
 <li><strong>别跨阶段硬拽。</strong> 看到“5–6 岁可以接触符号”，就想着“那我家三岁的也提前练练”——这恰恰是这本书最反对的。每一阶段都有它该有的样子，<strong>顺序对了，慢一点真的没关系</strong>。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>美国儿科学会（AAP）育儿网站 HealthyChildren.org，<a href="https://www.healthychildren.org" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org</a></li>
 <li>零到三岁组织（Zero to Three），<a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
 <li>斯坦福大学 DREME 项目，<a href="https://dreme.stanford.edu" target="_blank" rel="noopener noreferrer">https://dreme.stanford.edu</a></li>
 <li>中华人民共和国教育部，《3–6 岁儿童学习与发展指南》，<a href="http://www.moe.gov.cn" target="_blank" rel="noopener noreferrer">http://www.moe.gov.cn</a></li>
-</ol></section>
+</ol></details>
 <hr>
 <h2 id="c12-24">六、最后想跟你说的话：孩子对数学的第一印象，写在你的脸上</h2>
 <p>走到这本书的最后，我想关掉所有的“方法”“流派”“清单”，就像两个朋友坐下来聊天那样，跟你说几句心里话。</p>
@@ -5613,29 +5667,90 @@
 <li><strong>别把你自己当年对数学的恐惧、挫败，原封不动传给孩子。</strong> 你的童年是你的，他的童年是他的。这一次，你完全可以和他一起，重新认识数学一次——说不定，你也会发现它没那么可怕。</li>
 <li><strong>别追求“完美父母”。</strong> 你会有不耐烦的时候、会有催孩子的时候、会有忍不住纠正的时候——没关系，没有谁能一直从容。<strong>偶尔失态不可怕，长期的温暖底色才是关键。</strong> 对自己，也请多一点从容。</li>
 </ul>
-</aside><section class="sources"><h3 class="sources-title">来源与延伸阅读</h3><ol>
+</aside><details class="sources"><summary class="sources-title">来源与延伸阅读（4）</summary><ol>
 <li>哈佛大学儿童发展中心（Center on the Developing Child），<a href="https://developingchild.harvard.edu" target="_blank" rel="noopener noreferrer">https://developingchild.harvard.edu</a></li>
 <li>零到三岁组织（Zero to Three），<a href="https://www.zerotothree.org" target="_blank" rel="noopener noreferrer">https://www.zerotothree.org</a></li>
 <li>美国儿科学会（AAP）育儿网站 HealthyChildren.org，<a href="https://www.healthychildren.org" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org</a></li>
 <li>联合国儿童基金会（UNICEF），<a href="https://www.unicef.org" target="_blank" rel="noopener noreferrer">https://www.unicef.org</a></li>
-</ol></section>
+</ol></details>
 </div>
     </article>
-      <footer class="footer"><b>启蒙的目标不是“会算”，是“喜欢”。</b>这份《0–6 岁数学启蒙家长手册》是发展科学与早教理念的科普整理；“🎮 在家这样玩”是建议而非作业，“⚠️ 要注意”提醒的是常见的坑。每个孩子的节奏都不同，请把它当作一张温柔的地图，而不是一张要赶的进度表。涉及具体发育、健康或心理问题，请咨询专业人士。</footer>
+      <footer class="footer"><b>启蒙的目标不是“会算”，是“喜欢”。</b>这份《0–6 岁数学启蒙家长手册》是发展科学与早教理念的科普整理；“🎮 在家这样玩”是建议而非作业，“⚠️ 要注意”提醒的是常见的坑。每个孩子的节奏都不同，请把它当作一张温柔的地图，而不是一张要赶的进度表。涉及具体发育、健康或心理问题，请咨询专业人士。<br><a class="hj-home" href="https://jinhan261.github.io/hj-library/">更多长文 · HJ Library</a></footer>
     </div>
   </main>
   <script>
     const root=document.documentElement, sidebar=document.getElementById('sidebar');
     document.getElementById('theme').onclick=()=>{const next=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=next;localStorage.setItem('em-theme',next)};
-    root.dataset.theme=localStorage.getItem('em-theme')||'light';
+    root.dataset.theme=root.dataset.theme||'light';
     document.getElementById('top').onclick=()=>scrollTo({top:0,behavior:'auto'});
     document.getElementById('menu').onclick=()=>sidebar.classList.toggle('open');
     document.querySelectorAll('.toc-link').forEach(a=>a.onclick=()=>sidebar.classList.remove('open'));
     addEventListener('scroll',()=>{const h=document.documentElement.scrollHeight-innerHeight;document.getElementById('progress').style.width=(h?scrollY/h*100:0)+'%'},{passive:true});
     const links=[...document.querySelectorAll('.toc-link')], byId=new Map(links.map(a=>[a.hash.slice(1),a]));
-    const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting&&byId.has(e.target.id)){links.forEach(a=>a.classList.remove('active'));byId.get(e.target.id).classList.add('active')}}),{rootMargin:'-10% 0px -78% 0px'});
-    document.querySelectorAll('h1[id],h2[id]').forEach(h=>io.observe(h));
-    document.getElementById('search').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.value)window.find(e.target.value,false,false,true,false,false,false)});
+    const sb=document.getElementById('search');sb.addEventListener('keydown',e=>{if(e.isComposing||e.keyCode===229)return;if(e.key==='Enter'&&e.target.value){const ok=!!(window.find&&window.find(e.target.value,false,false,true,false,false,false));let n=document.getElementById('hj-nf');if(!n){n=document.createElement('div');n.id='hj-nf';n.className='hj-nf';n.setAttribute('role','status');sb.parentNode.appendChild(n)}n.textContent=ok?'':'未找到“'+e.target.value+'”';if(ok&&matchMedia('(max-width:920px)').matches)sidebar.classList.remove('open')}});
+  </script>
+  <script id="hj-cfg">window.HJ={side:'.sidebar',open:'open',openOn:'side',btn:'#menu',bp:920,scrim:true,heads:'h1[id],h2[id]',toc:'.toc a',active:'active',fab:true}</script>
+  <script id="hj-patch-js">
+(function(){var d=document,C=window.HJ||{},$=function(s){return s&&d.querySelector(s)},
+$$=function(s){return [].slice.call(d.querySelectorAll(s))};
+
+/* 1 tables */
+if('IntersectionObserver' in window){var tio=new IntersectionObserver(function(es){es.forEach(function(e){
+  if(!e.isIntersecting)return;var w=e.target;tio.unobserve(w);
+  function u(){var o=w.scrollWidth-w.clientWidth;w.classList.toggle('hj-scroll',o>4);w.classList.toggle('hj-end',w.scrollLeft>=o-4)}
+  w.tabIndex=0;w.setAttribute('role','region');w.setAttribute('aria-label','可左右滚动的表格');
+  w.addEventListener('scroll',u,{passive:true});u()})},{rootMargin:'300px'});
+  $$('.table-wrap,.tw,.qt-wrap').forEach(function(w){tio.observe(w)})}
+
+/* 2 drawer */
+var side=$(C.side),btn=$(C.btn);
+if(side&&btn){var host=C.openOn==='body'?d.body:side,mq=matchMedia('(max-width:'+C.bp+'px)'),scrim=null;
+  if(C.scrim){scrim=d.createElement('div');scrim.className='hj-scrim';scrim.hidden=true;d.body.appendChild(scrim)}
+  var isOpen=function(){return host.classList.contains(C.open)},
+  sync=function(){var o=isOpen(),m=mq.matches;btn.setAttribute('aria-expanded',o);side.inert=m&&!o;
+    if(scrim)scrim.hidden=!(m&&o);
+    if(m&&o){var a=side.querySelector('.'+(C.active||'active'));a&&a.scrollIntoView({block:'center'})}},
+  close=function(){if(mq.matches&&isOpen())btn.click()};
+  new MutationObserver(sync).observe(host,{attributes:true,attributeFilter:['class']});
+  mq.addEventListener('change',sync);sync();
+  if(scrim)scrim.onclick=close;
+  d.addEventListener('keydown',function(e){if(e.key==='Escape')close()})}
+
+/* 3 position */
+var heads=$$(C.heads||'h1[id],h2[id]'),links={},cur=null,moved=false,busy=false,
+    K='hj-pos:'+location.pathname,fab=null;
+if(C.toc)$$(C.toc).forEach(function(a){var h=a.getAttribute('href')||'';if(h.charAt(0)==='#')links[h.slice(1)]=a});
+if(C.fab){fab=d.createElement('button');fab.className='hj-fab';fab.textContent='↑';
+  fab.setAttribute('aria-label','回到顶部');fab.onclick=function(){scrollTo(0,0)};d.body.appendChild(fab)}
+function find(){var lo=0,hi=heads.length-1,a=-1;while(lo<=hi){var m=(lo+hi)>>1;
+  if(heads[m].getBoundingClientRect().top<=120){a=m;lo=m+1}else hi=m-1}return a<0?null:heads[a]}
+function tick(){busy=false;if(fab)fab.classList.toggle('on',scrollY>innerHeight*1.5);
+  var h=find();if(!h||h===cur)return;cur=h;
+  var a=links[h.id];if(a){var p=d.querySelector((C.toc||'')+'.'+C.active);p&&p!==a&&(p.classList.remove(C.active),p.removeAttribute('aria-current'));
+    a.classList.add(C.active);a.setAttribute('aria-current','location');
+    if(!side||!side.inert)a.scrollIntoView({block:'nearest'})}
+  if(moved){try{history.replaceState(null,'','#'+h.id);localStorage.setItem(K,h.id)}catch(e){}}}
+addEventListener('scroll',function(){if(!busy){busy=true;requestAnimationFrame(tick)}},{passive:true});
+['wheel','touchstart','keydown'].forEach(function(t){addEventListener(t,function(){moved=true},{passive:true,once:true})});
+addEventListener('hashchange',tick);tick();
+
+/* 4 re-align deep link after load */
+addEventListener('load',function(){if(location.hash&&!moved){var t=d.getElementById(decodeURIComponent(location.hash.slice(1)));t&&t.scrollIntoView()}});
+
+/* 5 resume */
+try{var id=!location.hash&&localStorage.getItem(K),t=id&&d.getElementById(id);
+  if(t){var r=d.createElement('button');r.className='hj-resume';
+    r.textContent='继续阅读：'+t.textContent.trim().slice(0,24);
+    r.onclick=function(){t.scrollIntoView();r.remove()};d.body.appendChild(r);setTimeout(function(){r.remove()},8000)}}catch(e){}
+
+/* 6 library-wide theme preference + toggle state */
+var tb=d.getElementById('theme'),ts=function(){tb&&tb.setAttribute('aria-pressed',d.documentElement.dataset.theme==='dark')};ts();
+new MutationObserver(function(){ts();try{localStorage.setItem('hj-theme',d.documentElement.dataset.theme)}catch(e){}})
+  .observe(d.documentElement,{attributes:true,attributeFilter:['data-theme']});
+
+/* 7 open source lists before print */
+addEventListener('beforeprint',function(){$$('details').forEach(function(x){x.open=true})});
+})();
   </script>
 </body>
 </html>
